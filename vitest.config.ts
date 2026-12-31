@@ -5,6 +5,7 @@ import { defineConfig } from 'vitest/config'
 export default defineConfig({
   test: {
     include: ['tests/integration/**/*.test.ts'],
+    benchmark: { include: ['tests/benchmarks/*.bench.ts'] },
   },
   plugins: [
     {

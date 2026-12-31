@@ -74,6 +74,16 @@ animé	Marie is seated at the bustling terrace of a café.
 Write a class in `src/providers/words` that implements `WordProvider`, or one in `src/providers/forms` that
 implements `FormProvider`. Then add it to `src/providers.ts`.
 
+## Check the speed
+
+```bash
+pnpm bench
+```
+
+This measures every part and fails when one is more than a quarter slower than its baseline in
+`tests/benchmarks/baseline.yaml`. After an optimization, move the baseline with `pnpm bench:baseline` and commit it.
+The numbers depend on the computer, so record and compare them on the same one.
+
 ## Credits
 
 - [WikDict](https://www.wikdict.com), made from Wiktionary, CC BY-SA
