@@ -1,6 +1,7 @@
 import { defineHandler } from 'nitro'
 import { getValidatedQuery } from 'nitro/h3'
 
+import { allowReuse } from '#server/cache.ts'
 import { renderWordsPage, wantsPage } from '#server/pages.ts'
 import { graph, languages } from '#server/word-graph.ts'
 import { createWordsQuery } from '#server/words-query.ts'
@@ -18,6 +19,7 @@ export default defineHandler(async (event) => {
   })
 
   const { words, ...details } = await graph.find(query)
+  allowReuse(event)
 
   if (wantsPage(event)) {
     return renderWordsPage(event, { query, words })
