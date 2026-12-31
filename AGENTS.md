@@ -9,7 +9,7 @@ Use Node 26 and pnpm.
 
 | Command                | What it does                                              | Cost                               |
 | ---------------------- | --------------------------------------------------------- | ---------------------------------- |
-| `pnpm build-database`  | Builds `data/words.sqlite` from the text files            | About 30 seconds, 1.7 GB of memory |
+| `pnpm build-database`  | Builds `data/words.sqlite` from the text files            | About 45 seconds, 0.6 GB of memory |
 | `pnpm add-language de` | Downloads a language, updates the text files, builds      | Minutes, hundreds of megabytes     |
 | `pnpm dev`             | Starts the server. It needs the database                  |                                    |
 | `pnpm test`            | Runs the tests on a few made-up words, without a download | Seconds                            |
@@ -21,7 +21,8 @@ work to do.
 
 ## Before a change
 
-1. Find the owner of the data in the table of ARCHITECTURE.md. New data gets one owner and a row there.
+1. Find the part in ARCHITECTURE.md that owns the data. New data gets one owner, and no other part keeps a
+   copy.
 2. Ask whether the work can be done before anyone asks a question. If so, it belongs in the import and not
    in a request.
 3. After a change to linking or scoring, build the database and compare the answers of common words with the
