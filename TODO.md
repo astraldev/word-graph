@@ -17,7 +17,7 @@
 ## Deployment
 
 - Run a build once, then choose between a VPS and D1.
-- Check the license of each Wordnet language before the API is public.
+- Ask PanLex why its license page names another license than CC0. `DATA.md` explains the difference.
 
 ## Icon
 

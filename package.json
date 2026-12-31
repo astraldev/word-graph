@@ -3,6 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "description": "An API that finds words with the same meaning in another language.",
+  "license": "GPL-3.0-or-later",
   "type": "module",
   "imports": {
     "#src/*": "./src/*",

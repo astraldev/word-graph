@@ -16,5 +16,6 @@ export default defineConfig({
     'src/storage/sqlite/migrations',
     'server/index.html',
     'public/main.css',
+    'licenses',
   ],
 })

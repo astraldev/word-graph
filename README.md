@@ -84,10 +84,13 @@ This measures every part and fails when one is more than a quarter slower than i
 `tests/benchmarks/baseline.yaml`. After an optimization, move the baseline with `pnpm bench:baseline` and commit it.
 The numbers depend on the computer, so record and compare them on the same one.
 
-## Credits
+## Thanks
 
-- [WikDict](https://www.wikdict.com), made from Wiktionary, CC BY-SA
-- [Open Multilingual Wordnet](https://github.com/omwn/omw-data), with a license for each language
-- [UniMorph](https://unimorph.github.io), made from Wiktionary, CC BY-SA
-- [Lemmatization lists](https://github.com/michmech/lemmatization-lists), Open Database License
-- [PanLex](https://panlex.org), CC0, from [this copy](https://huggingface.co/datasets/cointegrated/panlex-meanings)
+The words come from WikDict, Open Multilingual Wordnet, PanLex, UniMorph and the Lemmatization lists. Without
+them, there would be nothing to link. [DATA.md](./DATA.md) names the people behind them and the license of each.
+
+## License
+
+The API is free to use. The code and documents are under the [GPL, version 3 or later](./LICENSE), with
+[additional terms](./NOTICE.md): keep the credit, do not pretend to be word-graph, and use a name of your own.
+The words have [their own licenses](./DATA.md).
