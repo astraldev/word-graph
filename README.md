@@ -89,6 +89,9 @@ The numbers depend on the computer, so record and compare them on the same one.
 The words come from WikDict, Open Multilingual Wordnet, PanLex, UniMorph and the Lemmatization lists. Without
 them, there would be nothing to link. [data/LICENSE.md](./data/LICENSE.md) names the people behind them and the license of each.
 
+Ekure Edem designed and directed word-graph, and wrote it together with [Claude](https://claude.com/claude-code), an AI
+assistant by Anthropic.
+
 ## License
 
 The API is free to use. The code and documents are under the [Apache License 2.0](./LICENSE). You can use and change
