@@ -1,7 +1,7 @@
 import:
-  read_the_text_files: 215.081
-  link_the_words: 1242.476
-  write_the_database: 3423.396
+  read_the_text_files: 194.33
+  link_the_words: 1260.839
+  write_the_database: 1296.549
 start:
   the_server_until_its_first_answer: 382.099
   open_the_database: 0.111

@@ -20,8 +20,8 @@ export interface LinkedWords {
   languages: readonly string[]
   /** Names of the providers the links came from. */
   providers: readonly string[]
-  /** List the words of a language that mean the same as a word, best first. */
-  listEdges: (word: number, language: string) => Edge[]
+  /** Link a word to all languages. The result has a list for each of `languages`, best first. */
+  linkWord: (word: number) => Edge[][]
 }
 
 /** Fills a new storage, which a `WordStore` then reads. */

@@ -9,7 +9,7 @@ Use Node 26 and pnpm.
 
 | Command                | What it does                                              | Cost                               |
 | ---------------------- | --------------------------------------------------------- | ---------------------------------- |
-| `pnpm build-database`  | Builds `data/words.sqlite` from the text files            | About 30 seconds, 0.4 GB of memory |
+| `pnpm build-database`  | Builds `data/words.sqlite` from the text files            | About 20 seconds, 0.4 GB of memory |
 | `pnpm add-language de` | Downloads a language, updates the text files, builds      | Minutes, hundreds of megabytes     |
 | `pnpm dev`             | Starts the server. It needs the database                  |                                    |
 | `pnpm test`            | Runs the tests on a few made-up words, without a download | Seconds                            |
