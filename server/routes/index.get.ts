@@ -1,6 +1,6 @@
-import { defineHandler } from 'nitro'
+import { defineCachedHandler } from 'nitro/cache'
 
 import { renderSearchPage } from '#server/pages.ts'
 
 /** The page to look up words on. */
-export default defineHandler(renderSearchPage)
+export default defineCachedHandler(renderSearchPage, { maxAge: 86_400 })
