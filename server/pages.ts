@@ -52,10 +52,7 @@ export async function renderWordsPage(
       word,
       path: formatPath({ word, from: query.to, to: query.from }),
     })),
-    message:
-      words.length === 0
-        ? `No ${language} word for “${query.word}”. Try its base form, such as “book” for “books”.`
-        : null,
+    message: words.length === 0 ? `No ${language} word for “${query.word}”` : null,
   })
   return renderPage(event, { title: `${query.word} in ${language}`, content })
 }
