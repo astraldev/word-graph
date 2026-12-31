@@ -5,11 +5,11 @@ Copyright (C) 2026 Ekure Edem
 The code and documents of word-graph are free software. They can be used, changed and shared under the
 [GNU General Public License](./LICENSE), version 3 or any later version. They come without any warranty.
 
-The words in `data` belong to other projects and have licenses of their own. [DATA.md](./DATA.md) lists them.
+The words in `data` belong to other projects and have licenses of their own. [data/LICENSE.md](./data/LICENSE.md) lists them.
 
 ## Additional terms
 
-Section 7 of the license allows these terms, and they apply to all of word-graph except `data` and `licenses`:
+Section 7 of the license allows these terms, and they apply to all of word-graph except `data`:
 
 1. **Keep the credit** (section 7b). Copies and changed versions keep this notice, in the source and in the legal
    notices that the program shows. The credit reads: "Based on word-graph by Ekure Edem,

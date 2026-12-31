@@ -87,10 +87,10 @@ The numbers depend on the computer, so record and compare them on the same one.
 ## Thanks
 
 The words come from WikDict, Open Multilingual Wordnet, PanLex, UniMorph and the Lemmatization lists. Without
-them, there would be nothing to link. [DATA.md](./DATA.md) names the people behind them and the license of each.
+them, there would be nothing to link. [data/LICENSE.md](./data/LICENSE.md) names the people behind them and the license of each.
 
 ## License
 
 The API is free to use. The code and documents are under the [GPL, version 3 or later](./LICENSE), with
 [additional terms](./NOTICE.md): keep the credit, do not pretend to be word-graph, and use a name of your own.
-The words have [their own licenses](./DATA.md).
+The words have [their own licenses](./data/LICENSE.md).

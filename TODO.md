@@ -17,7 +17,7 @@
 ## Deployment
 
 - Run a build once, then choose between a VPS and D1.
-- Ask PanLex why its license page names another license than CC0. `DATA.md` explains the difference.
+- Ask PanLex why its license page names another license than CC0. `data/LICENSE.md` explains the difference.
 
 ## Icon
 
