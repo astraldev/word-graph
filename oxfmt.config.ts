@@ -11,5 +11,9 @@ export default defineConfig({
     order: 'asc',
   },
   // The formatter breaks the code inside templates.
-  ignorePatterns: ['src/storage/sqlite/migrations', 'server/templates', 'public/main.css'],
+  ignorePatterns: [
+    'src/storage/sqlite/migrations',
+    'server/pages/**/*.html',
+    'public/main.css',
+  ],
 })

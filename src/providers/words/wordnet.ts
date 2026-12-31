@@ -1,4 +1,4 @@
-import type { WordLink, WordProvider } from '#src/core/word-provider.ts'
+import type { WordLink, WordProvider } from '#src/core/contracts/word-provider.ts'
 
 /** The file of each language, in the folder of the project that made it. */
 const FILES: Record<string, string> = {

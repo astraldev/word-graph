@@ -1,7 +1,8 @@
 import { defineCachedHandler } from 'nitro/cache'
 import { getValidatedQuery } from 'nitro/h3'
 
-import { renderWordsPage, wantsPage } from '#server/pages.ts'
+import { wantsPage } from '#server/pages/wants-page.ts'
+import { renderWordsPage } from '#server/pages/words/words.ts'
 import { graph, languages } from '#server/word-graph.ts'
 import { createWordsQuery } from '#server/words-query.ts'
 

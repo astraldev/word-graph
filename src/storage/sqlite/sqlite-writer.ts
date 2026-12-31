@@ -8,14 +8,14 @@ import { drizzle } from 'drizzle-orm/better-sqlite3'
 import type { BetterSQLite3Database } from 'drizzle-orm/better-sqlite3'
 import { migrate } from 'drizzle-orm/better-sqlite3/migrator'
 
-import type { WordForm } from '#src/core/form-provider.ts'
-import type { MeaningGraph } from '#src/core/meaning-graph.ts'
+import type { WordForm } from '#src/core/contracts/form-provider.ts'
+import type { LinkedWords, WordWriter } from '#src/core/contracts/word-writer.ts'
 import { toPlain } from '#src/core/spelling.ts'
 
 import { edges, forms, providers, words } from './schema.ts'
 
-/** Fills a new SQLite file with the graph. */
-export class SqliteWriter {
+/** Fills a new SQLite file with the linked. */
+export class SqliteWriter implements WordWriter {
   private readonly file: Database.Database
   private readonly db: BetterSQLite3Database
   /** The id of each word, by language and spelling. */
@@ -36,7 +36,7 @@ export class SqliteWriter {
   }
 
   /** Save the words with all links between them. */
-  saveWords(graph: MeaningGraph): void {
+  saveWords(linked: LinkedWords): void {
     const saveWord = this.db
       .insert(words)
       .values({
@@ -59,18 +59,18 @@ export class SqliteWriter {
       .prepare()
 
     this.db.transaction((tx) => {
-      for (const [index, name] of graph.providers.entries()) {
+      for (const [index, name] of linked.providers.entries()) {
         tx.insert(providers)
           .values({ bit: 1 << index, name })
           .run()
       }
-      for (const [id, { language, spelling }] of graph.words.entries()) {
+      for (const [id, { language, spelling }] of linked.words.entries()) {
         saveWord.run({ id, language, spelling, plain: toPlain(spelling) })
         this.ids.set(`${language} ${spelling}`, id)
       }
-      for (const wordId of graph.words.keys()) {
-        for (const language of graph.languages) {
-          for (const [place, edge] of graph.listEdges(wordId, language).entries()) {
+      for (const wordId of linked.words.keys()) {
+        for (const language of linked.languages) {
+          for (const [place, edge] of linked.listEdges(wordId, language).entries()) {
             saveEdge.run({
               wordId,
               language,

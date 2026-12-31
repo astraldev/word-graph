@@ -4,9 +4,9 @@ import { defineCommand, runMain } from 'citty'
 import { consola } from 'consola'
 
 import { databasePath } from '#src/config.ts'
-import { WordGraph } from '#src/core/graph.ts'
+import { WordGraph } from '#src/core/graph/word-graph.ts'
 import { makeMap } from '#src/make-map.ts'
-import { SqliteStore } from '#src/storage/sqlite/sqlite-store.ts'
+import { openWords } from '#src/storage.ts'
 
 const command = defineCommand({
   meta: {
@@ -24,7 +24,7 @@ const command = defineCommand({
     output: { type: 'string', description: 'JSON file to write', required: true },
   },
   async run({ args }) {
-    const graph = new WordGraph(SqliteStore.open(databasePath))
+    const graph = new WordGraph(openWords(databasePath))
     const languages = (await graph.listLanguages()).map((language) => language.code)
     const unknown = [args.from, args.to].filter((language) => !languages.includes(language))
     if (unknown.length > 0) {

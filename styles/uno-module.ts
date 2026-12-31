@@ -7,7 +7,7 @@ export const unoModule: NitroModule = {
   setup(nitro) {
     nitro.hooks.hook('build:before', async () => {
       await build({
-        patterns: ['server/templates/*.html'],
+        patterns: ['server/pages/**/*.html'],
         outFile: 'public/main.css',
         watch: nitro.options.dev,
       })

@@ -3,8 +3,8 @@ import { and, eq, sql } from 'drizzle-orm'
 import { drizzle } from 'drizzle-orm/better-sqlite3'
 import type { BetterSQLite3Database } from 'drizzle-orm/better-sqlite3'
 
+import type { Language, Translation, WordStore } from '#src/core/contracts/word-store.ts'
 import { toPlain } from '#src/core/spelling.ts'
-import type { Language, Translation, WordStore } from '#src/core/word-store.ts'
 
 import { edges, forms, providers, words } from './schema.ts'
 

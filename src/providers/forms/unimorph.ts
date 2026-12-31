@@ -1,4 +1,4 @@
-import type { FormProvider, WordForm } from '#src/core/form-provider.ts'
+import type { FormProvider, WordForm } from '#src/core/contracts/form-provider.ts'
 
 /**
  * The file of each language: its project, the commit, and its name. Projects that state no license

@@ -3,7 +3,8 @@ import type { HTTPError } from 'nitro'
 import type { H3Event } from 'nitro/h3'
 import * as v from 'valibot'
 
-import { renderErrorPage, wantsPage } from '#server/pages.ts'
+import { wantsPage } from '#server/pages/wants-page.ts'
+import { renderErrorPage } from '#server/pages/words/words.ts'
 
 /** What a route adds to an error it throws. */
 const ErrorDetails = v.object({ code: v.string(), param: v.nullable(v.string()) })

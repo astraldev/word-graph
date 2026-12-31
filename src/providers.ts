@@ -1,5 +1,5 @@
-import type { FormProvider } from './core/form-provider.ts'
-import type { WordProvider } from './core/word-provider.ts'
+import type { FormProvider } from './core/contracts/form-provider.ts'
+import type { WordProvider } from './core/contracts/word-provider.ts'
 import { LemmatizationLists } from './providers/forms/lemmatization-lists.ts'
 import { UniMorph } from './providers/forms/unimorph.ts'
 import { PanLex } from './providers/words/panlex.ts'

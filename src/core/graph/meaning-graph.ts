@@ -1,19 +1,7 @@
+import type { StoredLink } from '#src/core/contracts/word-provider.ts'
+import type { Edge, LinkedWords, Word } from '#src/core/contracts/word-writer.ts'
+
 import { readConfidence } from './confidence.ts'
-import type { StoredLink } from './word-provider.ts'
-
-export interface Word {
-  language: string
-  spelling: string
-}
-
-/** Leads from one word to another that means the same. */
-export interface Edge {
-  /** Position of the other word in `words`. */
-  to: number
-  score: number
-  /** Which of `providers` link the two words, one bit for each. */
-  providers: number
-}
 
 /** Words that mean the same, and how many entries say so. */
 interface Meaning {
@@ -28,7 +16,7 @@ interface Meaning {
  * Words and meanings are the rows and columns of a table. Multiplied by its own mirror image, it gives
  * all links between words. A second multiplication lets the other languages say which links are right.
  */
-export class MeaningGraph {
+export class MeaningGraph implements LinkedWords {
   readonly words: Word[] = []
   readonly providers: string[]
   readonly languages: string[]

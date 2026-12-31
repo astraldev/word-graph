@@ -1,6 +1,7 @@
-import type { FormProvider, StoredForm } from './core/form-provider.ts'
-import { isSingleWord, normalizeSpelling } from './core/spelling.ts'
-import type { StoredLink, WordProvider } from './core/word-provider.ts'
+import type { FormProvider, StoredForm } from '#src/core/contracts/form-provider.ts'
+import type { StoredLink, WordProvider } from '#src/core/contracts/word-provider.ts'
+import { isSingleWord, normalizeSpelling } from '#src/core/spelling.ts'
+
 import type { WordFiles } from './word-files.ts'
 
 interface AddOptions {

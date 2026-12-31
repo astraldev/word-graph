@@ -1,8 +1,8 @@
 import * as v from 'valibot'
 
-import type { WordQuery } from '#src/core/graph.ts'
+import type { Language } from '#src/core/contracts/word-store.ts'
+import type { WordQuery } from '#src/core/graph/word-graph.ts'
 import { isSingleWord, normalizeSpelling } from '#src/core/spelling.ts'
-import type { Language } from '#src/core/word-store.ts'
 
 /** Describe the parameters of a lookup. A word can be as long as the longest of its language. */
 export function createWordsQuery(languages: Language[]): v.GenericSchema<unknown, WordQuery> {

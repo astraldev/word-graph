@@ -1,4 +1,4 @@
-import type { FormProvider, WordForm } from '#src/core/form-provider.ts'
+import type { FormProvider, WordForm } from '#src/core/contracts/form-provider.ts'
 
 /** The lists by Michal Měchura, which join the open word lists of many projects. */
 export class LemmatizationLists implements FormProvider {

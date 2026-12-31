@@ -1,8 +1,8 @@
 import { createInterface } from 'node:readline'
 import { Readable } from 'node:stream'
 
+import type { WordLink, WordProvider } from '#src/core/contracts/word-provider.ts'
 import { isSingleWord } from '#src/core/spelling.ts'
-import type { WordLink, WordProvider } from '#src/core/word-provider.ts'
 
 /**
  * The file of each language, named by its ISO 639-3 code. English is left out: its file has

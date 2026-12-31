@@ -1,8 +1,8 @@
 import { mkdir, readdir, readFile, writeFile } from 'node:fs/promises'
 import { join } from 'node:path'
 
-import type { StoredForm } from './core/form-provider.ts'
-import type { StoredLink } from './core/word-provider.ts'
+import type { StoredForm } from '#src/core/contracts/form-provider.ts'
+import type { StoredLink } from '#src/core/contracts/word-provider.ts'
 
 export interface LanguageWords {
   links: StoredLink[]

@@ -4,9 +4,9 @@ import { join } from 'node:path'
 
 import { afterAll, beforeAll, expect, it, vi } from 'vitest'
 
-import { WordGraph } from '#src/core/graph.ts'
+import { WordGraph } from '#src/core/graph/word-graph.ts'
 import { makeMap } from '#src/make-map.ts'
-import { SqliteStore } from '#src/storage/sqlite/sqlite-store.ts'
+import { openWords } from '#src/storage.ts'
 import { buildWords } from '#tests/support/build-words.ts'
 import { fakeDownloads } from '#tests/support/fake-downloads.ts'
 
@@ -16,7 +16,7 @@ let graph: WordGraph
 beforeAll(async () => {
   vi.stubGlobal('fetch', fakeDownloads)
   const path = await buildWords(folder, ['ar', 'en', 'es', 'fr'])
-  graph = new WordGraph(SqliteStore.open(path))
+  graph = new WordGraph(openWords(path))
 })
 
 afterAll(() => {

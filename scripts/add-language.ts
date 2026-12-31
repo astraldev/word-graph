@@ -1,11 +1,11 @@
 import { defineCommand, runMain } from 'citty'
 import { consola } from 'consola'
 
-import { addLanguage } from '#src/add-language.ts'
-import { buildDatabase } from '#src/build-database.ts'
 import { databasePath, wordsFolder } from '#src/config.ts'
+import { addLanguage } from '#src/import/add-language.ts'
+import { buildDatabase } from '#src/import/build-database.ts'
+import { WordFiles } from '#src/import/word-files.ts'
 import { formProviders, wordProviders } from '#src/providers.ts'
-import { WordFiles } from '#src/word-files.ts'
 
 const command = defineCommand({
   meta: {

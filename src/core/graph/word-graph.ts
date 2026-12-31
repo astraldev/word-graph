@@ -1,6 +1,7 @@
+import type { Language, Translation, WordStore } from '#src/core/contracts/word-store.ts'
+import { normalizeSpelling, toPlain } from '#src/core/spelling.ts'
+
 import { readConfidence } from './confidence.ts'
-import { normalizeSpelling, toPlain } from './spelling.ts'
-import type { Language, Translation, WordStore } from './word-store.ts'
 
 /** The words of a text, with the hyphens and apostrophes inside them. */
 const WORDS = /\p{L}[\p{L}\p{M}]*(?:['-][\p{L}\p{M}]+)*/gu

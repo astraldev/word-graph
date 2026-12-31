@@ -1,8 +1,8 @@
 import { consola } from 'consola'
 
-import { buildDatabase } from '#src/build-database.ts'
 import { databasePath, wordsFolder } from '#src/config.ts'
-import { WordFiles } from '#src/word-files.ts'
+import { buildDatabase } from '#src/import/build-database.ts'
+import { WordFiles } from '#src/import/word-files.ts'
 
 consola.start(`Building ${databasePath}`)
 await buildDatabase(new WordFiles(wordsFolder), databasePath)

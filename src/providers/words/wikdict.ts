@@ -5,7 +5,7 @@ import { join } from 'node:path'
 import Database from 'better-sqlite3'
 import * as v from 'valibot'
 
-import type { WordLink, WordProvider } from '#src/core/word-provider.ts'
+import type { WordLink, WordProvider } from '#src/core/contracts/word-provider.ts'
 
 /** The fields that are used from a row. */
 const Translation = v.object({

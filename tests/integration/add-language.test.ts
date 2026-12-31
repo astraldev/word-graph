@@ -4,14 +4,14 @@ import { join } from 'node:path'
 
 import { afterEach, beforeEach, expect, it, vi } from 'vitest'
 
-import { addLanguage } from '#src/add-language.ts'
-import { buildDatabase } from '#src/build-database.ts'
-import type { FormProvider } from '#src/core/form-provider.ts'
-import { WordGraph } from '#src/core/graph.ts'
-import type { WordProvider } from '#src/core/word-provider.ts'
+import type { FormProvider } from '#src/core/contracts/form-provider.ts'
+import type { WordProvider } from '#src/core/contracts/word-provider.ts'
+import { WordGraph } from '#src/core/graph/word-graph.ts'
+import { addLanguage } from '#src/import/add-language.ts'
+import { buildDatabase } from '#src/import/build-database.ts'
+import { WordFiles } from '#src/import/word-files.ts'
 import { formProviders, wordProviders } from '#src/providers.ts'
-import { SqliteStore } from '#src/storage/sqlite/sqlite-store.ts'
-import { WordFiles } from '#src/word-files.ts'
+import { openWords } from '#src/storage.ts'
 import { buildWords } from '#tests/support/build-words.ts'
 import { fakeDownloads } from '#tests/support/fake-downloads.ts'
 
@@ -47,7 +47,7 @@ it('saves nothing when one of the providers fails', async () => {
 })
 
 it('adds the forms of a word that another language brought', async () => {
-  const graph = new WordGraph(SqliteStore.open(await buildWords(folder, ['en', 'es'])))
+  const graph = new WordGraph(openWords(await buildWords(folder, ['en', 'es'])))
 
   const found = await graph.find({ word: 'hearts', from: 'en', to: 'es' })
   expect(found.words).toEqual(['corazón'])
@@ -69,7 +69,7 @@ it('adds a language with very many forms', async () => {
   await addLanguage('es', { wordProviders, formProviders: [large], files })
   await buildDatabase(files, path)
 
-  const graph = new WordGraph(SqliteStore.open(path))
+  const graph = new WordGraph(openWords(path))
   const found = await graph.find({ word: 'corazones', from: 'es', to: 'en' })
   expect(found.words).toEqual(['heart'])
 })

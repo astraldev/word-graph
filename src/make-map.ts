@@ -1,4 +1,4 @@
-import type { WordGraph } from './core/graph.ts'
+import type { WordGraph } from './core/graph/word-graph.ts'
 
 interface MapOptions {
   graph: WordGraph
