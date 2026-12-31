@@ -46,7 +46,7 @@ export class Wordnet implements WordProvider {
 
   async *readLinks(language: string): AsyncIterable<WordLink> {
     const response = await fetch(
-      `https://raw.githubusercontent.com/omwn/omw-data/v2.0/wns/${FILES[language]}.tab`,
+      `https://raw.githubusercontent.com/omwn/omw-data/f75be19ec590da12a7a5665e361690b5badb7a25/wns/${FILES[language]}.tab`,
     )
     if (!response.ok) {
       throw new Error(`Wordnet answered with status ${response.status} for "${language}"`)

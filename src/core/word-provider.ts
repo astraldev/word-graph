@@ -13,6 +13,9 @@ export interface WordProvider {
   name: string
   /** ISO 639-1 codes of the languages it can add. */
   languages: readonly string[]
-  /** Read what connects a language to the others. This can include words of other languages. */
-  readLinks: (language: string) => AsyncIterable<WordLink>
+  /**
+   * Read what connects a language to the others. This can include words of other languages.
+   * `stored` has the codes of the languages that were added before, without this one.
+   */
+  readLinks: (language: string, stored: readonly string[]) => AsyncIterable<WordLink>
 }
