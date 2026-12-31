@@ -13,6 +13,7 @@
     "dev": "nitro dev",
     "build": "nitro build",
     "preview": "node .output/server/index.mjs",
+    "build-database": "node scripts/build-database.ts",
     "add-language": "node scripts/add-language.ts",
     "migrations": "drizzle-kit generate",
     "test": "vitest run",

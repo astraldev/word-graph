@@ -5,9 +5,7 @@ import { WordGraph } from '#src/core/graph.ts'
 import { SqliteStore } from '#src/storage/sqlite/sqlite-store.ts'
 
 if (!existsSync(databasePath)) {
-  throw new Error(
-    `No database at ${databasePath}. Run \`pnpm add-language en es\` to make one.`,
-  )
+  throw new Error(`No database at ${databasePath}. Run \`pnpm build-database\` to make one.`)
 }
 
 export const graph = new WordGraph(SqliteStore.open(databasePath))
