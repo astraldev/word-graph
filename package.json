@@ -13,7 +13,7 @@
     "dev": "nitro dev",
     "build": "nitro build",
     "preview": "node .output/server/index.mjs",
-    "build-database": "node scripts/build-database.ts",
+    "build-database": "node --max-old-space-size=400 --max-semi-space-size=4 scripts/build-database.ts",
     "add-language": "node scripts/add-language.ts",
     "make-map": "node scripts/make-map.ts",
     "migrations": "drizzle-kit generate",

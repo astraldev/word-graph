@@ -5,7 +5,7 @@
 export class NumberLists {
   /** Where each list starts. The last value is where the last list ends. */
   private readonly starts: Uint32Array
-  private readonly values: Uint32Array
+  readonly values: Uint32Array
 
   /** Put each value in its list. The two arrays belong together, and a list keeps their order. */
   constructor(count: number, pairs: { lists: number[]; values: number[] }) {
@@ -27,6 +27,16 @@ export class NumberLists {
 
   get count(): number {
     return this.starts.length - 1
+  }
+
+  /** Where a list starts in `values`. */
+  start(list: number): number {
+    return this.starts[list]!
+  }
+
+  /** Where a list ends in `values`. */
+  end(list: number): number {
+    return this.starts[list + 1]!
   }
 
   read(list: number): Uint32Array {

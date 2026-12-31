@@ -1,4 +1,4 @@
-import { countBy, orderBy, round, sumBy, uniq } from 'es-toolkit'
+import { countBy, round, sumBy, uniq } from 'es-toolkit'
 
 import type { StoredLink } from '#src/core/contracts/word-provider.ts'
 import type { Edge, LinkedWords, Word } from '#src/core/contracts/word-writer.ts'
@@ -23,6 +23,14 @@ export class MeaningGraph implements LinkedWords {
   /** The words of each meaning, and the meanings of each word. */
   private readonly wordsOf: NumberLists
   private readonly meaningsOf: NumberLists
+  /** The language of each word, as its place in `languages`. */
+  private readonly languageOf: Uint8Array
+  private closest: { word: number; edges: Edge[] } = { word: -1, edges: [] }
+  /**
+   * What `follow` adds up for each word. Every call uses the same two arrays and clears what it used,
+   * because new ones for each word would leave gigabytes of garbage.
+   */
+  private readonly sums: { scores: Float64Array; providers: Uint32Array }
   /** How many entries say that the words of a meaning belong together, and which providers. */
   private readonly entryCounts: number[] = []
   private readonly providersOf: number[] = []
@@ -31,6 +39,14 @@ export class MeaningGraph implements LinkedWords {
     this.words = entries.words
     this.providers = entries.providers
     this.languages = entries.languages
+
+    this.languageOf = Uint8Array.from(this.words, (word) =>
+      this.languages.indexOf(word.language),
+    )
+    this.sums = {
+      scores: new Float64Array(this.words.length),
+      providers: new Uint32Array(this.words.length),
+    }
 
     const pairs = this.joinEntries(entries)
     this.wordsOf = new NumberLists(this.entryCounts.length, {
@@ -63,7 +79,7 @@ export class MeaningGraph implements LinkedWords {
       return []
     }
 
-    const closest = this.follow([word])
+    const closest = this.listClosest(word)
     if (direct.length === 0) {
       return this.goThrough(closest.slice(0, 3), { word, language })
     }
@@ -76,7 +92,7 @@ export class MeaningGraph implements LinkedWords {
 
   /** Join entries that have exactly the same words into one meaning. */
   private joinEntries(entries: DictionaryEntries): { meanings: number[]; words: number[] } {
-    const wordsOfEntry = entries.listWords()
+    const wordsOfEntry = entries.takeWords()
     const meanings = new Map<number, number>()
     const pairs = { meanings: [] as number[], words: [] as number[] }
 
@@ -119,27 +135,57 @@ export class MeaningGraph implements LinkedWords {
    * Collect the words that share a meaning with any of these, in one language or in all. A word gains
    * from each shared meaning, and gains more from one that few other words have.
    */
-  private follow(from: number[], language?: string): Edge[] {
-    const edges = new Map<number, Edge>()
+  private follow(from: number[], languageCode?: string): Edge[] {
+    const language =
+      languageCode === undefined ? undefined : this.languages.indexOf(languageCode)
+    const { scores, providers } = this.sums
+    const found: number[] = []
 
+    // Plain loops, because this runs for every link of every word, and a filter makes a new list each time.
     for (const word of from) {
-      for (const meaning of this.meaningsOf.read(word)) {
-        const others = this.wordsOf
-          .read(meaning)
-          .filter(
-            (other) =>
-              !from.includes(other) &&
-              (language === undefined || this.words[other]?.language === language),
-          )
-        for (const to of others) {
-          const edge = edges.get(to) ?? { to, score: 0, providers: 0 }
-          edge.score += this.entryCounts[meaning]! / Math.sqrt(others.length)
-          edge.providers |= this.providersOf[meaning]!
-          edges.set(to, edge)
+      for (let at = this.meaningsOf.start(word); at < this.meaningsOf.end(word); at += 1) {
+        const meaning = this.meaningsOf.values[at]!
+        const [first, last] = [this.wordsOf.start(meaning), this.wordsOf.end(meaning)]
+
+        let count = 0
+        for (let index = first; index < last; index += 1) {
+          count += this.isWanted(this.wordsOf.values[index]!, from, language) ? 1 : 0
+        }
+
+        const gain = this.entryCounts[meaning]! / Math.sqrt(count)
+        for (let index = first; index < last; index += 1) {
+          const to = this.wordsOf.values[index]!
+          if (this.isWanted(to, from, language)) {
+            if (scores[to] === 0) {
+              found.push(to)
+            }
+            scores[to]! += gain
+            providers[to]! |= this.providersOf[meaning]!
+          }
         }
       }
     }
-    return sortEdges([...edges.values()])
+
+    const edges = found.map((to) => ({ to, score: scores[to]!, providers: providers[to]! }))
+    for (const to of found) {
+      scores[to] = 0
+      providers[to] = 0
+    }
+    return sortEdges(edges)
+  }
+
+  private isWanted(word: number, from: number[], language: number | undefined): boolean {
+    return (
+      (language === undefined || this.languageOf[word] === language) && !from.includes(word)
+    )
+  }
+
+  /** The closest words of any language. All languages of a word ask for them, one after another. */
+  private listClosest(word: number): Edge[] {
+    if (this.closest.word !== word) {
+      this.closest = { word, edges: this.follow([word]) }
+    }
+    return this.closest.edges
   }
 
   /** Raise the links that words of other languages also have. A voter counts by how close it is. */
@@ -182,6 +228,9 @@ export class MeaningGraph implements LinkedWords {
 
 /** Sort the best first. Equal ones keep the order of the words, so that every build is the same. */
 function sortEdges(edges: Edge[]): Edge[] {
-  const rounded = edges.map((edge) => ({ ...edge, score: round(edge.score, 3) }))
-  return orderBy(rounded, ['score', 'to'], ['desc', 'asc'])
+  for (const edge of edges) {
+    edge.score = round(edge.score, 3)
+  }
+  // oxlint-disable-next-line no-array-sort -- the list is new, and a copy would be garbage
+  return edges.sort((a, b) => b.score - a.score || a.to - b.to)
 }

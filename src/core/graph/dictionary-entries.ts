@@ -16,7 +16,7 @@ export class DictionaryEntries {
   /** The number of each entry, by the hash of its provider and meaning. */
   private readonly entryNumbers = new Map<number, number>()
   private readonly providerBits: number[] = []
-  private readonly pairs = { lists: [] as number[], values: [] as number[] }
+  private pairs: { lists: number[]; values: number[] } = { lists: [], values: [] }
 
   /** Add links of one language. All links of a language have to come before those of the next. */
   add(links: StoredLink[]): void {
@@ -35,9 +35,16 @@ export class DictionaryEntries {
     }
   }
 
-  /** The words of each entry. */
-  listWords(): NumberLists {
-    return new NumberLists(this.entryNumbers.size, this.pairs)
+  /**
+   * The words of each entry. Call it once, after the last `add`: it lets go of everything that only
+   * numbering needed, which is most of the memory.
+   */
+  takeWords(): NumberLists {
+    const words = new NumberLists(this.entryNumbers.size, this.pairs)
+    this.entryNumbers.clear()
+    this.wordNumbers.clear()
+    this.pairs = { lists: [], values: [] }
+    return words
   }
 
   /** The provider of an entry, as the bit it has in an edge. */
