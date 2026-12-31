@@ -51,6 +51,29 @@ const wikdict: Record<string, string[][]> = {
   'de-en': [],
 }
 
+/** Meaning number, then the word. */
+const panlex: Record<string, string[][]> = {
+  arb: [
+    ['1', 'قطة'],
+    ['1', 'qitta'],
+  ],
+  spa: [
+    ['1', 'gato'],
+    ['1', 'gato doméstico'],
+    ['2', 'chucho'],
+  ],
+}
+
+/** Base word, then its form. */
+const unimorph: Record<string, string[][]> = {
+  eng: [['heart', 'hearts']],
+  spa: [
+    ['libro', 'libro'],
+    ['libro', 'libros'],
+    ['escribir', 'he escrito'],
+  ],
+}
+
 /** Answer the downloads of the providers with a few words. An unknown address gives a 404. */
 export async function fakeDownloads(address: string): Promise<Response> {
   const [, wordnetFile] = /\/wns\/(.+)\.tab$/.exec(address) ?? []
@@ -59,6 +82,32 @@ export async function fakeDownloads(address: string): Promise<Response> {
     return new Response(
       wordnetRows.map(([meaning, word]) => `${meaning}\tlemma\t${word}`).join('\n'),
     )
+  }
+
+  const [, panlexFile] = /\/data\/(\w+)\.tsv$/.exec(address) ?? []
+  if (panlexFile) {
+    const rows = panlex[panlexFile] ?? []
+    return new Response(
+      [
+        'id\tlangvar\ttxt\ttxt_degr\tmeaning\tlangvar_uid',
+        ...rows.map(
+          ([meaning, word]) => `7\t7\t${word}\t${word}\t${meaning}\t${panlexFile}-000`,
+        ),
+      ].join('\n'),
+    )
+  }
+
+  const [, unimorphFile] = /\/unimorph\/(\w+)\//.exec(address) ?? []
+  if (unimorphFile) {
+    const rows = unimorph[unimorphFile] ?? [['a', 'b']]
+    return new Response(rows.map(([base, form]) => `${base}\t${form}\tN;PL`).join('\n'))
+  }
+
+  if (address.endsWith('/lemmatization-es.txt')) {
+    return new Response('corazón\tcorazones\r\n')
+  }
+  if (address.includes('/lemmatization-')) {
+    return new Response('')
   }
 
   const [, pair] = /\/(\w\w-\w\w)\.sqlite3$/.exec(address) ?? []

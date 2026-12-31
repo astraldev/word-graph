@@ -33,6 +33,23 @@ it('connects two languages that come from different providers', async () => {
   expect(body.words).toEqual(['Buch'])
 })
 
+it.each([
+  { word: 'قطة', from: 'ar', to: 'es', found: ['gato'] },
+  { word: 'gato', from: 'es', to: 'ar', found: ['قطة'] },
+])('connects $from to $to through PanLex, without words in other letters', async (lookup) => {
+  const { found, ...query } = lookup
+  const { body } = await ask('/v1/words', query)
+
+  expect(body.words).toEqual(found)
+  expect(body.meta.sources).toEqual(['panlex'])
+})
+
+it('leaves out a PanLex word that no other language shares', async () => {
+  const { body } = await ask('/v1/words', { word: 'chucho', from: 'es', to: 'ar' })
+
+  expect(body.meta.match).toBeNull()
+})
+
 it('guesses nothing for a word without a translation in a connected language', async () => {
   const { body } = await ask('/v1/words', { word: 'ledger', from: 'en', to: 'es' })
 
@@ -84,6 +101,23 @@ it('finds a word typed without its accents, and says so', async () => {
   expect(body.meta.match).toBe('plain')
 })
 
+it.each([
+  ['libros', 'book'],
+  ['corazones', 'heart'],
+])('finds the base word of the form `%s`, and says so', async (word, translation) => {
+  const { body } = await ask('/v1/words', { word, from: 'es', to: 'en' })
+
+  expect(body.words).toEqual([translation])
+  expect(body.meta.match).toBe('form')
+})
+
+it('finds a form typed with a capital', async () => {
+  const { body } = await ask('/v1/words', { word: 'Libros', from: 'es', to: 'en' })
+
+  expect(body.words).toEqual(['book'])
+  expect(body.meta.match).toBe('plain')
+})
+
 it('answers with an empty list for a word it does not have', async () => {
   const { status, body } = await ask('/v1/words', { word: 'zzz', from: 'en', to: 'es' })
 
@@ -112,6 +146,16 @@ it.each([
     param,
     message: expect.any(String),
   })
+})
+
+it('lets an answer be reused, but not an error', async () => {
+  const answer = await ask('/v1/words', { word: 'book', from: 'en', to: 'es' })
+  const error = await ask('/v1/words', { word: 'book', from: 'en', to: 'xx' })
+  const page = await open('/v1/words', { word: 'book', from: 'en', to: 'es' })
+
+  expect(answer.cache).toContain('public')
+  expect(page.cache).toContain('public')
+  expect(error.cache).toBeNull()
 })
 
 it('answers a browser with a page that has the words', async () => {

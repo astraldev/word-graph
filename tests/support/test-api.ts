@@ -6,7 +6,7 @@ import { H3 } from 'nitro/h3'
 import { afterAll, beforeAll, vi } from 'vitest'
 
 import { addLanguage } from '#src/add-language.ts'
-import { providers } from '#src/providers.ts'
+import { formProviders, wordProviders } from '#src/providers.ts'
 import { SqliteStore } from '#src/storage/sqlite/sqlite-store.ts'
 
 import { fakeDownloads } from './fake-downloads.ts'
@@ -33,7 +33,7 @@ export function useTestApi() {
 
     const store = SqliteStore.create(databasePath)
     for (const language of ['ar', 'de', 'en', 'es', 'fr']) {
-      await addLanguage(language, { providers, store })
+      await addLanguage(language, { wordProviders, formProviders, store })
     }
 
     // The routes open the database as they load, so they load after it is filled.
@@ -54,11 +54,19 @@ export function useTestApi() {
       const response = await app.request(`${path}?${new URLSearchParams(query)}`, {
         headers: { accept: 'text/html' },
       })
-      return { status: response.status, page: await response.text() }
+      return {
+        status: response.status,
+        cache: response.headers.get('cache-control'),
+        page: await response.text(),
+      }
     },
     async ask(path: string, query: Record<string, string> = {}) {
       const response = await app.request(`${path}?${new URLSearchParams(query)}`)
-      return { status: response.status, body: await response.json() }
+      return {
+        status: response.status,
+        cache: response.headers.get('cache-control'),
+        body: await response.json(),
+      }
     },
   }
 }
