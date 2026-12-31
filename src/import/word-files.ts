@@ -1,6 +1,8 @@
 import { mkdir, readdir, readFile, writeFile } from 'node:fs/promises'
 import { join } from 'node:path'
 
+import { uniq } from 'es-toolkit'
+
 import type { StoredForm } from '#src/core/contracts/form-provider.ts'
 import type { StoredLink } from '#src/core/contracts/word-provider.ts'
 
@@ -83,7 +85,7 @@ async function writeEntries(folder: string, entries: Entry[]): Promise<void> {
 
   for (const [provider, items] of Map.groupBy(entries, (entry) => entry.provider)) {
     const lines = [...Map.groupBy(items, (entry) => entry.word)].map(([word, group]) =>
-      [word, ...[...new Set(group.map(({ item }) => item))].toSorted()].join('\t'),
+      [word, ...uniq(group.map(({ item }) => item)).toSorted()].join('\t'),
     )
     await writeFile(join(folder, `${provider}.tsv`), `${lines.toSorted().join('\n')}\n`)
   }

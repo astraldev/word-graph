@@ -1,3 +1,5 @@
+import { orderBy, round, sumBy, uniq } from 'es-toolkit'
+
 import type { StoredLink } from '#src/core/contracts/word-provider.ts'
 import type { Edge, LinkedWords, Word } from '#src/core/contracts/word-writer.ts'
 
@@ -28,10 +30,10 @@ export class MeaningGraph implements LinkedWords {
   private readonly connected = new Set<string>()
 
   constructor(links: StoredLink[]) {
-    this.providers = [...new Set(links.map((link) => link.provider))].toSorted()
+    this.providers = uniq(links.map((link) => link.provider)).toSorted()
     const meanings = this.joinMeanings(links)
 
-    this.languages = [...new Set(this.words.map((word) => word.language))].toSorted()
+    this.languages = uniq(this.words.map((word) => word.language)).toSorted()
     this.meanings = this.words.map(() => [])
     for (const meaning of meanings) {
       for (const word of meaning.words) {
@@ -138,7 +140,7 @@ export class MeaningGraph implements LinkedWords {
   /** Raise the links that words of other languages also have. A voter counts by how close it is. */
   private addVotes(edges: Edge[], election: { voters: Edge[]; language: string }): Edge[] {
     const { voters, language } = election
-    const closeness = voters.reduce((sum, voter) => sum + voter.score, 0)
+    const closeness = sumBy(voters, (voter) => voter.score)
     const raises = new Map<number, number>()
 
     for (const voter of voters) {
@@ -175,7 +177,6 @@ export class MeaningGraph implements LinkedWords {
 
 /** Sort the best first. Equal ones keep the order of the words, so that every build is the same. */
 function sortEdges(edges: Edge[]): Edge[] {
-  return edges
-    .map((edge) => ({ ...edge, score: Math.round(edge.score * 1000) / 1000 }))
-    .toSorted((a, b) => b.score - a.score || a.to - b.to)
+  const rounded = edges.map((edge) => ({ ...edge, score: round(edge.score, 3) }))
+  return orderBy(rounded, ['score', 'to'], ['desc', 'asc'])
 }

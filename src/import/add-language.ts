@@ -1,3 +1,5 @@
+import { uniqBy } from 'es-toolkit'
+
 import type { FormProvider, StoredForm } from '#src/core/contracts/form-provider.ts'
 import type { StoredLink, WordProvider } from '#src/core/contracts/word-provider.ts'
 import { isSingleWord, normalizeSpelling } from '#src/core/spelling.ts'
@@ -82,13 +84,6 @@ function joinForms(
   added: StoredForm[],
 ): StoredForm[] {
   const bases = new Set(words.links.map((link) => link.spelling))
-  const forms = new Map<string, StoredForm>()
-
-  for (const form of [...words.forms, ...added]) {
-    const key = `${form.base} ${form.spelling}`
-    if (bases.has(form.base) && !forms.has(key)) {
-      forms.set(key, form)
-    }
-  }
-  return [...forms.values()]
+  const forms = [...words.forms, ...added].filter((form) => bases.has(form.base))
+  return uniqBy(forms, (form) => `${form.base} ${form.spelling}`)
 }

@@ -1,3 +1,5 @@
+import { orderBy, round, uniq } from 'es-toolkit'
+
 import type { Language, Translation, WordStore } from '#src/core/contracts/word-store.ts'
 import { normalizeSpelling, toPlain } from '#src/core/spelling.ts'
 
@@ -46,8 +48,8 @@ export class WordGraph {
     return {
       words: translations.map((item) => item.spelling),
       match,
-      confidence: Math.round(confidence * 100) / 100,
-      sources: [...new Set(translations.flatMap((item) => item.providers))].toSorted(),
+      confidence: round(confidence, 2),
+      sources: uniq(translations.flatMap((item) => item.providers)).toSorted(),
     }
   }
 
@@ -58,7 +60,7 @@ export class WordGraph {
   async findInText(query: WordQuery, text: string): Promise<string[]> {
     const { words } = await this.find(query)
     const answers = new Set(words.map(toPlain))
-    const textWords = [...new Set(normalizeSpelling(text).match(WORDS) ?? [])]
+    const textWords = uniq(normalizeSpelling(text).match(WORDS) ?? [])
 
     const translates = await Promise.all(
       textWords.map(async (word) => {
@@ -86,9 +88,8 @@ export class WordGraph {
         providers: [...item.providers, ...(known?.providers ?? [])],
       })
     }
-    return [...joined.values()]
-      .filter((item) => !ids.includes(item.wordId))
-      .toSorted((a, b) => b.score - a.score || a.wordId - b.wordId)
+    const others = [...joined.values()].filter((item) => !ids.includes(item.wordId))
+    return orderBy(others, ['score', 'wordId'], ['desc', 'asc'])
   }
 
   /**

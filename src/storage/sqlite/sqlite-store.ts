@@ -2,6 +2,7 @@ import Database from 'better-sqlite3'
 import { and, eq, sql } from 'drizzle-orm'
 import { drizzle } from 'drizzle-orm/better-sqlite3'
 import type { BetterSQLite3Database } from 'drizzle-orm/better-sqlite3'
+import { uniq } from 'es-toolkit'
 
 import type { Language, Translation, WordStore } from '#src/core/contracts/word-store.ts'
 import { toPlain } from '#src/core/spelling.ts'
@@ -60,11 +61,11 @@ export class SqliteStore implements WordStore {
   }
 
   async findPlainBaseWords(language: string, plain: string): Promise<number[]> {
-    return [...new Set(this.listFormRows(language, plain).map((row) => row.id))]
+    return uniq(this.listFormRows(language, plain).map((row) => row.id))
   }
 
   async listBases(language: string, form: string): Promise<string[]> {
-    return [...new Set(this.listFormRows(language, toPlain(form)).map((row) => row.base))]
+    return uniq(this.listFormRows(language, toPlain(form)).map((row) => row.base))
   }
 
   async listTranslations(wordId: number, language: string): Promise<Translation[]> {

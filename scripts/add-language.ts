@@ -1,5 +1,6 @@
 import { defineCommand, runMain } from 'citty'
 import { consola } from 'consola'
+import { difference, uniq } from 'es-toolkit'
 
 import { databasePath, wordsFolder } from '#src/config.ts'
 import { addLanguage } from '#src/import/add-language.ts'
@@ -20,11 +21,11 @@ const command = defineCommand({
     },
   },
   async run({ args }) {
-    const available = new Set(wordProviders.flatMap((provider) => provider.languages))
-    const unknown = args._.filter((language) => !available.has(language))
+    const available = uniq(wordProviders.flatMap((provider) => provider.languages))
+    const unknown = difference(args._, available)
     if (unknown.length > 0) {
       consola.error(
-        `No words for ${unknown.join(', ')}. Use any of: ${[...available].toSorted().join(' ')}`,
+        `No words for ${unknown.join(', ')}. Use any of: ${available.toSorted().join(' ')}`,
       )
       process.exitCode = 1
       return

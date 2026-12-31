@@ -2,6 +2,7 @@ import { readFile, writeFile } from 'node:fs/promises'
 
 import { defineCommand, runMain } from 'citty'
 import { consola } from 'consola'
+import { difference } from 'es-toolkit'
 
 import { databasePath } from '#src/config.ts'
 import { WordGraph } from '#src/core/graph/word-graph.ts'
@@ -26,7 +27,7 @@ const command = defineCommand({
   async run({ args }) {
     const graph = new WordGraph(openWords(databasePath))
     const languages = (await graph.listLanguages()).map((language) => language.code)
-    const unknown = [args.from, args.to].filter((language) => !languages.includes(language))
+    const unknown = difference([args.from, args.to], languages)
     if (unknown.length > 0) {
       consola.error(`No words for ${unknown.join(', ')}. Use any of: ${languages.join(' ')}`)
       process.exitCode = 1
