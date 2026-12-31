@@ -15,8 +15,8 @@ export interface WordQuery {
 export interface FoundWords {
   /** Words with the same meaning, best first. */
   words: string[]
-  /** How the word was found: as written, or without accents and capitals. */
-  match: 'exact' | 'plain' | null
+  /** How the word was found: as written, as a form of its base word, or without accents and capitals. */
+  match: 'exact' | 'form' | 'plain' | null
   /** How likely the first word is right, from 0 to 1. */
   confidence: number
   /** Names of the providers the words came from. */
@@ -119,12 +119,23 @@ export class WordGraph {
   private async findIds(
     query: WordQuery,
   ): Promise<{ ids: number[]; match: FoundWords['match'] }> {
-    const exact = await this.store.findWords(query.from, normalizeSpelling(query.word))
-    if (exact.length > 0) {
-      return { ids: exact, match: 'exact' }
+    const { from } = query
+    const spelling = normalizeSpelling(query.word)
+    const words = await this.store.findWords(from, spelling)
+    if (words.length > 0) {
+      return { ids: words, match: 'exact' }
     }
 
-    const plain = await this.store.findPlainWords(query.from, toPlain(query.word))
-    return { ids: plain, match: plain.length > 0 ? 'plain' : null }
+    // Only for a word that is not listed itself. Always adding the base words made base words worse.
+    const bases = await this.store.findBaseWords(from, spelling)
+    if (bases.length > 0) {
+      return { ids: bases, match: 'form' }
+    }
+
+    const plain = toPlain(query.word)
+    const plainWords = await this.store.findPlainWords(from, plain)
+    const ids =
+      plainWords.length > 0 ? plainWords : await this.store.findPlainBaseWords(from, plain)
+    return { ids, match: ids.length > 0 ? 'plain' : null }
   }
 }
