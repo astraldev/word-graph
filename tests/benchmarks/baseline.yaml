@@ -12,7 +12,7 @@ look_up:
   an_unknown_word: 0.092
   the_words_of_a_sentence_in_its_translation: 2.518
 request:
-  json_without_a_stored_answer: 0.151
-  a_page_without_a_stored_answer: 0.212
-  json_with_a_stored_answer: 0.064
-  an_invalid_language: 0.027
+  json_without_a_stored_answer: 0.156
+  a_page: 0.214
+  json_with_a_stored_answer: 0.038
+  an_invalid_language: 0.03

@@ -184,9 +184,6 @@ importers:
       nitro:
         specifier: ^3.0.26122300
         version: 3.0.26122300
-      rendu:
-        specifier: ^0.1.2
-        version: 0.1.2
       valibot:
         specifier: ^1.6.0
         version: 1.6.0(typescript@7.1.2)
@@ -2142,10 +2139,6 @@ packages:
     resolution: {integrity: sha512-Kko+Y5XQ6fM+Ce3dq3m9YGxnacYZYl9cA1wZjaF3Vbry2L3i1qVg8+CAgNPsXRArPMUMCaOR7oa9Nqntc43JKA==}
     engines: {node: '>= 20.19.0'}
 
-  rendu@0.1.2:
-    resolution: {integrity: sha512-kf7g14DnK0SbpSVHkGTYfsOM4noCZ3Y1vDQNosKoo3YfYRQPY1tDRRNWXwVNS0sRcbgCLRSkJR+x0HnMR7QEyA==}
-    hasBin: true
-
   require-from-string@2.0.2:
     resolution: {integrity: sha512-Xf0nWe6RseziFMu+Ap9biiUbmplq6S9/p+7w7YXP/JBHhrUDDUhwa+vANyubuqfZWTveU//DYVGsDG7RKL/vEw==}
     engines: {node: '>=0.10.0'}
@@ -3787,10 +3780,6 @@ snapshots:
   quansync@1.0.0: {}
 
   readdirp@5.1.1: {}
-
-  rendu@0.1.2:
-    dependencies:
-      srvx: 1.0.11
 
   require-from-string@2.0.2: {}
 

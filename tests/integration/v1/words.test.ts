@@ -1,6 +1,6 @@
 import { expect, it } from 'vitest'
 
-import { readValues, useTestApi } from '#tests/support/test-api.ts'
+import { useTestApi } from '#tests/support/test-api.ts'
 
 const { ask, open } = useTestApi()
 
@@ -151,25 +151,14 @@ it.each([
 it('lets an answer be reused, but not an error', async () => {
   const answer = await ask('/v1/words', { word: 'book', from: 'en', to: 'es' })
   const error = await ask('/v1/words', { word: 'book', from: 'en', to: 'xx' })
-  const page = await open('/v1/words', { word: 'book', from: 'en', to: 'es' })
 
   expect(answer.cache).toContain('public')
-  expect(page.cache).toContain('public')
   expect(error.cache).toBeNull()
 })
 
-it('answers a browser with a page that has the words', async () => {
-  const { status, page } = await open('/v1/words', { word: 'heart', from: 'en', to: 'es' })
+it('sends a browser to the page with the same question', async () => {
+  const { status, location } = await open('/v1/words', { word: 'heart', from: 'en', to: 'es' })
 
-  expect(status).toBe(200)
-  expect(readValues(page)).toContain('corazón')
-})
-
-it('shows a browser what is wrong, and never runs what was typed', async () => {
-  const typed = '"><script>alert(1)</script>'
-  const { status, page } = await open('/v1/words', { word: typed, from: 'en', to: 'es' })
-
-  expect(status).toBe(400)
-  expect(page).toContain('data-view="message"')
-  expect(page).not.toContain('<script>')
+  expect(status).toBe(302)
+  expect(location).toBe('/?word=heart&from=en&to=es')
 })
