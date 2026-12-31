@@ -1,0 +1,110 @@
+import { mkdirSync } from 'node:fs'
+import { dirname } from 'node:path'
+import { fileURLToPath } from 'node:url'
+
+import Database from 'better-sqlite3'
+import { sql } from 'drizzle-orm'
+import { drizzle } from 'drizzle-orm/better-sqlite3'
+import type { BetterSQLite3Database } from 'drizzle-orm/better-sqlite3'
+import { migrate } from 'drizzle-orm/better-sqlite3/migrator'
+
+import type { WordForm } from '#src/core/form-provider.ts'
+import type { MeaningGraph } from '#src/core/meaning-graph.ts'
+import { toPlain } from '#src/core/spelling.ts'
+
+import { edges, forms, providers, words } from './schema.ts'
+
+/** Fills a new SQLite file with the graph. */
+export class SqliteWriter {
+  private readonly file: Database.Database
+  private readonly db: BetterSQLite3Database
+  /** The id of each word, by language and spelling. */
+  private readonly ids = new Map<string, number>()
+
+  private constructor(file: Database.Database) {
+    this.file = file
+    this.db = drizzle(file)
+  }
+
+  static create(path: string): SqliteWriter {
+    mkdirSync(dirname(path), { recursive: true })
+    const writer = new SqliteWriter(new Database(path))
+    migrate(writer.db, {
+      migrationsFolder: fileURLToPath(new URL('migrations', import.meta.url)),
+    })
+    return writer
+  }
+
+  /** Save the words with all links between them. */
+  saveWords(graph: MeaningGraph): void {
+    const saveWord = this.db
+      .insert(words)
+      .values({
+        id: sql.placeholder('id'),
+        language: sql.placeholder('language'),
+        spelling: sql.placeholder('spelling'),
+        plain: sql.placeholder('plain'),
+      })
+      .prepare()
+    const saveEdge = this.db
+      .insert(edges)
+      .values({
+        wordId: sql.placeholder('wordId'),
+        language: sql.placeholder('language'),
+        place: sql.placeholder('place'),
+        otherId: sql.placeholder('otherId'),
+        score: sql.placeholder('score'),
+        providers: sql.placeholder('providers'),
+      })
+      .prepare()
+
+    this.db.transaction((tx) => {
+      for (const [index, name] of graph.providers.entries()) {
+        tx.insert(providers)
+          .values({ bit: 1 << index, name })
+          .run()
+      }
+      for (const [id, { language, spelling }] of graph.words.entries()) {
+        saveWord.run({ id, language, spelling, plain: toPlain(spelling) })
+        this.ids.set(`${language} ${spelling}`, id)
+      }
+      for (const wordId of graph.words.keys()) {
+        for (const language of graph.languages) {
+          for (const [place, edge] of graph.listEdges(wordId, language).entries()) {
+            saveEdge.run({
+              wordId,
+              language,
+              place,
+              otherId: edge.to,
+              score: Math.round(edge.score * 1000),
+              providers: edge.providers,
+            })
+          }
+        }
+      }
+    })
+  }
+
+  /** Save the forms of a language, after its words. */
+  saveForms(language: string, added: WordForm[]): void {
+    const saveForm = this.db
+      .insert(forms)
+      .values({
+        plain: sql.placeholder('plain'),
+        wordId: sql.placeholder('wordId'),
+        spelling: sql.placeholder('spelling'),
+      })
+      .prepare()
+
+    this.db.transaction(() => {
+      for (const { spelling, base } of added) {
+        const wordId = this.ids.get(`${language} ${base}`)
+        saveForm.run({ plain: toPlain(spelling), wordId, spelling })
+      }
+    })
+  }
+
+  close(): void {
+    this.file.close()
+  }
+}

@@ -15,54 +15,49 @@ export const words = sqliteTable(
   ],
 )
 
-export const meanings = sqliteTable(
-  'meanings',
-  {
-    id: integer('id').primaryKey(),
-    provider: text('provider').notNull(),
-    /** Identifies the meaning within its provider. */
-    key: text('key').notNull(),
-  },
-  (table) => [unique().on(table.provider, table.key)],
-)
-
 /**
- * Which words have which meaning. The migration adds `WITHOUT ROWID` to this table and to `forms`, which
- * drizzle cannot express. It saves a second copy of each row.
+ * Leads from each word to the words that mean the same, best first in each language.
+ *
+ * The migration adds `WITHOUT ROWID` to this table and to `forms`, which drizzle cannot express. The
+ * rows then lie in the order of their key, so all answers to a question are read in one go.
  */
-export const links = sqliteTable(
-  'links',
+export const edges = sqliteTable(
+  'edges',
   {
-    meaningId: integer('meaning_id')
-      .notNull()
-      .references(() => meanings.id),
     wordId: integer('word_id')
       .notNull()
       .references(() => words.id),
+    /** Language of the other word. */
+    language: text('language').notNull(),
+    /** Place among the answers in this language, from 0. */
+    place: integer('place').notNull(),
+    otherId: integer('other_id')
+      .notNull()
+      .references(() => words.id),
+    /** The score in thousandths. */
+    score: integer('score').notNull(),
+    /** The providers that link the two words, one bit for each `providers.bit`. */
+    providers: integer('providers').notNull(),
   },
-  (table) => [
-    primaryKey({ columns: [table.meaningId, table.wordId] }),
-    index('links_word').on(table.wordId),
-  ],
+  (table) => [primaryKey({ columns: [table.wordId, table.language, table.place] })],
 )
+
+export const providers = sqliteTable('providers', {
+  bit: integer('bit').primaryKey(),
+  name: text('name').notNull(),
+})
 
 /** The forms of a word that differ from it, such as `libros` for `libro`. */
 export const forms = sqliteTable(
   'forms',
   {
+    /** The spelling without accents and capitals. */
+    plain: text('plain').notNull(),
     /** The base word. */
     wordId: integer('word_id')
       .notNull()
       .references(() => words.id),
     spelling: text('spelling').notNull(),
-    /** The spelling without accents and capitals. */
-    plain: text('plain').notNull(),
-    /** The first provider that listed it. */
-    provider: text('provider').notNull(),
   },
-  (table) => [
-    primaryKey({ columns: [table.wordId, table.spelling] }),
-    index('forms_spelling').on(table.spelling),
-    index('forms_plain').on(table.plain),
-  ],
+  (table) => [primaryKey({ columns: [table.plain, table.wordId, table.spelling] })],
 )
