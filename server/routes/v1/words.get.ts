@@ -1,16 +1,16 @@
 import { defineCachedHandler } from 'nitro/cache'
-import { getValidatedQuery } from 'nitro/h3'
+import { getValidatedQuery, redirect } from 'nitro/h3'
 
-import { wantsPage } from '#server/pages/wants-page.ts'
-import { renderWordsPage } from '#server/pages/words/words.ts'
-import { graph, languages } from '#server/word-graph.ts'
-import { createWordsQuery } from '#server/words-query.ts'
+import { graph } from '#server/word-graph.ts'
+import { WordsQuery } from '#server/words-query.ts'
 
-const WordsQuery = createWordsQuery(languages)
-
-/** Find words that mean the same, best first. A browser gets them as a page. */
+/** Find words that mean the same, best first. A browser is sent to the page with the same question. */
 export default defineCachedHandler(
   async (event) => {
+    if (event.req.headers.get('accept')?.includes('text/html')) {
+      return redirect(`/${event.url.search}`)
+    }
+
     const query = await getValidatedQuery(event, WordsQuery, {
       onError: ({ issues }) => ({
         status: 400,
@@ -21,9 +21,6 @@ export default defineCachedHandler(
 
     const { words, ...details } = await graph.find(query)
 
-    if (wantsPage(event)) {
-      return renderWordsPage(event, { query, words })
-    }
     return { words, meta: { ...query, count: words.length, ...details } }
   },
   {

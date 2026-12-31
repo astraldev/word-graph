@@ -10,5 +10,6 @@ export default defineConfig({
   routeRules: {
     '/fonts/**': { headers: { 'cache-control': 'public, max-age=31536000, immutable' } },
   },
+  renderer: { template: './server/index.html' },
   errorHandler: './server/error-handler.ts',
 })

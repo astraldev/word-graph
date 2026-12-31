@@ -1,0 +1,101 @@
+<!doctype html>
+<script server>
+  import { describePage } from '#server/page.ts'
+  const { status, title, asked, languages, words, message } = await describePage($REQUEST)
+  const [best, ...others] = asked.word ? words : []
+  const shown = asked.word ? others.slice(0, 8) : words
+  const hidden = others.slice(8)
+  $RESPONSE.status = status
+</script>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>{{ title }}</title>
+    <meta name="description" content="Find words that mean the same in another language." />
+    <link rel="icon" href="data:," />
+    <link rel="preload" href="/fonts/geom-latin-wght-normal.woff2" as="font" crossorigin />
+    <link rel="stylesheet" href="/main.css" />
+  </head>
+  <body class="page">
+    <a class="word-link self-start font-medium" href="/">word-graph</a>
+
+    <main class="flex flex-1 flex-col gap-8">
+      <form class="flex flex-col gap-2" action="/" role="search">
+        <div class="field">
+          <input
+            class="field-input"
+            name="word"
+            value="{{ asked.word }}"
+            aria-label="Word"
+            placeholder="Type a word"
+            dir="auto"
+            required
+            autocomplete="off"
+            autocapitalize="none"
+            autocorrect="off"
+            spellcheck="false"
+            enterkeyhint="search"
+            {{ asked.word ? '' : 'autofocus' }}
+          />
+          <button class="button" type="submit">Find</button>
+        </div>
+        <div class="flex items-center gap-3 text-quiet">
+          <div class="menu arrow">
+            <select class="menu-field" name="from" aria-label="Language of the word">
+              <? for (const { code, name } of languages) { ?>
+              <option class="bg-background text-text" value="{{ code }}" data-value="{{ code }}" {{ code === asked.from ? 'selected' : '' }}>{{ name }}</option>
+              <? } ?>
+            </select>
+          </div>
+          <span>to</span>
+          <div class="menu arrow">
+            <select class="menu-field" name="to" aria-label="Language to find words in">
+              <? for (const { code, name } of languages) { ?>
+              <option class="bg-background text-text" value="{{ code }}" data-value="{{ code }}" {{ code === asked.to ? 'selected' : '' }}>{{ name }}</option>
+              <? } ?>
+            </select>
+          </div>
+        </div>
+      </form>
+
+      <? if (words.length > 0) { ?>
+      <section class="flex flex-col gap-2" lang="{{ asked.to }}" dir="auto">
+        <? if (best) { ?>
+        <h1><a class="word-link best" href="{{ best.path }}" data-value="{{ best.word }}">{{ best.word }}</a></h1>
+        <? } else { ?>
+        <h1 class="text-quiet" lang="en" dir="ltr">Find words with the same meaning</h1>
+        <? } ?>
+        <ul class="words">
+          <? for (const { path, word } of shown) { ?>
+          <li><a class="word-link" href="{{ path }}" data-value="{{ word }}"><bdi>{{ word }}</bdi></a></li>
+          <? } ?>
+        </ul>
+        <? if (hidden.length > 0) { ?>
+        <details>
+          <summary class="more" lang="en"><bdi dir="ltr">{{ hidden.length }} more</bdi></summary>
+          <ul class="words">
+            <? for (const { path, word } of hidden) { ?>
+            <li><a class="word-link" href="{{ path }}" data-value="{{ word }}">{{ word }}</a></li>
+            <? } ?>
+          </ul>
+        </details>
+        <? } ?>
+      </section>
+      <? } ?>
+      <? if (message) { ?>
+      <p data-view="message">{{ message }}</p>
+      <? } ?>
+    </main>
+
+    <footer class="text-sm text-quiet">
+      Words from
+      <a class="word-link underline" href="https://www.wikdict.com">WikDict</a>,
+      <a class="word-link underline" href="https://github.com/omwn/omw-data">Open Multilingual Wordnet</a> and
+      <a class="word-link underline" href="https://panlex.org">PanLex</a>. Word forms from
+      <a class="word-link underline" href="https://unimorph.github.io">UniMorph</a> and
+      <a class="word-link underline" href="https://github.com/michmech/lemmatization-lists">Lemmatization lists</a>.
+    </footer>
+  </body>
+</html>

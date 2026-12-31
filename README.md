@@ -50,7 +50,7 @@ GET /v1/words?word=animé&from=fr&to=en
   found without its accents or capitals, and `null` when it was not found.
 - `confidence` is how likely the first word is right, from 0 to 1.
 
-Browsers get a page at the same address. The search page is at `/`.
+`/` is a page to look up words. A browser that opens the address above is sent there.
 
 ## Look up many words at once
 
