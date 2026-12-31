@@ -10,13 +10,19 @@ import { migrate } from 'drizzle-orm/better-sqlite3/migrator'
 import { alias } from 'drizzle-orm/sqlite-core'
 
 import { toPlain } from '#src/core/spelling.ts'
-import type { Language, SharedMeaning, StoredLink, WordStore } from '#src/core/word-store.ts'
+import type {
+  Language,
+  SharedMeaning,
+  StoredForm,
+  StoredLink,
+  WordStore,
+} from '#src/core/word-store.ts'
 
-import { links, meanings, words } from './schema.ts'
+import { forms, links, meanings, words } from './schema.ts'
 
 /** Keeps the graph in one SQLite file. */
 export class SqliteStore implements WordStore {
-  private readonly db: BetterSQLite3Database
+  private readonly db: BetterSQLite3Database & { $client: Database.Database }
 
   private constructor(file: Database.Database) {
     this.db = drizzle(file)
@@ -37,8 +43,11 @@ export class SqliteStore implements WordStore {
     return store
   }
 
+  close(): void {
+    this.db.$client.close()
+  }
+
   async saveLinks(added: StoredLink[]): Promise<void> {
-    // The update changes nothing, but makes SQLite return the id of a row that already exists.
     const saveWord = this.db
       .insert(words)
       .values({
@@ -46,23 +55,28 @@ export class SqliteStore implements WordStore {
         spelling: sql.placeholder('spelling'),
         plain: sql.placeholder('plain'),
       })
-      .onConflictDoUpdate({
-        target: [words.language, words.spelling],
-        set: { plain: sql`excluded.plain` },
-      })
+      .onConflictDoNothing()
       .returning({ id: words.id })
       .prepare()
+    const findWord = this.prepareFindWord()
     const saveMeaning = this.db
       .insert(meanings)
       .values({
         provider: sql.placeholder('provider'),
         key: sql.placeholder('key'),
       })
-      .onConflictDoUpdate({
-        target: [meanings.provider, meanings.key],
-        set: { key: sql`excluded.key` },
-      })
+      .onConflictDoNothing()
       .returning({ id: meanings.id })
+      .prepare()
+    const findMeaning = this.db
+      .select({ id: meanings.id })
+      .from(meanings)
+      .where(
+        and(
+          eq(meanings.provider, sql.placeholder('provider')),
+          eq(meanings.key, sql.placeholder('key')),
+        ),
+      )
       .prepare()
     const saveLink = this.db
       .insert(links)
@@ -73,20 +87,95 @@ export class SqliteStore implements WordStore {
     this.db.transaction(() => {
       for (const link of added) {
         const { language, spelling, provider, meaning: key } = link
-        const word = saveWord.get({ language, spelling, plain: toPlain(spelling) })
-        const meaning = saveMeaning.get({ provider, key })
+        // A row that exists is not written again, so a second import leaves the same file.
+        const word =
+          findWord.get({ language, spelling }) ??
+          saveWord.get({ language, spelling, plain: toPlain(spelling) })
+        const meaning =
+          findMeaning.get({ provider, key }) ?? saveMeaning.get({ provider, key })
         saveLink.run({ meaningId: meaning.id, wordId: word.id })
       }
     })
+  }
+
+  async saveForms(added: StoredForm[]): Promise<void> {
+    const saveForm = this.db
+      .insert(forms)
+      .values({
+        wordId: sql.placeholder('wordId'),
+        spelling: sql.placeholder('spelling'),
+        plain: sql.placeholder('plain'),
+        provider: sql.placeholder('provider'),
+      })
+      .onConflictDoNothing()
+      .prepare()
+    const findWord = this.prepareFindWord()
+
+    this.db.transaction(() => {
+      for (const { language, spelling, base, provider } of added) {
+        const word = findWord.get({ language, spelling: base })
+        if (word) {
+          saveForm.run({ wordId: word.id, spelling, plain: toPlain(spelling), provider })
+        }
+      }
+    })
+  }
+
+  private prepareFindWord() {
+    return this.db
+      .select({ id: words.id })
+      .from(words)
+      .where(
+        and(
+          eq(words.language, sql.placeholder('language')),
+          eq(words.spelling, sql.placeholder('spelling')),
+        ),
+      )
+      .prepare()
+  }
+
+  async listLinks(language: string): Promise<StoredLink[]> {
+    return this.db
+      .select({
+        language: words.language,
+        spelling: words.spelling,
+        provider: meanings.provider,
+        meaning: meanings.key,
+      })
+      .from(words)
+      .innerJoin(links, eq(links.wordId, words.id))
+      .innerJoin(meanings, eq(meanings.id, links.meaningId))
+      .where(eq(words.language, language))
+      .orderBy(words.spelling, meanings.provider, meanings.key)
+      .all()
+  }
+
+  async listForms(language: string): Promise<StoredForm[]> {
+    return this.db
+      .select({
+        language: words.language,
+        base: words.spelling,
+        spelling: forms.spelling,
+        provider: forms.provider,
+      })
+      .from(words)
+      .innerJoin(forms, eq(forms.wordId, words.id))
+      .where(eq(words.language, language))
+      .orderBy(words.spelling, forms.spelling)
+      .all()
   }
 
   async listLanguages(): Promise<Language[]> {
     return this.db
       .select({
         code: words.language,
-        longestWord: sql<number>`max(length(${words.spelling}))`,
+        longestWord: sql<number>`max(
+          max(length(${words.spelling})),
+          coalesce(max(length(${forms.spelling})), 0)
+        )`,
       })
       .from(words)
+      .leftJoin(forms, eq(forms.wordId, words.id))
       .groupBy(words.language)
       .orderBy(words.language)
       .all()
@@ -106,6 +195,26 @@ export class SqliteStore implements WordStore {
       .select({ id: words.id })
       .from(words)
       .where(and(eq(words.language, language), eq(words.plain, plain)))
+      .all()
+      .map((word) => word.id)
+  }
+
+  async findBaseWords(language: string, form: string): Promise<number[]> {
+    return this.db
+      .select({ id: words.id })
+      .from(forms)
+      .innerJoin(words, eq(words.id, forms.wordId))
+      .where(and(eq(forms.spelling, form), eq(words.language, language)))
+      .all()
+      .map((word) => word.id)
+  }
+
+  async findPlainBaseWords(language: string, plain: string): Promise<number[]> {
+    return this.db
+      .select({ id: words.id })
+      .from(forms)
+      .innerJoin(words, eq(words.id, forms.wordId))
+      .where(and(eq(forms.plain, plain), eq(words.language, language)))
       .all()
       .map((word) => word.id)
   }

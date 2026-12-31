@@ -1,9 +1,84 @@
 {
   "version": "6",
   "dialect": "sqlite",
-  "id": "0373684b-1d76-488d-bb0b-b122c16ce910",
+  "id": "0cf8d8b8-6fc0-4c10-9550-d37fe910adfa",
   "prevId": "00000000-0000-0000-0000-000000000000",
   "tables": {
+    "forms": {
+      "name": "forms",
+      "columns": {
+        "word_id": {
+          "name": "word_id",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "spelling": {
+          "name": "spelling",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "plain": {
+          "name": "plain",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "provider": {
+          "name": "provider",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        }
+      },
+      "indexes": {
+        "forms_spelling": {
+          "name": "forms_spelling",
+          "columns": [
+            "spelling"
+          ],
+          "isUnique": false
+        },
+        "forms_plain": {
+          "name": "forms_plain",
+          "columns": [
+            "plain"
+          ],
+          "isUnique": false
+        }
+      },
+      "foreignKeys": {
+        "forms_word_id_words_id_fk": {
+          "name": "forms_word_id_words_id_fk",
+          "tableFrom": "forms",
+          "tableTo": "words",
+          "columnsFrom": [
+            "word_id"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "no action",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {
+        "forms_word_id_spelling_pk": {
+          "columns": [
+            "word_id",
+            "spelling"
+          ],
+          "name": "forms_word_id_spelling_pk"
+        }
+      },
+      "uniqueConstraints": {},
+      "checkConstraints": {}
+    },
     "links": {
       "name": "links",
       "columns": {
