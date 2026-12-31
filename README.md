@@ -91,6 +91,14 @@ them, there would be nothing to link. [data/LICENSE.md](./data/LICENSE.md) names
 
 ## License
 
-The API is free to use. The code and documents are under the [GPL, version 3 or later](./LICENSE), with
-[additional terms](./NOTICE.md): keep the credit, do not pretend to be word-graph, and use a name of your own.
-The words have [their own licenses](./data/LICENSE.md).
+The API is free to use. The code and documents are under the [Apache License 2.0](./LICENSE). You can use and change
+them, also in a closed product, as long as you:
+
+- keep the license and the [notice](./NOTICE), which credit word-graph
+- say which files you changed
+- use a name and a logo of your own, because the license gives no right to those of word-graph
+
+If you run it as a service, a visible "Based on word-graph" with a link is welcome.
+
+The words have [their own licenses](./data/LICENSE.md). Some of them ask you to share changed word lists under the same
+license.
