@@ -56,11 +56,13 @@ const panlex: Record<string, string[][]> = {
   arb: [
     ['1', 'قطة'],
     ['1', 'qitta'],
+    ['3', 'قلوب'],
   ],
   spa: [
     ['1', 'gato'],
     ['1', 'gato doméstico'],
     ['2', 'chucho'],
+    ['3', 'corazones'],
   ],
 }
 

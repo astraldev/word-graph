@@ -4,11 +4,10 @@ import { join } from 'node:path'
 
 import { afterAll, beforeAll, expect, it, vi } from 'vitest'
 
-import { addLanguage } from '#src/add-language.ts'
 import { WordGraph } from '#src/core/graph.ts'
 import { makeMap } from '#src/make-map.ts'
-import { formProviders, wordProviders } from '#src/providers.ts'
 import { SqliteStore } from '#src/storage/sqlite/sqlite-store.ts'
+import { buildWords } from '#tests/support/build-words.ts'
 import { fakeDownloads } from '#tests/support/fake-downloads.ts'
 
 const folder = mkdtempSync(join(tmpdir(), 'word-graph-'))
@@ -16,11 +15,8 @@ let graph: WordGraph
 
 beforeAll(async () => {
   vi.stubGlobal('fetch', fakeDownloads)
-  const store = SqliteStore.create(join(folder, 'words.sqlite'))
-  for (const language of ['ar', 'en', 'es', 'fr']) {
-    await addLanguage(language, { wordProviders, formProviders, store })
-  }
-  graph = new WordGraph(store)
+  const path = await buildWords(folder, ['ar', 'en', 'es', 'fr'])
+  graph = new WordGraph(SqliteStore.open(path))
 })
 
 afterAll(() => {

@@ -5,10 +5,7 @@ import { join } from 'node:path'
 import { H3 } from 'nitro/h3'
 import { afterAll, beforeAll, vi } from 'vitest'
 
-import { addLanguage } from '#src/add-language.ts'
-import { formProviders, wordProviders } from '#src/providers.ts'
-import { SqliteStore } from '#src/storage/sqlite/sqlite-store.ts'
-
+import { buildWords } from './build-words.ts'
 import { fakeDownloads } from './fake-downloads.ts'
 
 /** List what a page offers, by the `data-value` that its controls and words carry. */
@@ -31,10 +28,7 @@ export function useTestApi() {
     vi.stubGlobal('fetch', fakeDownloads)
     vi.stubEnv('DATABASE_PATH', databasePath)
 
-    const store = SqliteStore.create(databasePath)
-    for (const language of ['ar', 'de', 'en', 'es', 'fr']) {
-      await addLanguage(language, { wordProviders, formProviders, store })
-    }
+    await buildWords(folder, ['ar', 'de', 'en', 'es', 'fr'])
 
     // The routes open the database as they load, so they load after it is filled.
     app.get('/', (await import('#server/routes/index.get.ts')).default)

@@ -1,24 +1,25 @@
-import { mkdtempSync, readFileSync, rmSync } from 'node:fs'
+import { mkdtempSync, rmSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 
 import { afterEach, beforeEach, expect, it, vi } from 'vitest'
 
 import { addLanguage } from '#src/add-language.ts'
+import { buildDatabase } from '#src/build-database.ts'
 import type { FormProvider } from '#src/core/form-provider.ts'
 import { WordGraph } from '#src/core/graph.ts'
 import type { WordProvider } from '#src/core/word-provider.ts'
 import { formProviders, wordProviders } from '#src/providers.ts'
 import { SqliteStore } from '#src/storage/sqlite/sqlite-store.ts'
+import { WordFiles } from '#src/word-files.ts'
+import { buildWords } from '#tests/support/build-words.ts'
 import { fakeDownloads } from '#tests/support/fake-downloads.ts'
 
 let folder: string
-let store: SqliteStore
 
 beforeEach(() => {
   vi.stubGlobal('fetch', fakeDownloads)
   folder = mkdtempSync(join(tmpdir(), 'word-graph-'))
-  store = SqliteStore.create(join(folder, 'words.sqlite'))
 })
 
 afterEach(() => {
@@ -26,14 +27,9 @@ afterEach(() => {
   rmSync(folder, { recursive: true })
 })
 
-async function addAll(): Promise<void> {
-  for (const language of ['ar', 'en', 'es', 'fr']) {
-    await addLanguage(language, { wordProviders, formProviders, store })
-  }
-}
-
 it('saves nothing when one of the providers fails', async () => {
   const [wordnet] = wordProviders
+  const files = new WordFiles(join(folder, 'data'))
   const failing: WordProvider = {
     name: 'failing',
     languages: ['es'],
@@ -44,29 +40,22 @@ it('saves nothing when one of the providers fails', async () => {
   }
 
   await expect(
-    addLanguage('es', { wordProviders: [wordnet!, failing], formProviders, store }),
+    addLanguage('es', { wordProviders: [wordnet!, failing], formProviders, files }),
   ).rejects.toThrow('No connection')
 
-  expect(await store.listLanguages()).toEqual([])
-})
-
-it('leaves the file as it is when the same languages are added again', async () => {
-  await addAll()
-  const before = readFileSync(join(folder, 'words.sqlite'))
-  await addAll()
-
-  expect(readFileSync(join(folder, 'words.sqlite')).equals(before)).toBe(true)
+  expect(await files.listLanguages()).toEqual([])
 })
 
 it('adds the forms of a word that another language brought', async () => {
-  await addLanguage('en', { wordProviders, formProviders, store })
-  await addLanguage('es', { wordProviders, formProviders, store })
+  const graph = new WordGraph(SqliteStore.open(await buildWords(folder, ['en', 'es'])))
 
-  const found = await new WordGraph(store).find({ word: 'hearts', from: 'en', to: 'es' })
+  const found = await graph.find({ word: 'hearts', from: 'en', to: 'es' })
   expect(found.words).toEqual(['corazón'])
 })
 
 it('adds a language with very many forms', async () => {
+  const files = new WordFiles(join(folder, 'data'))
+  const path = join(folder, 'words.sqlite')
   const large: FormProvider = {
     name: 'large',
     languages: ['es'],
@@ -77,16 +66,10 @@ it('adds a language with very many forms', async () => {
     },
   }
 
-  await addLanguage('es', { wordProviders, formProviders: [large], store })
+  await addLanguage('es', { wordProviders, formProviders: [large], files })
+  await buildDatabase(files, path)
 
-  const found = await new WordGraph(store).find({ word: 'corazones', from: 'es', to: 'en' })
+  const graph = new WordGraph(SqliteStore.open(path))
+  const found = await graph.find({ word: 'corazones', from: 'es', to: 'en' })
   expect(found.words).toEqual(['heart'])
-})
-
-it('adds nothing twice when a language is added again', async () => {
-  await addLanguage('es', { wordProviders, formProviders, store })
-  await addLanguage('es', { wordProviders, formProviders, store })
-
-  const found = await new WordGraph(store).find({ word: 'heart', from: 'en', to: 'es' })
-  expect(found.words).toEqual(['corazón'])
 })
