@@ -1,7 +1,7 @@
-import type { FormProvider } from './core/form-provider.ts'
+import type { FormProvider, StoredForm } from './core/form-provider.ts'
 import { isSingleWord, normalizeSpelling } from './core/spelling.ts'
-import type { WordProvider } from './core/word-provider.ts'
-import type { StoredForm, StoredLink, WordStore } from './core/word-store.ts'
+import type { StoredLink, WordProvider } from './core/word-provider.ts'
+import type { WordFiles } from './word-files.ts'
 
 interface AddOptions {
   /** Where to look for words. */
@@ -9,20 +9,44 @@ interface AddOptions {
   /** Where to look for forms of words. */
   formProviders: FormProvider[]
   /** Where to save them. */
-  store: WordStore
+  files: WordFiles
 }
 
-/** Add a language to the store. Nothing is saved when a provider fails. */
+/** Add a language to the files. Nothing is saved when a provider fails. */
 export async function addLanguage(language: string, options: AddOptions): Promise<void> {
-  const languages = await options.store.listLanguages()
-  const stored = languages.map(({ code }) => code).filter((code) => code !== language)
+  const { files, wordProviders, formProviders } = options
+  const stored = (await files.listLanguages()).filter((code) => code !== language)
+  const added = Map.groupBy(
+    await readLinks(language, { providers: wordProviders, stored }),
+    (link) => link.language,
+  )
+
+  // The other languages gain words too, and those need their forms.
+  const grown = await Promise.all(
+    [...added].map(async ([code, links]) => {
+      const known = await files.read(code)
+      const words = { links: [...known.links, ...links], forms: known.forms }
+      const forms = await readForms(code, formProviders)
+      return { code, links: words.links, forms: joinForms(words, forms) }
+    }),
+  )
+
+  for (const { code, links, forms } of grown) {
+    await files.save(code, { links, forms })
+  }
+}
+
+async function readLinks(
+  language: string,
+  options: { providers: WordProvider[]; stored: string[] },
+): Promise<StoredLink[]> {
   const links: StoredLink[] = []
 
-  for (const provider of options.wordProviders) {
+  for (const provider of options.providers) {
     if (!provider.languages.includes(language)) {
       continue
     }
-    for await (const link of provider.readLinks(language, stored)) {
+    for await (const link of provider.readLinks(language, options.stored)) {
       const spelling = normalizeSpelling(link.spelling)
       if (isSingleWord(spelling)) {
         const meaning = link.meaning.replaceAll(/\s+/g, ' ')
@@ -30,15 +54,7 @@ export async function addLanguage(language: string, options: AddOptions): Promis
       }
     }
   }
-
-  // The other languages gain words too, and those need their forms.
-  const grown = new Set([language, ...links.map((link) => link.language)])
-  const forms = await Promise.all(
-    [...grown].map((code) => readForms(code, options.formProviders)),
-  )
-
-  await options.store.saveLinks(links)
-  await options.store.saveForms(forms.flat())
+  return links
 }
 
 async function readForms(language: string, providers: FormProvider[]): Promise<StoredForm[]> {
@@ -52,9 +68,26 @@ async function readForms(language: string, providers: FormProvider[]): Promise<S
       const spelling = normalizeSpelling(form.spelling)
       const base = normalizeSpelling(form.base)
       if (spelling !== base && isSingleWord(spelling)) {
-        forms.push({ language, spelling, base, provider: provider.name })
+        forms.push({ spelling, base, provider: provider.name })
       }
     }
   }
   return forms
+}
+
+/** Keep each form once, and only the forms of words that have a meaning. */
+function joinForms(
+  words: { links: StoredLink[]; forms: StoredForm[] },
+  added: StoredForm[],
+): StoredForm[] {
+  const bases = new Set(words.links.map((link) => link.spelling))
+  const forms = new Map<string, StoredForm>()
+
+  for (const form of [...words.forms, ...added]) {
+    const key = `${form.base} ${form.spelling}`
+    if (bases.has(form.base) && !forms.has(key)) {
+      forms.set(key, form)
+    }
+  }
+  return [...forms.values()]
 }

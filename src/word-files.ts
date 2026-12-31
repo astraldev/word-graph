@@ -1,7 +1,13 @@
 import { mkdir, readdir, readFile, writeFile } from 'node:fs/promises'
 import { join } from 'node:path'
 
-import type { WordStore } from '#src/core/word-store.ts'
+import type { StoredForm } from './core/form-provider.ts'
+import type { StoredLink } from './core/word-provider.ts'
+
+export interface LanguageWords {
+  links: StoredLink[]
+  forms: StoredForm[]
+}
 
 /** A word, and one of its meanings or forms. */
 interface Entry {
@@ -11,52 +17,60 @@ interface Entry {
 }
 
 /**
- * Write all words as text, such as `ar/words/wordnet.tsv` and `ar/forms/unimorph.tsv`. A line has a
- * word and then its meanings, or a base word and then its forms. Everything is sorted, so equal
- * words give equal files.
+ * All words as text, such as `ar/words/wordnet.tsv` and `ar/forms/unimorph.tsv`. A line has a word and
+ * then its meanings, or a base word and then its forms. Everything is sorted and listed once, so
+ * equal words give equal files.
  */
-export async function writeWordFiles(store: WordStore, folder: string): Promise<void> {
-  for (const { code } of await store.listLanguages()) {
-    const links = await store.listLinks(code)
-    await writeEntries(
-      join(folder, code, 'words'),
-      links.map(({ spelling, meaning, provider }) => ({
-        word: spelling,
-        item: meaning,
-        provider,
-      })),
-    )
+export class WordFiles {
+  private readonly folder: string
 
-    const forms = await store.listForms(code)
-    await writeEntries(
-      join(folder, code, 'forms'),
-      forms.map(({ base, spelling, provider }) => ({ word: base, item: spelling, provider })),
-    )
+  constructor(folder: string) {
+    this.folder = folder
   }
-}
 
-/** Save the words of all files that `writeWordFiles` wrote. */
-export async function readWordFiles(folder: string, store: WordStore): Promise<void> {
-  const entries = await readdir(folder, { withFileTypes: true })
-  const languages = entries.filter((entry) => entry.isDirectory()).map((entry) => entry.name)
+  async listLanguages(): Promise<string[]> {
+    await mkdir(this.folder, { recursive: true })
+    const entries = await readdir(this.folder, { withFileTypes: true })
+    return entries
+      .filter((entry) => entry.isDirectory())
+      .map((entry) => entry.name)
+      .toSorted()
+  }
 
-  for (const language of languages.toSorted()) {
-    const links = await readEntries(join(folder, language, 'words'))
-    await store.saveLinks(
-      links.map(({ word, item, provider }) => ({
+  /** Read the words of a language. One that has no files yet has no words. */
+  async read(language: string): Promise<LanguageWords> {
+    const links = await readEntries(join(this.folder, language, 'words'))
+    const forms = await readEntries(join(this.folder, language, 'forms'))
+    return {
+      links: links.map(({ word, item, provider }) => ({
         language,
         spelling: word,
         meaning: item,
         provider,
       })),
-    )
-
-    const forms = await readEntries(join(folder, language, 'forms'))
-    await store.saveForms(
-      forms.map(({ word, item, provider }) => ({
-        language,
+      forms: forms.map(({ word, item, provider }) => ({
         base: word,
         spelling: item,
+        provider,
+      })),
+    }
+  }
+
+  /** Replace the words of a language. */
+  async save(language: string, words: LanguageWords): Promise<void> {
+    await writeEntries(
+      join(this.folder, language, 'words'),
+      words.links.map(({ spelling, meaning, provider }) => ({
+        word: spelling,
+        item: meaning,
+        provider,
+      })),
+    )
+    await writeEntries(
+      join(this.folder, language, 'forms'),
+      words.forms.map(({ base, spelling, provider }) => ({
+        word: base,
+        item: spelling,
         provider,
       })),
     )
@@ -68,14 +82,15 @@ async function writeEntries(folder: string, entries: Entry[]): Promise<void> {
   await mkdir(folder, { recursive: true })
 
   for (const [provider, items] of Map.groupBy(entries, (entry) => entry.provider)) {
-    const lines = [...Map.groupBy(items, (entry) => entry.word)].map(
-      ([word, group]) => `${[word, ...group.map(({ item }) => item)].join('\t')}\n`,
+    const lines = [...Map.groupBy(items, (entry) => entry.word)].map(([word, group]) =>
+      [word, ...[...new Set(group.map(({ item }) => item))].toSorted()].join('\t'),
     )
-    await writeFile(join(folder, `${provider}.tsv`), lines.join(''))
+    await writeFile(join(folder, `${provider}.tsv`), `${lines.toSorted().join('\n')}\n`)
   }
 }
 
 async function readEntries(folder: string): Promise<Entry[]> {
+  await mkdir(folder, { recursive: true })
   const files = (await readdir(folder)).filter((file) => file.endsWith('.tsv')).toSorted()
 
   const entries = await Promise.all(
