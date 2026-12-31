@@ -80,3 +80,24 @@ $$
 Checks each request and asks the word graph. The API, at `/v1/words`, answers with JSON, and the page at `/`
 is for trying words in a browser. API answers are cached for a day,
 and errors are never cached. The server does not link or score words.
+
+## Performance
+
+The import links 480,000 words and writes 3.2 million links. Its first version took 1.7 GB of memory. To see
+what was possible, the same work was written in Rust, which took 5 seconds. Most of what made the Rust version
+fast did not need Rust, so the import does it too:
+
+| Change                                                                     | Time | Memory |
+| -------------------------------------------------------------------------- | ---- | ------ |
+| Words and meanings are numbers in long arrays, and files are read in parts | 44 s | 608 MB |
+| Every word adds up in the same arrays, and nothing is looked up twice      | 30 s | 407 MB |
+| Links are written a hundred at a time, without a journal                   | 19 s | 419 MB |
+| The words of a language lie together, and indexes are made last            | 18 s | 378 MB |
+
+The finished graph needs about 75 MB. The rest is garbage that JavaScript has not cleaned up yet, and the build
+command limits how much of it can collect.
+
+Several threads were tried in Rust and saved less than a second, because SQLite takes one writer and the
+others wait for it. The import therefore uses one thread.
+
+All versions gave the same words, links and forms. That comparison is how to check the next change.
