@@ -1,6 +1,7 @@
 import { defineConfig } from 'oxlint'
 
 export default defineConfig({
+  ignorePatterns: ['.claude/skills'],
   plugins: ['eslint', 'typescript', 'oxc', 'import', 'promise', 'unicorn'],
   categories: {
     correctness: 'error',

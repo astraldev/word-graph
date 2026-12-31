@@ -12,8 +12,9 @@ export default defineConfig({
   },
   // The formatter breaks the code inside templates.
   ignorePatterns: [
+    '.claude/skills',
     'src/storage/sqlite/migrations',
-    'server/pages/**/*.html',
+    'server/index.html',
     'public/main.css',
   ],
 })
