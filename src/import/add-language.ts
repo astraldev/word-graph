@@ -27,7 +27,10 @@ export async function addLanguage(language: string, options: AddOptions): Promis
   // The other languages gain words too, and those need their forms.
   const grown = await Promise.all(
     [...added].map(async ([code, links]) => {
-      const known = await files.read(code)
+      const known = {
+        links: (await Array.fromAsync(files.readLinks(code))).flat(),
+        forms: (await Array.fromAsync(files.readForms(code))).flat(),
+      }
       const words = { links: [...known.links, ...links], forms: known.forms }
       const forms = await readForms(code, formProviders)
       return { code, links: words.links, forms: joinForms(words, forms) }

@@ -5,8 +5,8 @@ import { join } from 'node:path'
 import { afterAll, beforeAll, describe, test } from 'vitest'
 
 import { wordsFolder } from '#src/config.ts'
+import type { StoredLink } from '#src/core/contracts/word-provider.ts'
 import { MeaningGraph } from '#src/core/graph/meaning-graph.ts'
-import type { LanguageWords } from '#src/import/word-files.ts'
 import { WordFiles } from '#src/import/word-files.ts'
 import { createWords } from '#src/storage.ts'
 import { compareWithBaseline } from '#tests/support/compare-with-baseline.ts'
@@ -16,27 +16,41 @@ const languages = ['ar', 'fr']
 const files = new WordFiles(wordsFolder)
 const folder = mkdtempSync(join(tmpdir(), 'word-graph-'))
 
-let words: LanguageWords[]
+let links: StoredLink[][]
 let graph: MeaningGraph
 
 beforeAll(async () => {
-  words = await Promise.all(languages.map((language) => files.read(language)))
-  graph = new MeaningGraph(words.flatMap(({ links }) => links))
+  links = await readLinks()
+  graph = await MeaningGraph.create(batch(links))
 })
 
 afterAll(() => rmSync(folder, { recursive: true }))
 
+async function* readAll(): AsyncGenerator<StoredLink[]> {
+  for (const language of languages) {
+    yield* files.readLinks(language)
+  }
+}
+
+function readLinks(): Promise<StoredLink[][]> {
+  return Array.fromAsync(readAll())
+}
+
+async function* batch(batches: StoredLink[][]): AsyncGenerator<StoredLink[]> {
+  yield* batches
+}
+
 describe('import', () => {
   test('read the text files', { timeout: 60_000 }, async (context) => {
     await compareWithBaseline(context, {
-      run: () => Promise.all(languages.map((language) => files.read(language))),
+      run: readLinks,
       iterations: 5,
     })
   })
 
   test('link the words', { timeout: 60_000 }, async (context) => {
     await compareWithBaseline(context, {
-      run: () => new MeaningGraph(words.flatMap(({ links }) => links)),
+      run: () => MeaningGraph.create(batch(links)),
       iterations: 5,
     })
   })

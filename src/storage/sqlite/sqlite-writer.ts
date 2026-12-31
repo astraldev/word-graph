@@ -3,7 +3,7 @@ import { dirname } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
 import Database from 'better-sqlite3'
-import { sql } from 'drizzle-orm'
+import { and, eq, sql } from 'drizzle-orm'
 import { drizzle } from 'drizzle-orm/better-sqlite3'
 import type { BetterSQLite3Database } from 'drizzle-orm/better-sqlite3'
 import { migrate } from 'drizzle-orm/better-sqlite3/migrator'
@@ -18,8 +18,6 @@ import { edges, forms, providers, words } from './schema.ts'
 export class SqliteWriter implements WordWriter {
   private readonly file: Database.Database
   private readonly db: BetterSQLite3Database
-  /** The id of each word, by language and spelling. */
-  private readonly ids = new Map<string, number>()
 
   private constructor(file: Database.Database) {
     this.file = file
@@ -66,7 +64,6 @@ export class SqliteWriter implements WordWriter {
       }
       for (const [id, { language, spelling }] of linked.words.entries()) {
         saveWord.run({ id, language, spelling, plain: toPlain(spelling) })
-        this.ids.set(`${language} ${spelling}`, id)
       }
       for (const wordId of linked.words.keys()) {
         for (const language of linked.languages) {
@@ -96,9 +93,15 @@ export class SqliteWriter implements WordWriter {
       })
       .prepare()
 
+    const findWord = this.db
+      .select({ id: words.id })
+      .from(words)
+      .where(and(eq(words.language, language), eq(words.spelling, sql.placeholder('base'))))
+      .prepare()
+
     this.db.transaction(() => {
       for (const { spelling, base } of added) {
-        const wordId = this.ids.get(`${language} ${base}`)
+        const wordId = findWord.get({ base })?.id
         saveForm.run({ plain: toPlain(spelling), wordId, spelling })
       }
     })

@@ -1,5 +1,7 @@
-import { mkdir, readdir, readFile, writeFile } from 'node:fs/promises'
+import { createReadStream } from 'node:fs'
+import { mkdir, readdir, writeFile } from 'node:fs/promises'
 import { join } from 'node:path'
+import { createInterface } from 'node:readline'
 
 import { uniq } from 'es-toolkit'
 
@@ -39,22 +41,26 @@ export class WordFiles {
       .toSorted()
   }
 
-  /** Read the words of a language. One that has no files yet has no words. */
-  async read(language: string): Promise<LanguageWords> {
-    const links = await readEntries(join(this.folder, language, 'words'))
-    const forms = await readEntries(join(this.folder, language, 'forms'))
-    return {
-      links: links.map(({ word, item, provider }) => ({
+  /** Read which word has which meaning, a part at a time. A language without files has no words. */
+  async *readLinks(language: string): AsyncGenerator<StoredLink[]> {
+    for await (const entries of readEntries(join(this.folder, language, 'words'))) {
+      yield entries.map(({ word, item, provider }) => ({
         language,
         spelling: word,
         meaning: item,
         provider,
-      })),
-      forms: forms.map(({ word, item, provider }) => ({
+      }))
+    }
+  }
+
+  /** Read the forms of a language, a part at a time. */
+  async *readForms(language: string): AsyncGenerator<StoredForm[]> {
+    for await (const entries of readEntries(join(this.folder, language, 'forms'))) {
+      yield entries.map(({ word, item, provider }) => ({
         base: word,
         spelling: item,
         provider,
-      })),
+      }))
     }
   }
 
@@ -91,19 +97,24 @@ async function writeEntries(folder: string, entries: Entry[]): Promise<void> {
   }
 }
 
-async function readEntries(folder: string): Promise<Entry[]> {
+/** Read the files of a folder in parts of about ten thousand entries, so that none is in memory whole. */
+async function* readEntries(folder: string): AsyncGenerator<Entry[]> {
   await mkdir(folder, { recursive: true })
   const files = (await readdir(folder)).filter((file) => file.endsWith('.tsv')).toSorted()
 
-  const entries = await Promise.all(
-    files.map(async (file) => {
-      const provider = file.replace('.tsv', '')
-      const text = await readFile(join(folder, file), 'utf8')
-      return text.split('\n').flatMap((line) => {
-        const [word = '', ...items] = line.split('\t')
-        return items.map((item) => ({ word, item, provider }))
-      })
-    }),
-  )
-  return entries.flat()
+  let entries: Entry[] = []
+  for (const file of files) {
+    const provider = file.replace('.tsv', '')
+    for await (const line of createInterface({
+      input: createReadStream(join(folder, file)),
+    })) {
+      const [word = '', ...items] = line.split('\t')
+      entries.push(...items.map((item) => ({ word, item, provider })))
+      if (entries.length >= 10_000) {
+        yield entries
+        entries = []
+      }
+    }
+  }
+  yield entries
 }
