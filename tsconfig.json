@@ -1,0 +1,9 @@
+{
+  "extends": "nitro/tsconfig",
+  "compilerOptions": {
+    "erasableSyntaxOnly": true,
+    "noUncheckedIndexedAccess": true,
+    "types": ["node"]
+  },
+  "include": ["src", "server", "scripts", "styles", "tests", "*.config.ts"]
+}

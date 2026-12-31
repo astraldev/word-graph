@@ -1,0 +1,16 @@
+# Build output
+.output
+.nitro
+
+# Written by UnoCSS
+public/main.css
+
+# The imported words
+data
+
+node_modules
+*.log
+.DS_Store
+.env
+.env.*
+!.env.example

@@ -1,0 +1,51 @@
+{
+  "name": "word-graph",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An API that finds words with the same meaning in another language.",
+  "type": "module",
+  "imports": {
+    "#src/*": "./src/*",
+    "#server/*": "./server/*",
+    "#tests/*": "./tests/*"
+  },
+  "scripts": {
+    "dev": "nitro dev",
+    "build": "nitro build",
+    "preview": "node .output/server/index.mjs",
+    "add-language": "node scripts/add-language.ts",
+    "migrations": "drizzle-kit generate",
+    "test": "vitest run",
+    "typecheck": "tsc",
+    "lint": "oxlint && oxfmt --check .",
+    "lint:fix": "oxlint --fix && oxfmt --write .",
+    "prepare": "lefthook install"
+  },
+  "dependencies": {
+    "better-sqlite3": "^13.2.0",
+    "citty": "^0.2.2",
+    "consola": "^3.4.2",
+    "drizzle-orm": "^0.45.4",
+    "nitro": "^3.0.26122300",
+    "rendu": "^0.1.2",
+    "valibot": "^1.6.0"
+  },
+  "devDependencies": {
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
+    "@types/better-sqlite3": "^9.6.0",
+    "@types/node": "^26.6.12",
+    "@unocss/cli": "^66.15.0",
+    "drizzle-kit": "^0.31.11",
+    "lefthook": "^2.3.3",
+    "oxfmt": "^0.85.0",
+    "oxlint": "^1.100.0",
+    "typescript": "^7.1.2",
+    "unocss": "^66.15.0",
+    "vitest": "^5.1.2"
+  },
+  "engines": {
+    "node": ">=26"
+  },
+  "packageManager": "pnpm@12.18.0"
+}

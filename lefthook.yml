@@ -1,0 +1,24 @@
+pre-commit:
+  parallel: false
+  commands:
+    lint-fix:
+      glob: '*.{ts,mts}'
+      run: pnpm oxlint --fix --no-error-on-unmatched-pattern {staged_files}
+      stage_fixed: true
+    format:
+      glob: '*.{ts,mts,json,md}'
+      run: pnpm oxfmt --write --no-error-on-unmatched-pattern {staged_files}
+      stage_fixed: true
+
+commit-msg:
+  commands:
+    conventional:
+      run: pnpm commitlint --edit {1}
+
+pre-push:
+  parallel: false
+  commands:
+    typecheck:
+      run: pnpm run typecheck
+    test:
+      run: pnpm run test
