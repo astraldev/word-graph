@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>{{ title }}</title>
+    <meta name="description" content="Find words that mean the same in another language." />
+    <link rel="icon" href="data:," />
+    <link rel="preload" href="/fonts/geom-latin-wght-normal.woff2" as="font" crossorigin />
+    <link rel="stylesheet" href="/main.css" />
+  </head>
+  <body class="page">
+    <a class="word-link self-start font-medium" href="/">word-graph</a>
+
+    <main class="flex flex-1 flex-col gap-8">
+      <form class="flex flex-col gap-2" action="/v1/words" role="search">
+        <div class="field">
+          <input
+            class="field-input"
+            name="word"
+            value="{{ query.word }}"
+            aria-label="Word"
+            placeholder="Type a word"
+            dir="auto"
+            required
+            autocomplete="off"
+            autocapitalize="none"
+            autocorrect="off"
+            spellcheck="false"
+            enterkeyhint="search"
+            {{ query.word ? '' : 'autofocus' }}
+          />
+          <button class="button" type="submit">Find</button>
+        </div>
+        <div class="flex items-center gap-3 text-quiet">
+          <div class="menu arrow">
+            <select class="menu-field" name="from" aria-label="Language of the word">
+              <? for (const { code, name } of languages) { ?>
+              <option class="bg-background text-text" value="{{ code }}" data-value="{{ code }}" {{ code === query.from ? 'selected' : '' }}>{{ name }}</option>
+              <? } ?>
+            </select>
+          </div>
+          <span>to</span>
+          <div class="menu arrow">
+            <select class="menu-field" name="to" aria-label="Language to find words in">
+              <? for (const { code, name } of languages) { ?>
+              <option class="bg-background text-text" value="{{ code }}" data-value="{{ code }}" {{ code === query.to ? 'selected' : '' }}>{{ name }}</option>
+              <? } ?>
+            </select>
+          </div>
+        </div>
+      </form>
+
+      {{{ content }}}
+    </main>
+
+    <footer class="text-sm text-quiet">
+      Words from
+      <a class="word-link underline" href="https://www.wikdict.com">WikDict</a> and
+      <a class="word-link underline" href="https://github.com/omwn/omw-data">Open Multilingual Wordnet</a>
+    </footer>
+  </body>
+</html>

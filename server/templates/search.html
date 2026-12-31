@@ -1,0 +1,8 @@
+<section class="flex flex-col gap-2">
+  <h1 class="text-quiet">Find words with the same meaning</h1>
+  <ul class="words">
+    <? for (const { path, word, from, to } of examples) { ?>
+    <li><a class="word-link" href="{{ path }}" title="{{ from }} to {{ to }}"><bdi>{{ word }}</bdi></a></li>
+    <? } ?>
+  </ul>
+</section>
