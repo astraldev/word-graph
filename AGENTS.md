@@ -16,6 +16,9 @@ Use Node 26 and pnpm.
 | `pnpm bench`           | Fails when a part is a quarter slower than its baseline   | About 45 seconds                   |
 | `pnpm bench:baseline`  | Stores the current speed as the baseline                  | About 45 seconds                   |
 
+GitHub runs the checks, the tests and a real build on every push and pull request. It does not run the benchmarks,
+because its computers differ from the one that made the baseline.
+
 Run one heavy command at a time, and give a check of your own a time limit. The owner's computer has other
 work to do.
 
