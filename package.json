@@ -15,6 +15,7 @@
     "preview": "node .output/server/index.mjs",
     "build-database": "node scripts/build-database.ts",
     "add-language": "node scripts/add-language.ts",
+    "make-map": "node scripts/make-map.ts",
     "migrations": "drizzle-kit generate",
     "test": "vitest run",
     "typecheck": "tsc",

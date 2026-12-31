@@ -52,6 +52,23 @@ GET /v1/words?word=animé&from=fr&to=en
 
 Browsers get a page at the same address. The search page is at `/`.
 
+## Look up many words at once
+
+```bash
+pnpm make-map --from fr --to en --input words.tsv --output fr-en.json
+```
+
+This needs no server. The input has one word on each line, and can have a tab and a text after it. With a
+text, only the words of that text that translate the word are kept:
+
+```text
+animé	Marie is seated at the bustling terrace of a café.
+```
+
+```json
+{ "animé": ["bustling"] }
+```
+
 ## Add a source of words
 
 Write a class in `src/providers/words` that implements `WordProvider`, or one in `src/providers/forms` that

@@ -3,6 +3,9 @@ import type { RankedWord, Vote } from './ranking.ts'
 import { normalizeSpelling, toPlain } from './spelling.ts'
 import type { Language, SharedMeaning, WordStore } from './word-store.ts'
 
+/** The words of a text, with the hyphens and apostrophes inside them. */
+const WORDS = /\p{L}[\p{L}\p{M}]*(?:['-][\p{L}\p{M}]+)*/gu
+
 /** What to look up. */
 export interface WordQuery {
   word: string
@@ -55,6 +58,24 @@ export class WordGraph {
       confidence: Math.round(confidence * 100) / 100,
       sources: [...new Set(shared.map((item) => item.provider))].toSorted(),
     }
+  }
+
+  /**
+   * Find the words of a text that translate a word, as the text writes them. They can be forms, such
+   * as `sings` for `chante`.
+   */
+  async findInText(query: WordQuery, text: string): Promise<string[]> {
+    const { words } = await this.find(query)
+    const answers = new Set(words.map(toPlain))
+    const textWords = [...new Set(normalizeSpelling(text).match(WORDS) ?? [])]
+
+    const translates = await Promise.all(
+      textWords.map(async (word) => {
+        const bases = await this.store.listBases(query.to, word)
+        return [word, ...bases].some((spelling) => answers.has(toPlain(spelling)))
+      }),
+    )
+    return textWords.filter((_, index) => translates[index])
   }
 
   /** Follow the shared meanings. Other languages are asked only when that leaves doubt. */

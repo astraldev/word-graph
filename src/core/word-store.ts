@@ -18,7 +18,7 @@ export interface StoredForm extends WordForm {
 export interface Language {
   /** ISO 639-1 language code. */
   code: string
-  /** Number of characters in its longest word or form. */
+  /** Number of characters in its longest word. */
   longestWord: number
 }
 
@@ -53,6 +53,8 @@ export interface WordStore {
   findBaseWords: (language: string, form: string) => Promise<number[]>
   /** Find the ids of the base words that have a form with this plain form. */
   findPlainBaseWords: (language: string, plain: string) => Promise<number[]>
+  /** List the base words of a form as text. Accents and capitals do not matter. */
+  listBases: (language: string, form: string) => Promise<string[]>
   /** Whether any word of one language shares a meaning with a word of the other. */
   areConnected: (language: string, other: string) => Promise<boolean>
   /** List the other words that share a meaning with any of the words, in one language or in all. */

@@ -169,13 +169,9 @@ export class SqliteStore implements WordStore {
     return this.db
       .select({
         code: words.language,
-        longestWord: sql<number>`max(
-          max(length(${words.spelling})),
-          coalesce(max(length(${forms.spelling})), 0)
-        )`,
+        longestWord: sql<number>`max(length(${words.spelling}))`,
       })
       .from(words)
-      .leftJoin(forms, eq(forms.wordId, words.id))
       .groupBy(words.language)
       .orderBy(words.language)
       .all()
@@ -217,6 +213,16 @@ export class SqliteStore implements WordStore {
       .where(and(eq(forms.plain, plain), eq(words.language, language)))
       .all()
       .map((word) => word.id)
+  }
+
+  async listBases(language: string, form: string): Promise<string[]> {
+    return this.db
+      .selectDistinct({ spelling: words.spelling })
+      .from(forms)
+      .innerJoin(words, eq(words.id, forms.wordId))
+      .where(and(eq(forms.plain, toPlain(form)), eq(words.language, language)))
+      .all()
+      .map((word) => word.spelling)
   }
 
   async areConnected(language: string, other: string): Promise<boolean> {
