@@ -8,6 +8,11 @@ export interface WordLink {
   spelling: string
 }
 
+/** A link with the name of the provider it came from. */
+export interface StoredLink extends WordLink {
+  provider: string
+}
+
 /** An outside collection of words. */
 export interface WordProvider {
   name: string

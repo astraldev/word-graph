@@ -6,6 +6,11 @@ export interface WordForm {
   base: string
 }
 
+/** A form with the name of the first provider that listed it. */
+export interface StoredForm extends WordForm {
+  provider: string
+}
+
 /** An outside collection of word forms. */
 export interface FormProvider {
   name: string
