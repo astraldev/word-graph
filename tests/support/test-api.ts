@@ -8,6 +8,9 @@ import { afterAll, beforeAll, vi } from 'vitest'
 import { buildWords } from './build-words.ts'
 import { fakeDownloads } from './fake-downloads.ts'
 
+/** The languages that the test database has. */
+export const testLanguages = ['ar', 'de', 'en', 'es', 'fr']
+
 /** List what a page offers, by the `data-value` that its controls and words carry. */
 export function readValues(page: string): string[] {
   return [...page.matchAll(/data-value="([^"]*)"/g)].map(([, value = '']) => value)
@@ -28,7 +31,7 @@ export function useTestApi() {
     vi.stubGlobal('fetch', fakeDownloads)
     vi.stubEnv('DATABASE_PATH', databasePath)
 
-    await buildWords(folder, ['ar', 'de', 'en', 'es', 'fr'])
+    await buildWords(folder, testLanguages)
 
     // The routes open the database as they load, so they load after it is filled.
     app.get('/', (await import('#server/routes/index.get.ts')).default)
