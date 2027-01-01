@@ -55,21 +55,25 @@ export class WordGraph {
   }
 
   /**
-   * Find the words of a text that translate a word, as the text writes them. They can be forms, such
-   * as `sings` for `chante`.
+   * Find the words of a text that translate a word, as the text writes them, best first. They can be
+   * forms, such as `sings` for `chante`.
    */
   async findInText(query: WordQuery, text: string): Promise<string[]> {
     const { words } = await this.find(query)
-    const answers = new Set(words.map(toPlain))
-    const textWords = listWords(text)
-
-    const translates = await Promise.all(
-      textWords.map(async (word) => {
+    const answers = words.map(toPlain)
+    const found = await Promise.all(
+      listWords(text).map(async (word) => {
         const base = await this.bases.findBase(query.to, word)
-        return [word, base].some((spelling) => spelling && answers.has(toPlain(spelling)))
+        // The best answer that the word or its base word is, so that the text keeps their order.
+        const places = [word, base].map((spelling) => answers.indexOf(toPlain(spelling ?? '')))
+        return { word, place: Math.min(...places.filter((place) => place >= 0)) }
       }),
     )
-    return textWords.filter((_, index) => translates[index])
+    return orderBy(
+      found.filter(({ place }) => place !== Infinity),
+      ['place'],
+      ['asc'],
+    ).map(({ word }) => word)
   }
 
   /** List what the words mean. One spelling can stand for several words, and their scores add up. */
