@@ -1,0 +1,92 @@
+# Spanish words whose forms no rule predicts. The format is described in src/language.rs.
+# Verbs built on these, such as detener or proponer, are found by their prefix.
+
+ser: soy eres es somos sois son sé sido siendo
+ser imperfect-a: er
+ser strong-past: fu
+ser present-yo: se
+
+ir: voy vas va vamos vais van ve id ido yendo
+ir imperfect-a: ib
+ir strong-past: fu
+ir present-yo: vay
+
+estar: estoy estás está están esté estés estén
+estar strong-past: estuv
+
+haber: he has ha hay hemos han
+haber future: habr
+haber strong-past: hub
+haber present-yo: hay
+
+tener: ten
+tener future: tendr
+tener strong-past: tuv
+tener present-yo: teng
+
+hacer: haz hizo hecho hecha hechos hechas
+hacer future: har
+hacer strong-past: hic
+hacer present-yo: hag
+
+decir: di dicho dicha dichos dichas diciendo
+decir future: dir
+decir strong-past: dij
+decir present-yo: dig
+
+poder: pudiendo
+poder future: podr
+poder strong-past: pud
+
+querer future: querr
+querer strong-past: quis
+
+saber: sé
+saber future: sabr
+saber strong-past: sup
+saber present-yo: sep
+
+poner: pon puesto puesta puestos puestas
+poner future: pondr
+poner strong-past: pus
+poner present-yo: pong
+
+venir: ven viniendo
+venir future: vendr
+venir strong-past: vin
+venir present-yo: veng
+
+salir: sal
+salir future: saldr
+salir present-yo: salg
+
+valer future: valdr
+valer present-yo: valg
+
+caber: quepo
+caber future: cabr
+caber strong-past: cup
+caber present-yo: quep
+
+andar strong-past: anduv
+
+dar: doy das da damos dais dan dé des den dado
+dar past-di: d
+
+ver: veo ves ve vemos veis ven vi vio visto vista vistos
+ver imperfect-ía: ve
+ver present-yo: ve
+
+traer strong-past: traj
+traer present-yo: traig
+
+caer present-yo: caig
+
+oír: oigo oyes oye oyen oyó oyeron oyera oyeran oído oída oídos oídas oyendo
+oír present-yo: oig
+
+morir: muerto muerta muertos muertas
+escribir: escrito escrita escritos escritas
+abrir: abierto abierta abiertos abiertas
+volver: vuelto vuelta vueltos vueltas
+romper: roto rota rotos rotas

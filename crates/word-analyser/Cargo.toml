@@ -1,0 +1,10 @@
+[package]
+name = "word-analyser"
+version = "0.1.0"
+edition = "2024"
+description = "Finds the base word of a French or Spanish word with ending rules and a short list of irregular words"
+license = "Apache-2.0"
+publish = false
+
+[dependencies]
+serde_json = "1"

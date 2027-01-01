@@ -1,0 +1,74 @@
+# How Spanish changes the end of its words. The format is described in src/language.rs.
+
+[settings]
+vowels: a e i o u á é í ó ú ü
+# A u after g or q only changes how the consonant sounds: sigue, busqué.
+after last vowel: gu qu
+# Pronouns joined to the end of a verb, longest first: dámelo, mirarlo.
+attached pronouns: melo mela melos melas telo tela telos telas selo sela selos selas noslo nosla noslos noslas oslo osla oslos oslas nos les los las me te se le lo la os
+# The accent that a joined pronoun adds: arrastrándose.
+drop accents: á=a é=e í=i ó=o ú=u
+
+[endings]
+# Plurals and feminine forms of nouns and adjectives.
+s > -
+es > -
+ces > z
+# Verbs in -ar. A final -a is more often a verb than a feminine adjective.
+o as a amos áis an é aste ó asteis aron > ar
+a as os > o
+ora oras > or
+aba abas ábamos abais aban > ar
+ara aras áramos arais aran ase ases asen > ar
+e es emos éis en > ar
+ando ado ada ados adas ad > ar
+# Verbs in -er and -ir.
+o es e emos éis en imos ís > er ir ír
+ía ías íamos íais ían > er ir ír eír
+í iste ió isteis ieron eron > er ir ír eír
+iera ieras iéramos ierais ieran iese ieses iésemos iesen > er ir
+a as amos áis an > er ir ír
+iendo ido ida idos idas ed id > er ir
+# A vowel before the ending turns i into y: leyó, oyeron, construyendo.
+yó yeron yera yeran yendo > er ir ír
+# Future and conditional, built on the infinitive.
+ré rás rá remos réis rán ría rías ríamos ríais rían > r
+
+[headword forms]
+# Forms that dictionaries also list as headwords: preocupado, dormido.
+ado > ar
+ido > er ir
+
+[stem changes]
+# Stressed vowels that split: quiero, puedo, juega, pide, durmió.
+vowel ie > e
+vowel ue > o
+vowel ue > u
+vowel i > e
+vowel u > o
+# The accent of reír and sonreír moves to the stem: ríen.
+vowel í > e
+# Spellings that keep a sound before e, o or a: llegué, busqué, empecé, recoja, conozco.
+end gu > g
+end qu > c
+end c > z
+end j > g
+end zc > c
+# Verbs in -ducir: tradujo. Verbs in -aer: traigo.
+end uj > uc
+end ig > -
+# A word that ends in a stressed vowel and n or s loses the accent in the plural: opiniones.
+end an > án
+end en > én
+end in > ín
+end on > ón
+end es > és
+
+[stem endings]
+# Endings that follow the stems of irregular verbs in exceptions.txt.
+future: é ás á emos éis án ía ías íamos íais ían
+strong-past: e iste o imos isteis ieron iera ieras ieran iese eron era eras eran
+past-di: i iste io imos isteis ieron iera ieras ieran
+imperfect-a: a as amos ais an
+imperfect-ía: ía ías íamos íais ían
+present-yo: o a as amos áis an

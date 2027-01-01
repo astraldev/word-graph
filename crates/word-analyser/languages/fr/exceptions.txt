@@ -1,0 +1,135 @@
+# French words whose forms no rule predicts. The format is described in src/language.rs.
+# Verbs built on these, such as revenir or promettre, are found by their prefix.
+
+être: suis es est sommes êtes sont été étant sois soit soient
+être imperfect: ét
+être future: ser
+être past-u: fu
+être plural: soy
+
+avoir: ai as a avons avez ont eu eue eus eues ayant
+avoir imperfect: av
+avoir future: aur
+avoir past-u: eu
+avoir subjunctive: ai ay
+
+aller: vais vas va vont allons allez aille ailles aillent
+aller imperfect: all
+aller future: ir
+aller past-a: all
+
+faire: fais fait faits faite faites font
+faire imperfect: fais
+faire future: fer
+faire past-i: f
+faire subjunctive: fass
+
+dire: dis dit dits dite dites
+dire imperfect: dis
+dire past-i: d
+dire subjunctive: dis
+
+pouvoir: peux peut pu puis
+pouvoir imperfect: pouv
+pouvoir future: pourr
+pouvoir past-u: pu
+pouvoir plural: pouv peuv
+pouvoir subjunctive: puiss
+
+vouloir: veux veut voulu
+vouloir imperfect: voul
+vouloir future: voudr
+vouloir past-u: voulu
+vouloir plural: voul veul
+
+savoir: sais sait su sachant
+savoir imperfect: sav
+savoir future: saur
+savoir past-u: su
+savoir subjunctive: sach
+
+devoir: dois doit dû due dus dues
+devoir imperfect: dev
+devoir future: devr
+devoir past-u: du
+devoir plural: dev doiv
+
+voir: vois voit voient vu vue vus vues
+voir imperfect: voy
+voir future: verr
+voir past-i: v
+voir subjunctive: voi
+
+venir: viens vient viennent venu venue venus venues
+venir imperfect: ven
+venir future: viendr
+venir past-in: vin
+venir subjunctive: vienn
+
+tenir: tiens tient tiennent tenu tenue tenus tenues
+tenir imperfect: ten
+tenir future: tiendr
+tenir past-in: tin
+tenir subjunctive: tienn
+
+prendre: pris prise prises
+prendre imperfect: pren
+prendre past-i: pr
+prendre subjunctive: prenn
+
+mettre: mets met mis mise mises
+mettre past-i: m
+
+boire: bois boit boivent bu bue bus bues
+boire imperfect: buv
+boire past-u: bu
+boire subjunctive: boiv
+
+croire: crois croit croient cru crue crus crues
+croire imperfect: croy
+croire past-u: cru
+
+lire: lu lue lus lues
+lire past-u: lu
+
+plaire: plaît plu
+plaire past-u: plu
+
+pleuvoir: pleut plu
+pleuvoir imperfect: pleuv
+pleuvoir future: pleuvr
+pleuvoir past-u: plu
+
+naître: né née nés nées
+naître past-i: naqu
+
+connaître past-u: connu
+paraître past-u: paru
+
+asseoir: assieds assied assois assoit assoient assis assise
+asseoir imperfect: assey assoy
+asseoir past-i: ass
+
+mourir: meurs meurt meurent mort morte morts mortes
+mourir future: mourr
+mourir past-u: mouru
+
+falloir: faut fallu
+falloir imperfect: fall
+falloir future: faudr
+
+valoir: vaux vaut valu
+valoir imperfect: val
+valoir future: vaudr
+valoir past-u: valu
+
+envoyer future: enverr
+
+courir future: courr
+courir past-u: couru
+
+vivre: vécu vécue
+vivre past-u: vécu
+
+celui: celle celles ceux
+vieux: vieille vieilles

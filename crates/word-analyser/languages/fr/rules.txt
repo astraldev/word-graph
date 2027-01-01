@@ -1,0 +1,97 @@
+# How French changes the end of its words. The format is described in src/language.rs.
+
+[settings]
+vowels: a e i o u y é è ê ë à â î ï ô û ù œ
+after last vowel: e
+
+[endings]
+# Plurals. A final -e is more often a verb in -er than a feminine.
+s x > -
+e es ent > er
+e es > -
+aux > al ail
+# Feminine forms of adjectives and nouns.
+ive ives > if
+euse euses > eux eur
+trice trices > teur
+elle elles > el eau
+enne ennes > en
+onne onnes > on
+ette ettes > et
+ère ères > er
+che ches > c
+gue gues > g
+sse sses > s
+# Past participles, which also work as adjectives.
+é ée és ées > er
+i ie is ies > ir
+u ue us ues > re oir ir
+# Past participles that no ending above builds: ouvert, peint, craint, joint, conduit.
+ert erte erts ertes > rir
+eint einte eints eintes > eindre
+aint ainte aints aintes > aindre
+oint ointe oints ointes > oindre
+uit uite uits uites > uire
+# Simple past of verbs in -er.
+a as ai âmes âtes èrent asse assent > er
+# Verbs in -ir that add -iss-, as finissait of finir.
+issons issez issent issais issait issions issiez issaient issant isse isses > ir
+# Every verb: plural present, imperfect and present participle.
+ons ez ent ions iez > er ir re oir
+ais ait aient ant > er ir re oir
+# Future and conditional, built on the infinitive.
+rai ras ra rons rez ront rais rait rions riez raient > r re
+# Simple past of verbs in -ir and -re.
+it irent îmes îtes > ir re
+ut urent ûmes ûtes > re oir ir
+# Present singular of verbs in -ir, -re and -oir, which may drop a consonant: dors of dormir.
+s t > r re ir oir tir mir vir tre
+d ds > dre
+
+[headword forms]
+# Forms that dictionaries also list as headwords: grande, réveillé.
+e > -
+é > er
+ée > é
+i > ir
+ie > i
+euse > eux
+ive > if
+enne > en
+elle > el
+
+[stem changes]
+# A stressed syllable takes a grave accent: répète, lève, lèvera.
+vowel è > é
+vowel è > e
+# Some verbs double the consonant instead: jette, appelle, appellera.
+end ll > l
+end tt > t
+end lle > le
+end tte > te
+# Verbs in -yer write i before a silent e: essaie, essaiera.
+end i > y
+end ie > ye
+# The letter that keeps a c or g soft before a or o: avança, mangeait.
+end ç > c
+end ge > g
+# Stems that grow a consonant before a vowel: lisent, écrivit, atteignit, croyait.
+end s > -
+end v > -
+end gn > nd
+end y > i
+# Verbs in -aître and -cevoir: connaissait, reçut.
+end aiss > aît
+end aiss > ait
+end ç > cev
+
+[stem endings]
+# Endings that follow the stems of irregular verbs in exceptions.txt.
+imperfect: ais ait ions iez aient ant
+future: ai as a ons ez ont ais ait ions iez aient
+subjunctive: e es ent ions iez
+plural: ons ez ent
+past-a: ai as a âmes âtes èrent asse assent
+past-i: is it îmes îtes irent isse issent
+past-u: s t rent sse ssent
+past-in: s t rent sse ssent
