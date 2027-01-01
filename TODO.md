@@ -11,8 +11,11 @@
 ## Words
 
 - Arabic joins small words onto others, such as `ال` and `و`. Lantice's stories find only 28% of them.
-- Only WordNet links Arabic to English. WikDict has no Arabic file and PanLex leaves English out, so lantice's
-  Arabic stories link 19% of their English words.
+- Only WordNet links Arabic to English, so 35% of the Arabic words in lantice's stories reach English, and 19%
+  of their English words get a link. WikDict has no Arabic file. PanLex has entries for 61% of the Arabic
+  words, but its English file is left out. Splitting the joined small words first raises 35% to 49%. An
+  English PanLex file cut down to the meanings that other languages use would be smaller, by an amount not
+  measured, and with the split raises 35% to 78%.
 - A word with an entry of its own hides its base word. `chaussures` has an entry for `spikes`, so the search
   never reaches `chaussure` and never finds `shoes`. Lantice's French stories link 70% of their English words.
   Base words on both sides raise a rough estimate from WikDict alone to 83%.
