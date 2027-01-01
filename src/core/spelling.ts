@@ -33,8 +33,16 @@ export function isSingleWord(text: string): boolean {
   return SINGLE_WORD.test(text)
 }
 
-/** List the ways to read a word without the short words that its language joins to it. */
-export function listWithoutPrefixes(language: string, word: string): string[] {
+/**
+ * List the words that a written word can be made of: its parts between hyphens, as in `dit-il`, and
+ * the word without the short words that its language joins to it.
+ */
+export function listParts(language: string, word: string): string[] {
+  const pieces = word.includes('-') ? word.split('-').filter(Boolean) : []
+  return [...new Set([...pieces, ...listWithoutPrefixes(language, word)])]
+}
+
+function listWithoutPrefixes(language: string, word: string): string[] {
   const prefixes = JOINED_PREFIXES[language] ?? []
   const rests = prefixes
     .filter(

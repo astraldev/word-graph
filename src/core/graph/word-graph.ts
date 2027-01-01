@@ -1,7 +1,7 @@
 import { orderBy, round, uniq, uniqBy } from 'es-toolkit'
 
 import type { Language, Translation, WordStore } from '#src/core/contracts/word-store.ts'
-import { listWithoutPrefixes, normalizeSpelling, toPlain } from '#src/core/spelling.ts'
+import { listParts, normalizeSpelling, toPlain } from '#src/core/spelling.ts'
 
 import { readConfidence } from './confidence.ts'
 
@@ -64,7 +64,7 @@ export class WordGraph {
 
     const translates = await Promise.all(
       textWords.map(async (word) => {
-        const spellings = [word, ...listWithoutPrefixes(query.to, word)]
+        const spellings = [word, ...listParts(query.to, word)]
         const bases = await Promise.all(
           spellings.map((spelling) => this.store.listBases(query.to, spelling)),
         )
@@ -116,7 +116,7 @@ export class WordGraph {
     const { from, to } = query
     const spelling = normalizeSpelling(query.word)
     const plain = toPlain(query.word)
-    const rests = listWithoutPrefixes(from, spelling)
+    const parts = listParts(from, spelling)
     const steps = [
       {
         words: () => this.store.findWords(from, spelling),
@@ -131,8 +131,8 @@ export class WordGraph {
         baseMatch: 'plain',
       },
       {
-        words: () => this.findEach(rests, (rest) => this.store.findWords(from, rest)),
-        bases: () => this.findEach(rests, (rest) => this.store.findBaseWords(from, rest)),
+        words: () => this.findEach(parts, (part) => this.store.findWords(from, part)),
+        bases: () => this.findEach(parts, (part) => this.store.findBaseWords(from, part)),
         match: 'form',
         baseMatch: 'form',
       },

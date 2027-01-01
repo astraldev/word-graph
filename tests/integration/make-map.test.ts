@@ -58,6 +58,18 @@ it('finds an answer that the text joins to short words', async () => {
   expect(map).toEqual({ libro: ['والكتاب'] })
 })
 
+it('finds a word joined to another by a hyphen', async () => {
+  const map = await makeMap('livre-ci', { graph, from: 'fr', to: 'en' })
+
+  expect(map).toEqual({ 'livre-ci': expect.arrayContaining(['book']) })
+})
+
+it('finds an answer that the text joins to another word by a hyphen', async () => {
+  const map = await makeMap('book\tLe livre-ci est là.', { graph, from: 'en', to: 'fr' })
+
+  expect(map).toEqual({ book: ['livre-ci'] })
+})
+
 it('joins the answers of a word that comes with several texts', async () => {
   const map = await makeMap('animé\tA bustling café.\nanimé\tA busy café.', {
     graph,
