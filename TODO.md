@@ -11,6 +11,17 @@
 ## Words
 
 - Arabic joins small words onto others, such as `ال` and `و`. Lantice's stories find only 28% of them.
+- Only WordNet links Arabic to English. WikDict has no Arabic file and PanLex leaves English out, so lantice's
+  Arabic stories link 19% of their English words.
+- A word with an entry of its own hides its base word. `chaussures` has an entry for `spikes`, so the search
+  never reaches `chaussure` and never finds `shoes`. Lantice's French stories link 70% of their English words.
+  Base words on both sides raise a rough estimate from WikDict alone to 83%.
+- `findInText` reads one word at a time, so a meaning of several words, such as `pick up` for `ramasser`,
+  never matches. Reading two or three words, with one gap for `pick everything up`, raises lantice's French
+  stories from 70% to 72%.
+- Words joined by hyphens find nothing, such as `dit-il`, `demande-t-elle`, `est-ce` and `soir-là`. With base
+  words, the graph knows 97% of the words in lantice's French stories, and most of the rest are these and
+  plurals such as `yeux` and `œufs`.
 - Return related words, such as the other forms of a word.
 - Choose the meaning from a sentence, as the `context` parameter was meant to.
 
