@@ -1,0 +1,42 @@
+# How English changes the end of its words. The format is described in src/language.rs.
+
+[settings]
+vowels: a e i o u y
+# Words joined to the end of another with an apostrophe, longest first: didn't, you'll, man's.
+attached words: n't 'll 're 've 'd 'm 's '
+
+[short stem endings]
+# A short stem lost a silent e, because a short base doubles its consonant: hoped and hoping are
+# hope, and hop makes hopped.
+ed ing er est > e
+
+[endings]
+# Plurals and the present of he, she and it. A silent e comes before -s: hopes, closes.
+s > -
+ices > ex ix
+es > -
+# A verb made from a noun in -th ends in -the: bathed is bathe and not bath, breathing is breathe.
+thed thing > the
+# Past tense, past participle, -ing and comparisons. A stem may have lost a silent e: agreed, later.
+ed ing er est > - e
+# Plurals from Latin and Greek: larvae, crises. The rest are in exceptions.txt, because a rule for
+# -a or -i would also change names such as Sara.
+ae > a
+es > is
+
+[stem changes]
+# A short stem doubles its last consonant: nodded, hopping, bigger.
+end bb > b
+end dd > d
+end gg > g
+end ll > l
+end mm > m
+end nn > n
+end pp > p
+end rr > r
+end tt > t
+end zz > z
+# A c that stays hard before e or i: panicked, picnicking.
+end ck > c
+# A final y becomes i before an ending: carried, happier, studies.
+end i > y

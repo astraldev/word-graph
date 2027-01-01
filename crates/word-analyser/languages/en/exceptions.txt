@@ -1,0 +1,208 @@
+# Irregular English words. The format is described in src/language.rs. A form after a prefix also
+# counts, as understood of understand and withheld of withhold.
+
+# Verbs whose past or past participle takes no -ed.
+arise: arose arisen
+awake: awoke awoken
+be: am is are was were been being ain't
+bear: bore borne born
+beat: beaten
+begin: began begun
+bend: bent
+bid: bade bidden
+bind: bound
+bite: bit bitten
+bleed: bled
+blow: blew blown
+break: broke broken
+breed: bred
+bring: brought
+build: built
+burn: burnt
+buy: bought
+catch: caught
+choose: chose chosen
+cling: clung
+come: came
+creep: crept
+deal: dealt
+die: dying
+dig: dug
+dive: dove
+do: does did done
+draw: drew drawn
+dream: dreamt
+drink: drank drunk
+drive: drove driven
+dwell: dwelt
+eat: ate eaten
+fall: fell fallen
+feed: fed
+feel: felt
+fight: fought
+find: found
+flee: fled
+fling: flung
+fly: flew flown
+forbid: forbade forbidden
+forget: forgot forgotten
+freeze: froze frozen
+get: got gotten
+give: gave given
+go: went gone
+grind: ground
+grow: grew grown
+hang: hung
+have: has had
+hear: heard
+hew: hewn
+hide: hid hidden
+hold: held
+keep: kept
+kneel: knelt
+know: knew known
+lay: laid
+lead: led
+lean: leant
+leap: leapt
+learn: learnt
+leave: left
+lend: lent
+lie: lay lain lying
+light: lit
+lose: lost
+make: made
+mean: meant
+meet: met
+mow: mown
+pay: paid
+prove: proven
+ride: rode ridden
+ring: rang rung
+rise: rose risen
+run: ran
+say: said
+see: saw seen
+seek: sought
+sell: sold
+send: sent
+sew: sewn
+shake: shook shaken
+shine: shone
+shoe: shod
+shoot: shot
+show: shown
+shrink: shrank shrunk
+sing: sang sung
+sink: sank sunk
+sit: sat
+slay: slew slain
+sleep: slept
+slide: slid
+sling: slung
+smell: smelt
+sow: sown
+speak: spoke spoken
+speed: sped
+spell: spelt
+spend: spent
+spill: spilt
+spin: spun
+spit: spat
+spoil: spoilt
+spring: sprang sprung
+stand: stood
+steal: stole stolen
+stick: stuck
+sting: stung
+stink: stank stunk
+stride: strode stridden
+strike: struck stricken
+string: strung
+strive: strove striven
+swear: swore sworn
+sweep: swept
+swell: swollen
+swim: swam swum
+swing: swung
+take: took taken
+teach: taught
+tear: tore torn
+tell: told
+think: thought
+thrive: throve
+tie: tying
+throw: threw thrown
+tread: trod trodden
+vie: vying
+wake: woke woken
+wear: wore worn
+weave: wove woven
+weep: wept
+win: won
+wind: wound
+wring: wrung
+write: wrote written
+
+# Verbs that help another verb.
+can: could can't
+may: might
+shall: should shan't
+will: would won't
+
+# Plurals that change inside the word.
+child: children
+die: dice
+foot: feet
+goose: geese
+louse: lice
+man: men
+mouse: mice
+ox: oxen
+penny: pence
+person: people
+tooth: teeth
+# Plurals that turn f into v: knives, wolves, housewives.
+calf: calves
+elf: elves
+half: halves
+hoof: hooves
+knife: knives
+leaf: leaves
+life: lives
+loaf: loaves
+scarf: scarves
+self: selves
+sheaf: sheaves
+shelf: shelves
+thief: thieves
+wharf: wharves
+wife: wives
+wolf: wolves
+
+# Plurals from Latin and Greek in -a and -i.
+alumnus: alumni
+automaton: automata
+bacterium: bacteria
+cactus: cacti
+criterion: criteria
+curriculum: curricula
+datum: data
+focus: foci
+fungus: fungi
+medium: media
+memorandum: memoranda
+millennium: millennia
+nucleus: nuclei
+phenomenon: phenomena
+radius: radii
+stimulus: stimuli
+stratum: strata
+syllabus: syllabi
+
+# Comparisons that change the word.
+bad: worse worst
+far: farther farthest further furthest
+good: better best
+little: less least
+much: more most

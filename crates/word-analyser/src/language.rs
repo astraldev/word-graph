@@ -6,9 +6,12 @@
 //! `rules.txt` has these sections:
 //!
 //! - `[settings]`: `vowels: a e i`, `after last vowel: gu qu` (letters that may follow the vowel a
-//!   stem change looks for), `attached pronouns: lo la` (longest first) and `drop accents: á=a`.
+//!   stem change looks for), `attached words: lo n't` (words joined to the end, longest first) and
+//!   `drop accents: á=a`.
 //! - `[endings]`: `ais ait > er ir` cuts any of the endings and adds each base in turn. Earlier
 //!   lines give earlier candidates.
+//! - `[short stem endings]`: the same format, tried first and only on a stem of one short syllable,
+//!   such as the `hop` of `hoping`, which is `hope` because `hop` would double its `p`.
 //! - `[headword forms]`: the same format, for forms that dictionaries also list as headwords, such
 //!   as `grande`. A candidate goes after its own base when both were found.
 //! - `[stem changes]`: `end ç > c` replaces the end of a stem, and `vowel è > é` replaces its last
@@ -42,9 +45,10 @@ pub enum StemPlace {
 pub struct Language {
     pub vowels: Vec<char>,
     pub after_last_vowel: Vec<String>,
-    pub attached_pronouns: Vec<String>,
+    pub attached_words: Vec<String>,
     pub accents: HashMap<char, char>,
     pub endings: Vec<EndingRule>,
+    pub short_stem_endings: Vec<EndingRule>,
     pub headword_forms: Vec<EndingRule>,
     pub stem_changes: Vec<StemChange>,
     /// Every form of an irregular word with its base, the written forms first.
@@ -57,6 +61,13 @@ pub fn find_language(code: &str) -> Option<&'static Language> {
     LANGUAGES
         .get_or_init(|| {
             HashMap::from([
+                (
+                    "en",
+                    parse_language(
+                        include_str!("../languages/en/rules.txt"),
+                        include_str!("../languages/en/exceptions.txt"),
+                    ),
+                ),
                 (
                     "es",
                     parse_language(
@@ -80,9 +91,10 @@ fn parse_language(rules: &str, exceptions: &str) -> Language {
     let mut language = Language {
         vowels: Vec::new(),
         after_last_vowel: Vec::new(),
-        attached_pronouns: Vec::new(),
+        attached_words: Vec::new(),
         accents: HashMap::new(),
         endings: Vec::new(),
+        short_stem_endings: Vec::new(),
         headword_forms: Vec::new(),
         stem_changes: Vec::new(),
         irregular: Vec::new(),
@@ -107,7 +119,7 @@ fn parse_language(rules: &str, exceptions: &str) -> Language {
                 match key.trim() {
                     "vowels" => language.vowels = words.iter().flat_map(|w| w.chars()).collect(),
                     "after last vowel" => language.after_last_vowel = words,
-                    "attached pronouns" => language.attached_pronouns = words,
+                    "attached words" => language.attached_words = words,
                     "drop accents" => {
                         for pair in words {
                             let mut letters = pair.chars();
@@ -122,7 +134,7 @@ fn parse_language(rules: &str, exceptions: &str) -> Language {
                     _ => invalid("rules.txt", index, line, "unknown setting"),
                 }
             }
-            "endings" | "headword forms" => {
+            "endings" | "short stem endings" | "headword forms" => {
                 let (endings, bases) = line
                     .split_once('>')
                     .unwrap_or_else(|| invalid("rules.txt", index, line, "no `>`"));
@@ -130,10 +142,10 @@ fn parse_language(rules: &str, exceptions: &str) -> Language {
                     endings: list_words(endings),
                     bases: list_words(bases),
                 };
-                if section == "endings" {
-                    language.endings.push(rule);
-                } else {
-                    language.headword_forms.push(rule);
+                match section {
+                    "endings" => language.endings.push(rule),
+                    "short stem endings" => language.short_stem_endings.push(rule),
+                    _ => language.headword_forms.push(rule),
                 }
             }
             "stem changes" => {

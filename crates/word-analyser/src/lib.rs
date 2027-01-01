@@ -29,7 +29,7 @@ pub fn analyse(word: &str, language: &str, known_in: impl Fn(&str) -> usize) -> 
     let mut sources: HashMap<String, usize> = HashMap::new();
     let mut found: Vec<String> = Vec::new();
     for (index, shape) in list_shapes(&spelling, rules).into_iter().enumerate() {
-        // Without its pronoun, a word such as `mirarlo` may already be the base.
+        // Without its joined word, a word such as `mirarlo` or `father's` may already be the base.
         let itself = (index > 0).then(|| shape.clone());
         for candidate in itself.into_iter().chain(propose_bases(&shape, rules)) {
             if candidate == spelling || sources.contains_key(&candidate) {
@@ -55,14 +55,17 @@ fn is_single_word(spelling: &str) -> bool {
             .all(|letter| letter.is_alphabetic() || letter == '\'')
 }
 
-/// The word, then the word without each pronoun that the language joins to its end.
+/// The word, then the word without each word that the language joins to its end.
 fn list_shapes(spelling: &str, rules: &Language) -> Vec<String> {
     let mut shapes = vec![spelling.to_string()];
-    for pronoun in &rules.attached_pronouns {
-        let Some(rest) = spelling.strip_suffix(pronoun.as_str()) else {
+    for attached in &rules.attached_words {
+        let Some(rest) = spelling.strip_suffix(attached.as_str()) else {
             continue;
         };
-        if rest.chars().count() > SHORTEST_STEM {
+        // An apostrophe shows where two words join, so even `i'm` splits. Without one, a short
+        // rest is more likely part of a longer word, as `te` is of `tela`.
+        let is_marked = attached.contains('\'');
+        if !rest.is_empty() && (is_marked || rest.chars().count() > SHORTEST_STEM) {
             let accentless = rest
                 .chars()
                 .map(|letter| *rules.accents.get(&letter).unwrap_or(&letter));
@@ -75,19 +78,33 @@ fn list_shapes(spelling: &str, rules: &Language) -> Vec<String> {
 /// Candidates for one shape, in the order they are trusted.
 fn propose_bases(shape: &str, rules: &Language) -> Vec<String> {
     let mut bases = propose_irregular(shape, rules, false);
-    bases.extend(propose_regular(shape, &rules.endings, rules));
+    bases.extend(propose_regular(
+        shape,
+        &rules.short_stem_endings,
+        rules,
+        true,
+    ));
+    bases.extend(propose_regular(shape, &rules.endings, rules, false));
     bases.extend(propose_irregular(shape, rules, true));
     bases
 }
 
-fn propose_regular(shape: &str, endings: &[EndingRule], rules: &Language) -> Vec<String> {
+/// With `needs_short_stem`, only stems that [`is_short_stem`] accepts.
+fn propose_regular(
+    shape: &str,
+    endings: &[EndingRule],
+    rules: &Language,
+    needs_short_stem: bool,
+) -> Vec<String> {
     let mut bases = Vec::new();
     for rule in endings {
         for ending in &rule.endings {
             let Some(stem) = shape.strip_suffix(ending.as_str()) else {
                 continue;
             };
-            if stem.chars().count() < SHORTEST_STEM {
+            if stem.chars().count() < SHORTEST_STEM
+                || (needs_short_stem && !is_short_stem(stem, rules))
+            {
                 continue;
             }
             for variant in list_stem_variants(stem, rules) {
@@ -96,6 +113,18 @@ fn propose_regular(shape: &str, endings: &[EndingRule], rules: &Language) -> Vec
         }
     }
     bases
+}
+
+/// One syllable that ends in one vowel and one consonant, such as `hop`, `star` or `us`. A base of
+/// that shape doubles its consonant before an ending, so when such a stem was not doubled, its
+/// base ended in a silent e.
+fn is_short_stem(stem: &str, rules: &Language) -> bool {
+    let is_vowel = |letter: &char| rules.vowels.contains(letter);
+    let letters: Vec<char> = stem.chars().collect();
+    let [start @ .., vowel, last] = letters.as_slice() else {
+        return false;
+    };
+    is_vowel(vowel) && !is_vowel(last) && !start.iter().any(is_vowel)
 }
 
 /// The stem as written, then with each spelling change that applies to it.
@@ -197,6 +226,7 @@ mod tests {
     #[test]
     fn every_language_file_parses() {
         assert!(find_language("fr").is_some());
+        assert!(find_language("en").is_some());
         assert!(find_language("es").is_some());
     }
 
@@ -216,6 +246,37 @@ mod tests {
         assert_eq!(
             analyse("arrastrándose", "es", knows(&["arrastrar"])),
             ["arrastrar"]
+        );
+    }
+
+    #[test]
+    fn finds_the_word_before_an_apostrophe() {
+        assert_eq!(analyse("don't", "en", knows(&["do"])), ["do"]);
+        assert_eq!(analyse("i'm", "en", knows(&["i"])), ["i"]);
+        assert_eq!(analyse("father's", "en", knows(&["father"])), ["father"]);
+        assert_eq!(analyse("sailors'", "en", knows(&["sailor"])), ["sailor"]);
+    }
+
+    #[test]
+    fn adds_the_silent_e_first_to_a_short_stem() {
+        let known = ["hop", "hope"];
+        assert_eq!(analyse("hoping", "en", knows(&known)), ["hope", "hop"]);
+        assert_eq!(analyse("hopping", "en", knows(&known)), ["hop", "hope"]);
+        assert_eq!(
+            analyse("passing", "en", knows(&["pass", "passe"])),
+            ["pass", "passe"]
+        );
+    }
+
+    #[test]
+    fn finds_an_irregular_english_word_after_a_prefix() {
+        assert_eq!(
+            analyse("misunderstood", "en", knows(&["misunderstand"])),
+            ["misunderstand"]
+        );
+        assert_eq!(
+            analyse("fishermen", "en", knows(&["fisherman"])),
+            ["fisherman"]
         );
     }
 
