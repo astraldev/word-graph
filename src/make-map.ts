@@ -1,4 +1,5 @@
 import type { WordGraph } from './core/graph/word-graph.ts'
+import { listWords } from './core/spelling.ts'
 
 interface MapOptions {
   graph: WordGraph
@@ -18,10 +19,7 @@ export async function makeMap(
   options: MapOptions,
 ): Promise<Record<string, string[]>> {
   const { graph, from, to } = options
-  const rows = lines
-    .split(/\r?\n/)
-    .map((line) => line.split('\t'))
-    .filter(([word]) => word)
+  const rows = splitRows(lines)
 
   // A word often comes with many texts. Joined, they need one lookup.
   const answers: [string, string[]][] = []
@@ -36,4 +34,29 @@ export async function makeMap(
     }
   }
   return Object.fromEntries(answers)
+}
+
+/** The words that `makeMap` will look up, by language: each word, and the words of its texts. */
+export function listMapWords(
+  lines: string,
+  languages: Pick<MapOptions, 'from' | 'to'>,
+): Map<string, Set<string>> {
+  const words = new Map([
+    [languages.from, new Set<string>()],
+    [languages.to, new Set<string>()],
+  ])
+  for (const [word = '', text = ''] of splitRows(lines)) {
+    words.get(languages.from)?.add(word)
+    for (const textWord of listWords(text)) {
+      words.get(languages.to)?.add(textWord)
+    }
+  }
+  return words
+}
+
+function splitRows(lines: string): string[][] {
+  return lines
+    .split(/\r?\n/)
+    .map((line) => line.split('\t'))
+    .filter(([word]) => word)
 }

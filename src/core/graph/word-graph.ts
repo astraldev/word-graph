@@ -1,12 +1,11 @@
 import { orderBy, round, uniq } from 'es-toolkit'
 
+import type { BaseFinder } from '#src/core/contracts/base-finder.ts'
 import type { Language, Translation, WordStore } from '#src/core/contracts/word-store.ts'
-import { normalizeSpelling, toPlain } from '#src/core/spelling.ts'
+import { listWords, normalizeSpelling, toPlain } from '#src/core/spelling.ts'
 
 import { readConfidence } from './confidence.ts'
-
-/** The words of a text, with the hyphens and apostrophes inside them. */
-const WORDS = /\p{L}[\p{L}\p{M}]*(?:['-][\p{L}\p{M}]+)*/gu
+import { FormBases } from './form-bases.ts'
 
 /** What to look up. */
 export interface WordQuery {
@@ -31,9 +30,11 @@ export interface FoundWords {
 /** Words of all languages, linked to the words that mean the same. */
 export class WordGraph {
   private readonly store: WordStore
+  private readonly bases: BaseFinder
 
-  constructor(store: WordStore) {
+  constructor(store: WordStore, bases: BaseFinder = new FormBases(store)) {
     this.store = store
+    this.bases = bases
   }
 
   listLanguages(): Promise<Language[]> {
@@ -60,12 +61,12 @@ export class WordGraph {
   async findInText(query: WordQuery, text: string): Promise<string[]> {
     const { words } = await this.find(query)
     const answers = new Set(words.map(toPlain))
-    const textWords = uniq(normalizeSpelling(text).match(WORDS) ?? [])
+    const textWords = listWords(text)
 
     const translates = await Promise.all(
       textWords.map(async (word) => {
-        const bases = await this.store.listBases(query.to, word)
-        return [word, ...bases].some((spelling) => answers.has(toPlain(spelling)))
+        const base = await this.bases.findBase(query.to, word)
+        return [word, base].some((spelling) => spelling && answers.has(toPlain(spelling)))
       }),
     )
     return textWords.filter((_, index) => translates[index])
@@ -93,31 +94,40 @@ export class WordGraph {
   }
 
   /**
-   * Look for the word itself, then for its base word, and then for both without accents and capitals.
-   * A word without a translation does not end the search: `corazones` can be listed for one language
-   * only, and its base word for more.
+   * Look for the word together with its base word, and then for both without accents and capitals. An
+   * entry of its own does not hide the base word: `corazones` can have an entry in one dictionary only,
+   * and `corazón` in more.
    */
   private async findTranslations(
     query: WordQuery,
   ): Promise<{ translations: Translation[]; match: FoundWords['match'] }> {
     const { from, to } = query
     const spelling = normalizeSpelling(query.word)
-    const plain = toPlain(query.word)
+    const base = await this.bases.findBase(from, spelling)
     const steps = [
-      { match: 'exact', find: () => this.store.findWords(from, spelling) },
-      { match: 'form', find: () => this.store.findBaseWords(from, spelling) },
-      { match: 'plain', find: () => this.store.findPlainWords(from, plain) },
-      { match: 'plain', find: () => this.store.findPlainBaseWords(from, plain) },
+      { match: 'exact', find: (word: string) => this.store.findWords(from, word) },
+      {
+        match: 'plain',
+        find: (word: string) => this.store.findPlainWords(from, toPlain(word)),
+      },
     ] as const
 
     let firstMatch: FoundWords['match'] = null
-    for (const { match, find } of steps) {
-      const ids = await find()
-      const translations = await this.listTranslations(ids, to)
+    for (const step of steps) {
+      const own = await step.find(spelling)
+      const ofBase = base ? await step.find(base) : []
+      const ownTranslations = await this.listTranslations(own, to)
+      const translations =
+        ofBase.length > 0
+          ? await this.listTranslations(uniq([...own, ...ofBase]), to)
+          : ownTranslations
+      // The word is a form when only its base word has answers.
+      const match =
+        step.match === 'exact' && ownTranslations.length === 0 ? 'form' : step.match
       if (translations.length > 0) {
         return { translations, match }
       }
-      if (ids.length > 0) {
+      if (own.length + ofBase.length > 0) {
         firstMatch ??= match
       }
     }

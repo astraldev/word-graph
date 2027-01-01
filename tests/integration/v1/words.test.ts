@@ -115,7 +115,7 @@ it('finds a form typed with a capital', async () => {
   const { body } = await ask('/v1/words', { word: 'Libros', from: 'es', to: 'en' })
 
   expect(body.words).toEqual(['book'])
-  expect(body.meta.match).toBe('plain')
+  expect(body.meta.match).toBe('form')
 })
 
 it('answers with an empty list for a word it does not have', async () => {
