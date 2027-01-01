@@ -1,0 +1,2627 @@
+[
+  {
+    "word": "reached",
+    "count": 24,
+    "base": ["reach"]
+  },
+  {
+    "word": "closes",
+    "count": 1,
+    "base": ["close"]
+  },
+  {
+    "word": "started",
+    "count": 57,
+    "base": ["start"]
+  },
+  {
+    "word": "updates",
+    "count": 1,
+    "base": ["update"]
+  },
+  {
+    "word": "having",
+    "count": 10,
+    "base": ["have"]
+  },
+  {
+    "word": "announcements",
+    "count": 2,
+    "base": ["announcement"]
+  },
+  {
+    "word": "knocked",
+    "count": 2,
+    "base": ["knock"]
+  },
+  {
+    "word": "seems",
+    "count": 2,
+    "base": ["seem"]
+  },
+  {
+    "word": "me,'",
+    "count": 1,
+    "base": []
+  },
+  {
+    "word": "smiles",
+    "count": 17,
+    "base": ["smile"]
+  },
+  {
+    "word": "alarms",
+    "count": 1,
+    "base": ["alarm"]
+  },
+  {
+    "word": "objects",
+    "count": 1,
+    "base": ["object"]
+  },
+  {
+    "word": "noon—save",
+    "count": 1,
+    "base": []
+  },
+  {
+    "word": "children's",
+    "count": 2,
+    "base": []
+  },
+  {
+    "word": "lived",
+    "count": 51,
+    "base": ["live"]
+  },
+  {
+    "word": "picks",
+    "count": 3,
+    "base": ["pick"]
+  },
+  {
+    "word": "disclosing",
+    "count": 1,
+    "base": ["disclose"]
+  },
+  {
+    "word": "typed",
+    "count": 2,
+    "base": ["type"]
+  },
+  {
+    "word": "jumps",
+    "count": 1,
+    "base": ["jump"]
+  },
+  {
+    "word": "pushed",
+    "count": 7,
+    "base": ["push"]
+  },
+  {
+    "word": "nodded",
+    "count": 11,
+    "base": ["nod"]
+  },
+  {
+    "word": "hoped",
+    "count": 4,
+    "base": ["hope"]
+  },
+  {
+    "word": "routines",
+    "count": 1,
+    "base": ["routine"]
+  },
+  {
+    "word": "remained",
+    "count": 4,
+    "base": ["remain"]
+  },
+  {
+    "word": "rehearsed",
+    "count": 1,
+    "base": ["rehearse"]
+  },
+  {
+    "word": "pavements",
+    "count": 2,
+    "base": ["pavement"]
+  },
+  {
+    "word": "yanis",
+    "count": 2,
+    "base": []
+  },
+  {
+    "word": "hears",
+    "count": 4,
+    "base": ["hear"]
+  },
+  {
+    "word": "dares",
+    "count": 1,
+    "base": ["dare"]
+  },
+  {
+    "word": "grew",
+    "count": 13,
+    "base": ["grow"]
+  },
+  {
+    "word": "approaches",
+    "count": 2,
+    "base": ["approach"]
+  },
+  {
+    "word": "suburbs",
+    "count": 1,
+    "base": ["suburb"]
+  },
+  {
+    "word": "albrecht",
+    "count": 1,
+    "base": []
+  },
+  {
+    "word": "cups",
+    "count": 1,
+    "base": ["cup"]
+  },
+  {
+    "word": "maría",
+    "count": 1,
+    "base": []
+  },
+  {
+    "word": "collects",
+    "count": 1,
+    "base": ["collect"]
+  },
+  {
+    "word": "mentioned",
+    "count": 2,
+    "base": ["mention"]
+  },
+  {
+    "word": "maids",
+    "count": 2,
+    "base": ["maid"]
+  },
+  {
+    "word": "flights",
+    "count": 1,
+    "base": ["flight"]
+  },
+  {
+    "word": "artists",
+    "count": 1,
+    "base": ["artist"]
+  },
+  {
+    "word": "asks",
+    "count": 27,
+    "base": ["ask"]
+  },
+  {
+    "word": "onions",
+    "count": 11,
+    "base": ["onion"]
+  },
+  {
+    "word": "canvases",
+    "count": 3,
+    "base": ["canvas"]
+  },
+  {
+    "word": "spun",
+    "count": 1,
+    "base": ["spin", "spin-dry"]
+  },
+  {
+    "word": "went",
+    "count": 114,
+    "base": ["go"]
+  },
+  {
+    "word": "souls",
+    "count": 1,
+    "base": ["soul"]
+  },
+  {
+    "word": "hamisi",
+    "count": 12,
+    "base": []
+  },
+  {
+    "word": "chloé",
+    "count": 2,
+    "base": []
+  },
+  {
+    "word": "picture-perfect",
+    "count": 1,
+    "base": []
+  },
+  {
+    "word": "resources",
+    "count": 1,
+    "base": ["resource"]
+  },
+  {
+    "word": "invites",
+    "count": 2,
+    "base": ["invite"]
+  },
+  {
+    "word": "pours",
+    "count": 1,
+    "base": ["pour"]
+  },
+  {
+    "word": "listened",
+    "count": 23,
+    "base": ["listen"]
+  },
+  {
+    "word": "provides",
+    "count": 1,
+    "base": ["provide"]
+  },
+  {
+    "word": "woman's",
+    "count": 3,
+    "base": []
+  },
+  {
+    "word": "doors",
+    "count": 1,
+    "base": ["door"]
+  },
+  {
+    "word": "apples",
+    "count": 6,
+    "base": ["apple"]
+  },
+  {
+    "word": "could",
+    "count": 81,
+    "base": ["can"]
+  },
+  {
+    "word": "hawkers",
+    "count": 3,
+    "base": ["hawker"]
+  },
+  {
+    "word": "buses",
+    "count": 2,
+    "base": ["bus"]
+  },
+  {
+    "word": "evicted",
+    "count": 1,
+    "base": ["evict"]
+  },
+  {
+    "word": "was.'",
+    "count": 1,
+    "base": []
+  },
+  {
+    "word": "replies",
+    "count": 12,
+    "base": ["reply"]
+  },
+  {
+    "word": "laughs",
+    "count": 7,
+    "base": ["laugh"]
+  },
+  {
+    "word": "pays",
+    "count": 10,
+    "base": ["pay"]
+  },
+  {
+    "word": "carried",
+    "count": 5,
+    "base": ["carry"]
+  },
+  {
+    "word": "chronologically.'",
+    "count": 1,
+    "base": []
+  },
+  {
+    "word": "chicken's",
+    "count": 2,
+    "base": []
+  },
+  {
+    "word": "p.m",
+    "count": 1,
+    "base": []
+  },
+  {
+    "word": "zebras",
+    "count": 4,
+    "base": ["zebra"]
+  },
+  {
+    "word": "cats",
+    "count": 21,
+    "base": ["cat"]
+  },
+  {
+    "word": "apologies",
+    "count": 1,
+    "base": ["apology"]
+  },
+  {
+    "word": "tells",
+    "count": 4,
+    "base": ["tell"]
+  },
+  {
+    "word": "dinners",
+    "count": 1,
+    "base": ["dinner"]
+  },
+  {
+    "word": "enemies",
+    "count": 2,
+    "base": ["enemy"]
+  },
+  {
+    "word": "flew",
+    "count": 41,
+    "base": ["fly"]
+  },
+  {
+    "word": "arturo",
+    "count": 2,
+    "base": []
+  },
+  {
+    "word": "met",
+    "count": 30,
+    "base": ["meet"]
+  },
+  {
+    "word": "trees",
+    "count": 27,
+    "base": ["tree"]
+  },
+  {
+    "word": "tingi",
+    "count": 4,
+    "base": []
+  },
+  {
+    "word": "buttons",
+    "count": 1,
+    "base": ["button"]
+  },
+  {
+    "word": "acknowledging",
+    "count": 1,
+    "base": ["acknowledge"]
+  },
+  {
+    "word": "tenses",
+    "count": 1,
+    "base": ["tense"]
+  },
+  {
+    "word": "answers",
+    "count": 3,
+    "base": ["answer"]
+  },
+  {
+    "word": "coughed",
+    "count": 8,
+    "base": ["cough"]
+  },
+  {
+    "word": "collapsed",
+    "count": 1,
+    "base": ["collapse"]
+  },
+  {
+    "word": "family.'",
+    "count": 1,
+    "base": []
+  },
+  {
+    "word": "mulled",
+    "count": 3,
+    "base": ["mull"]
+  },
+  {
+    "word": "facades",
+    "count": 1,
+    "base": ["facade"]
+  },
+  {
+    "word": "questioned",
+    "count": 2,
+    "base": ["question"]
+  },
+  {
+    "word": "students",
+    "count": 1,
+    "base": ["student"]
+  },
+  {
+    "word": "explained",
+    "count": 10,
+    "base": ["explain"]
+  },
+  {
+    "word": "cubs",
+    "count": 1,
+    "base": ["cub"]
+  },
+  {
+    "word": "handing",
+    "count": 3,
+    "base": ["hand"]
+  },
+  {
+    "word": "can't",
+    "count": 24,
+    "base": []
+  },
+  {
+    "word": "takes",
+    "count": 36,
+    "base": ["take"]
+  },
+  {
+    "word": "owner's",
+    "count": 1,
+    "base": []
+  },
+  {
+    "word": "notes",
+    "count": 7,
+    "base": ["note"]
+  },
+  {
+    "word": "shops",
+    "count": 6,
+    "base": ["shop"]
+  },
+  {
+    "word": "panicking",
+    "count": 1,
+    "base": ["panic"]
+  },
+  {
+    "word": "doctor's",
+    "count": 1,
+    "base": []
+  },
+  {
+    "word": "booksellers'",
+    "count": 1,
+    "base": []
+  },
+  {
+    "word": "silkworms",
+    "count": 4,
+    "base": ["silkworm"]
+  },
+  {
+    "word": "proposed",
+    "count": 3,
+    "base": ["propose"]
+  },
+  {
+    "word": "compared",
+    "count": 1,
+    "base": ["compare"]
+  },
+  {
+    "word": "appears",
+    "count": 1,
+    "base": ["appear"]
+  },
+  {
+    "word": "building's",
+    "count": 2,
+    "base": []
+  },
+  {
+    "word": "barsik",
+    "count": 1,
+    "base": []
+  },
+  {
+    "word": "sounds",
+    "count": 8,
+    "base": ["sound"]
+  },
+  {
+    "word": "added",
+    "count": 3,
+    "base": ["add"]
+  },
+  {
+    "word": "offers",
+    "count": 1,
+    "base": ["offer"]
+  },
+  {
+    "word": "coats",
+    "count": 1,
+    "base": ["coat"]
+  },
+  {
+    "word": "peeped",
+    "count": 7,
+    "base": ["peep"]
+  },
+  {
+    "word": "softer",
+    "count": 1,
+    "base": ["soft"]
+  },
+  {
+    "word": "third-floor",
+    "count": 1,
+    "base": []
+  },
+  {
+    "word": "confessed",
+    "count": 2,
+    "base": ["confess"]
+  },
+  {
+    "word": "reheated",
+    "count": 1,
+    "base": ["reheat"]
+  },
+  {
+    "word": "goings",
+    "count": 1,
+    "base": ["going"]
+  },
+  {
+    "word": "tortoise's",
+    "count": 1,
+    "base": []
+  },
+  {
+    "word": "buzzes",
+    "count": 1,
+    "base": ["buzz"]
+  },
+  {
+    "word": "flutters",
+    "count": 1,
+    "base": ["flutter"]
+  },
+  {
+    "word": "public's",
+    "count": 1,
+    "base": []
+  },
+  {
+    "word": "balances",
+    "count": 2,
+    "base": ["balance"]
+  },
+  {
+    "word": "thuli",
+    "count": 6,
+    "base": []
+  },
+  {
+    "word": "cycled",
+    "count": 1,
+    "base": ["cycle"]
+  },
+  {
+    "word": "buffaloes",
+    "count": 2,
+    "base": ["buffalo"]
+  },
+  {
+    "word": "replied",
+    "count": 11,
+    "base": ["reply"]
+  },
+  {
+    "word": "sneaked",
+    "count": 2,
+    "base": ["sneak"]
+  },
+  {
+    "word": "wanders",
+    "count": 1,
+    "base": ["wander"]
+  },
+  {
+    "word": "slips",
+    "count": 1,
+    "base": ["slip"]
+  },
+  {
+    "word": "grubs",
+    "count": 1,
+    "base": ["grub"]
+  },
+  {
+    "word": "returned",
+    "count": 26,
+    "base": ["return"]
+  },
+  {
+    "word": "marcos",
+    "count": 4,
+    "base": []
+  },
+  {
+    "word": "memories",
+    "count": 3,
+    "base": ["memory"]
+  },
+  {
+    "word": "harvests",
+    "count": 1,
+    "base": ["harvest"]
+  },
+  {
+    "word": "monuments",
+    "count": 1,
+    "base": ["monument"]
+  },
+  {
+    "word": "songs",
+    "count": 12,
+    "base": ["song"]
+  },
+  {
+    "word": "thousands",
+    "count": 3,
+    "base": ["thousand"]
+  },
+  {
+    "word": "seeds",
+    "count": 4,
+    "base": ["seed"]
+  },
+  {
+    "word": "guidebooks",
+    "count": 1,
+    "base": ["guidebook"]
+  },
+  {
+    "word": "bicycles",
+    "count": 1,
+    "base": ["bicycle"]
+  },
+  {
+    "word": "classmates",
+    "count": 1,
+    "base": ["classmate"]
+  },
+  {
+    "word": "chitik-chitik-chitik",
+    "count": 1,
+    "base": []
+  },
+  {
+    "word": "murmurs",
+    "count": 1,
+    "base": ["murmur"]
+  },
+  {
+    "word": "say?'",
+    "count": 1,
+    "base": []
+  },
+  {
+    "word": "nangila's",
+    "count": 6,
+    "base": []
+  },
+  {
+    "word": "handshakes",
+    "count": 1,
+    "base": ["handshake"]
+  },
+  {
+    "word": "bills",
+    "count": 1,
+    "base": ["bill"]
+  },
+  {
+    "word": "unfolded",
+    "count": 1,
+    "base": ["unfold"]
+  },
+  {
+    "word": "taught",
+    "count": 11,
+    "base": ["teach"]
+  },
+  {
+    "word": "pink-praline",
+    "count": 1,
+    "base": []
+  },
+  {
+    "word": "claims",
+    "count": 1,
+    "base": ["claim"]
+  },
+  {
+    "word": "z-zip",
+    "count": 7,
+    "base": []
+  },
+  {
+    "word": "masks",
+    "count": 1,
+    "base": ["mask"]
+  },
+  {
+    "word": "dedications",
+    "count": 1,
+    "base": ["dedication"]
+  },
+  {
+    "word": "kissed",
+    "count": 4,
+    "base": ["kiss"]
+  },
+  {
+    "word": "rang",
+    "count": 1,
+    "base": ["ring"]
+  },
+  {
+    "word": "quieter",
+    "count": 2,
+    "base": ["quiet"]
+  },
+  {
+    "word": "enjoys",
+    "count": 3,
+    "base": ["enjoy"]
+  },
+  {
+    "word": "plaques",
+    "count": 1,
+    "base": ["plaque"]
+  },
+  {
+    "word": "exams",
+    "count": 1,
+    "base": ["exam"]
+  },
+  {
+    "word": "grates",
+    "count": 1,
+    "base": ["grate"]
+  },
+  {
+    "word": "records",
+    "count": 1,
+    "base": ["record"]
+  },
+  {
+    "word": "expiring",
+    "count": 1,
+    "base": ["expire"]
+  },
+  {
+    "word": "ladybirds",
+    "count": 1,
+    "base": ["ladybird"]
+  },
+  {
+    "word": "circles",
+    "count": 1,
+    "base": ["circle"]
+  },
+  {
+    "word": "intervened",
+    "count": 1,
+    "base": ["intervene"]
+  },
+  {
+    "word": "colliding",
+    "count": 1,
+    "base": ["collide"]
+  },
+  {
+    "word": "answered",
+    "count": 25,
+    "base": ["answer"]
+  },
+  {
+    "word": "simbegwire",
+    "count": 3,
+    "base": []
+  },
+  {
+    "word": "decades",
+    "count": 1,
+    "base": ["decade"]
+  },
+  {
+    "word": "speaks",
+    "count": 1,
+    "base": ["speak"]
+  },
+  {
+    "word": "hazelnuts",
+    "count": 1,
+    "base": ["hazelnut"]
+  },
+  {
+    "word": "buys",
+    "count": 15,
+    "base": ["buy"]
+  },
+  {
+    "word": "greener",
+    "count": 2,
+    "base": ["green"]
+  },
+  {
+    "word": "largest",
+    "count": 14,
+    "base": ["large"]
+  },
+  {
+    "word": "brother's",
+    "count": 2,
+    "base": []
+  },
+  {
+    "word": "sparkled",
+    "count": 4,
+    "base": ["sparkle"]
+  },
+  {
+    "word": "hairs",
+    "count": 1,
+    "base": ["hair"]
+  },
+  {
+    "word": "explains",
+    "count": 8,
+    "base": ["explain"]
+  },
+  {
+    "word": "soothed",
+    "count": 1,
+    "base": ["soothe"]
+  },
+  {
+    "word": "begged",
+    "count": 5,
+    "base": ["beg"]
+  },
+  {
+    "word": "was",
+    "count": 786,
+    "base": ["be"]
+  },
+  {
+    "word": "won't",
+    "count": 11,
+    "base": []
+  },
+  {
+    "word": "sharks",
+    "count": 1,
+    "base": ["shark"]
+  },
+  {
+    "word": "ignoring",
+    "count": 1,
+    "base": ["ignore"]
+  },
+  {
+    "word": "sara",
+    "count": 1,
+    "base": []
+  },
+  {
+    "word": "calls",
+    "count": 13,
+    "base": ["call"]
+  },
+  {
+    "word": "telephones",
+    "count": 1,
+    "base": ["telephone"]
+  },
+  {
+    "word": "dustbins",
+    "count": 2,
+    "base": ["dustbin"]
+  },
+  {
+    "word": "teams",
+    "count": 2,
+    "base": ["team"]
+  },
+  {
+    "word": "girls",
+    "count": 5,
+    "base": ["girl"]
+  },
+  {
+    "word": "drifted",
+    "count": 1,
+    "base": ["drift"]
+  },
+  {
+    "word": "coins",
+    "count": 7,
+    "base": ["coin"]
+  },
+  {
+    "word": "remembered",
+    "count": 3,
+    "base": ["remember"]
+  },
+  {
+    "word": "simbegwire's",
+    "count": 5,
+    "base": []
+  },
+  {
+    "word": "gazes",
+    "count": 1,
+    "base": ["gaze"]
+  },
+  {
+    "word": "opts",
+    "count": 2,
+    "base": ["opt"]
+  },
+  {
+    "word": "half-understood",
+    "count": 1,
+    "base": []
+  },
+  {
+    "word": "posters",
+    "count": 1,
+    "base": ["poster"]
+  },
+  {
+    "word": "man's",
+    "count": 16,
+    "base": []
+  },
+  {
+    "word": "cried",
+    "count": 18,
+    "base": ["cry"]
+  },
+  {
+    "word": "bumping",
+    "count": 1,
+    "base": ["bump"]
+  },
+  {
+    "word": "postcards",
+    "count": 2,
+    "base": ["postcard"]
+  },
+  {
+    "word": "you'd",
+    "count": 1,
+    "base": []
+  },
+  {
+    "word": "errors",
+    "count": 1,
+    "base": ["error"]
+  },
+  {
+    "word": "thabo",
+    "count": 6,
+    "base": []
+  },
+  {
+    "word": "pebbles",
+    "count": 3,
+    "base": ["pebble"]
+  },
+  {
+    "word": "dies",
+    "count": 1,
+    "base": ["die"]
+  },
+  {
+    "word": "hesitated",
+    "count": 7,
+    "base": ["hesitate"]
+  },
+  {
+    "word": "secrets",
+    "count": 2,
+    "base": ["secret"]
+  },
+  {
+    "word": "quietened",
+    "count": 7,
+    "base": ["quieten"]
+  },
+  {
+    "word": "rises",
+    "count": 8,
+    "base": ["rise"]
+  },
+  {
+    "word": "squeaked",
+    "count": 1,
+    "base": ["squeak"]
+  },
+  {
+    "word": "foods",
+    "count": 1,
+    "base": ["food"]
+  },
+  {
+    "word": "watched",
+    "count": 18,
+    "base": ["watch"]
+  },
+  {
+    "word": "brought",
+    "count": 5,
+    "base": ["bring"]
+  },
+  {
+    "word": "builders",
+    "count": 4,
+    "base": ["builder"]
+  },
+  {
+    "word": "foxes",
+    "count": 4,
+    "base": ["fox"]
+  },
+  {
+    "word": "sister's",
+    "count": 7,
+    "base": []
+  },
+  {
+    "word": "symbols",
+    "count": 1,
+    "base": ["symbol"]
+  },
+  {
+    "word": "gardens",
+    "count": 7,
+    "base": ["garden"]
+  },
+  {
+    "word": "scarves",
+    "count": 4,
+    "base": ["scarf"]
+  },
+  {
+    "word": "reunited",
+    "count": 1,
+    "base": ["reunite"]
+  },
+  {
+    "word": "shows",
+    "count": 10,
+    "base": ["show"]
+  },
+  {
+    "word": "croissants",
+    "count": 1,
+    "base": ["croissant"]
+  },
+  {
+    "word": "wishes",
+    "count": 1,
+    "base": ["wish"]
+  },
+  {
+    "word": "caught",
+    "count": 4,
+    "base": ["catch"]
+  },
+  {
+    "word": "shines",
+    "count": 3,
+    "base": ["shine"]
+  },
+  {
+    "word": "clouds",
+    "count": 24,
+    "base": ["cloud"]
+  },
+  {
+    "word": "struggled",
+    "count": 2,
+    "base": ["struggle"]
+  },
+  {
+    "word": "unlocks",
+    "count": 1,
+    "base": ["unlock"]
+  },
+  {
+    "word": "lowers",
+    "count": 2,
+    "base": ["lower"]
+  },
+  {
+    "word": "cousins",
+    "count": 3,
+    "base": ["cousin"]
+  },
+  {
+    "word": "makes",
+    "count": 5,
+    "base": ["make"]
+  },
+  {
+    "word": "wiping",
+    "count": 4,
+    "base": ["wipe"]
+  },
+  {
+    "word": "swam",
+    "count": 7,
+    "base": ["swim"]
+  },
+  {
+    "word": "titles",
+    "count": 1,
+    "base": ["title"]
+  },
+  {
+    "word": "jotted",
+    "count": 1,
+    "base": ["jot"]
+  },
+  {
+    "word": "praised",
+    "count": 6,
+    "base": ["praise"]
+  },
+  {
+    "word": "gazing",
+    "count": 1,
+    "base": ["gaze"]
+  },
+  {
+    "word": "standards",
+    "count": 1,
+    "base": ["standard"]
+  },
+  {
+    "word": "starts",
+    "count": 2,
+    "base": ["start"]
+  },
+  {
+    "word": "property—your",
+    "count": 1,
+    "base": []
+  },
+  {
+    "word": "explaining",
+    "count": 1,
+    "base": ["explain"]
+  },
+  {
+    "word": "chitik",
+    "count": 3,
+    "base": []
+  },
+  {
+    "word": "exchanges",
+    "count": 1,
+    "base": ["exchange"]
+  },
+  {
+    "word": "turbines",
+    "count": 1,
+    "base": ["turbine"]
+  },
+  {
+    "word": "frames",
+    "count": 3,
+    "base": ["frame"]
+  },
+  {
+    "word": "material—modest",
+    "count": 1,
+    "base": []
+  },
+  {
+    "word": "deleted",
+    "count": 1,
+    "base": ["delete"]
+  },
+  {
+    "word": "shirts",
+    "count": 4,
+    "base": ["shirt"]
+  },
+  {
+    "word": "advises",
+    "count": 1,
+    "base": ["advise"]
+  },
+  {
+    "word": "curators",
+    "count": 2,
+    "base": ["curator"]
+  },
+  {
+    "word": "gloves",
+    "count": 4,
+    "base": ["glove"]
+  },
+  {
+    "word": "seatbelts",
+    "count": 1,
+    "base": ["seatbelt"]
+  },
+  {
+    "word": "plaintiff's",
+    "count": 1,
+    "base": []
+  },
+  {
+    "word": "froze",
+    "count": 1,
+    "base": ["freeze"]
+  },
+  {
+    "word": "ten-minute",
+    "count": 1,
+    "base": []
+  },
+  {
+    "word": "began",
+    "count": 83,
+    "base": ["begin"]
+  },
+  {
+    "word": "puddles",
+    "count": 1,
+    "base": ["puddle"]
+  },
+  {
+    "word": "lanterns",
+    "count": 2,
+    "base": ["lantern"]
+  },
+  {
+    "word": "burped",
+    "count": 2,
+    "base": ["burp"]
+  },
+  {
+    "word": "daughter's",
+    "count": 6,
+    "base": []
+  },
+  {
+    "word": "months'",
+    "count": 1,
+    "base": []
+  },
+  {
+    "word": "toys",
+    "count": 1,
+    "base": ["toy"]
+  },
+  {
+    "word": "wondered",
+    "count": 4,
+    "base": ["wonder"]
+  },
+  {
+    "word": "easier",
+    "count": 4,
+    "base": ["easy"]
+  },
+  {
+    "word": "pupae",
+    "count": 2,
+    "base": ["pupa"]
+  },
+  {
+    "word": "coffees",
+    "count": 2,
+    "base": ["coffee"]
+  },
+  {
+    "word": "moments",
+    "count": 1,
+    "base": ["moment"]
+  },
+  {
+    "word": "forgot",
+    "count": 7,
+    "base": ["forget"]
+  },
+  {
+    "word": "mornings",
+    "count": 2,
+    "base": ["morning"]
+  },
+  {
+    "word": "garlands",
+    "count": 1,
+    "base": ["garland"]
+  },
+  {
+    "word": "father's",
+    "count": 9,
+    "base": []
+  },
+  {
+    "word": "tickets",
+    "count": 3,
+    "base": ["ticket"]
+  },
+  {
+    "word": "napkins",
+    "count": 1,
+    "base": ["napkin"]
+  },
+  {
+    "word": "deal.'",
+    "count": 1,
+    "base": []
+  },
+  {
+    "word": "indicated",
+    "count": 2,
+    "base": ["indicate"]
+  },
+  {
+    "word": "adds",
+    "count": 4,
+    "base": ["add"]
+  },
+  {
+    "word": "thieves",
+    "count": 2,
+    "base": ["thief", "thieve"]
+  },
+  {
+    "word": "snails",
+    "count": 14,
+    "base": ["snail"]
+  },
+  {
+    "word": "sons",
+    "count": 12,
+    "base": ["son"]
+  },
+  {
+    "word": "pages",
+    "count": 2,
+    "base": ["page"]
+  },
+  {
+    "word": "misha",
+    "count": 1,
+    "base": []
+  },
+  {
+    "word": "churros",
+    "count": 3,
+    "base": ["churro"]
+  },
+  {
+    "word": "displays",
+    "count": 1,
+    "base": ["display"]
+  },
+  {
+    "word": "roamed",
+    "count": 2,
+    "base": ["roam"]
+  },
+  {
+    "word": "toughest",
+    "count": 1,
+    "base": ["tough"]
+  },
+  {
+    "word": "unpacked",
+    "count": 1,
+    "base": ["unpack"]
+  },
+  {
+    "word": "we're",
+    "count": 2,
+    "base": []
+  },
+  {
+    "word": "vetkoek",
+    "count": 1,
+    "base": []
+  },
+  {
+    "word": "seriously.'",
+    "count": 1,
+    "base": []
+  },
+  {
+    "word": "tricked",
+    "count": 1,
+    "base": ["trick"]
+  },
+  {
+    "word": "belonged",
+    "count": 2,
+    "base": ["belong"]
+  },
+  {
+    "word": "orders",
+    "count": 2,
+    "base": ["order"]
+  },
+  {
+    "word": "seemed",
+    "count": 14,
+    "base": ["seem"]
+  },
+  {
+    "word": "thatched",
+    "count": 4,
+    "base": ["thatch"]
+  },
+  {
+    "word": "tries",
+    "count": 7,
+    "base": ["try"]
+  },
+  {
+    "word": "sinks",
+    "count": 1,
+    "base": ["sink"]
+  },
+  {
+    "word": "matters",
+    "count": 5,
+    "base": ["matter"]
+  },
+  {
+    "word": "dips",
+    "count": 1,
+    "base": ["dip"]
+  },
+  {
+    "word": "pets",
+    "count": 1,
+    "base": ["pet"]
+  },
+  {
+    "word": "screens",
+    "count": 1,
+    "base": ["screen"]
+  },
+  {
+    "word": "tomatoes",
+    "count": 7,
+    "base": ["tomato"]
+  },
+  {
+    "word": "carries",
+    "count": 8,
+    "base": ["carry"]
+  },
+  {
+    "word": "congratulated",
+    "count": 1,
+    "base": ["congratulate"]
+  },
+  {
+    "word": "child's",
+    "count": 1,
+    "base": []
+  },
+  {
+    "word": "evenings",
+    "count": 1,
+    "base": ["evening"]
+  },
+  {
+    "word": "slaps",
+    "count": 1,
+    "base": ["slap"]
+  },
+  {
+    "word": "served",
+    "count": 1,
+    "base": ["serve"]
+  },
+  {
+    "word": "guessed",
+    "count": 1,
+    "base": ["guess"]
+  },
+  {
+    "word": "marguerite's",
+    "count": 1,
+    "base": []
+  },
+  {
+    "word": "walks",
+    "count": 9,
+    "base": ["walk"]
+  },
+  {
+    "word": "try,'",
+    "count": 1,
+    "base": []
+  },
+  {
+    "word": "prints",
+    "count": 1,
+    "base": ["print"]
+  },
+  {
+    "word": "rooftops",
+    "count": 1,
+    "base": ["rooftop"]
+  },
+  {
+    "word": "houses",
+    "count": 4,
+    "base": ["house"]
+  },
+  {
+    "word": "wags",
+    "count": 1,
+    "base": ["wag"]
+  },
+  {
+    "word": "ventured",
+    "count": 1,
+    "base": ["venture"]
+  },
+  {
+    "word": "dreams",
+    "count": 16,
+    "base": ["dream"]
+  },
+  {
+    "word": "goals",
+    "count": 4,
+    "base": ["goal"]
+  },
+  {
+    "word": "commented",
+    "count": 1,
+    "base": ["comment"]
+  },
+  {
+    "word": "opinions",
+    "count": 1,
+    "base": ["opinion"]
+  },
+  {
+    "word": "dogs",
+    "count": 4,
+    "base": ["dog"]
+  },
+  {
+    "word": "warthogs",
+    "count": 2,
+    "base": ["warthog"]
+  },
+  {
+    "word": "rescheduled",
+    "count": 1,
+    "base": ["reschedule"]
+  },
+  {
+    "word": "blankets",
+    "count": 1,
+    "base": ["blanket"]
+  },
+  {
+    "word": "complained",
+    "count": 4,
+    "base": ["complain"]
+  },
+  {
+    "word": "researching",
+    "count": 1,
+    "base": ["research"]
+  },
+  {
+    "word": "arrived",
+    "count": 29,
+    "base": ["arrive"]
+  },
+  {
+    "word": "cocoons",
+    "count": 6,
+    "base": ["cocoon"]
+  },
+  {
+    "word": "streets",
+    "count": 3,
+    "base": ["street"]
+  },
+  {
+    "word": "words.'",
+    "count": 1,
+    "base": []
+  },
+  {
+    "word": "it's",
+    "count": 29,
+    "base": []
+  },
+  {
+    "word": "bonfires",
+    "count": 7,
+    "base": ["bonfire"]
+  },
+  {
+    "word": "comments",
+    "count": 3,
+    "base": ["comment"]
+  },
+  {
+    "word": "ships",
+    "count": 1,
+    "base": ["ship"]
+  },
+  {
+    "word": "welcomed",
+    "count": 8,
+    "base": ["welcome"]
+  },
+  {
+    "word": "forbade",
+    "count": 1,
+    "base": ["forbid"]
+  },
+  {
+    "word": "brewed",
+    "count": 1,
+    "base": ["brew"]
+  },
+  {
+    "word": "departments",
+    "count": 1,
+    "base": ["department"]
+  },
+  {
+    "word": "frowned",
+    "count": 3,
+    "base": ["frown"]
+  },
+  {
+    "word": "paintings",
+    "count": 4,
+    "base": ["painting"]
+  },
+  {
+    "word": "manages",
+    "count": 1,
+    "base": ["manage"]
+  },
+  {
+    "word": "meetings",
+    "count": 1,
+    "base": ["meeting"]
+  },
+  {
+    "word": "sells",
+    "count": 5,
+    "base": ["sell"]
+  },
+  {
+    "word": "reads",
+    "count": 2,
+    "base": ["read"]
+  },
+  {
+    "word": "beach,'",
+    "count": 1,
+    "base": []
+  },
+  {
+    "word": "ones",
+    "count": 3,
+    "base": ["one"]
+  },
+  {
+    "word": "skipping",
+    "count": 6,
+    "base": ["skip"]
+  },
+  {
+    "word": "soldiers",
+    "count": 6,
+    "base": ["soldier"]
+  },
+  {
+    "word": "commanded",
+    "count": 7,
+    "base": ["command"]
+  },
+  {
+    "word": "crept",
+    "count": 9,
+    "base": ["creep"]
+  },
+  {
+    "word": "waves",
+    "count": 7,
+    "base": ["wave"]
+  },
+  {
+    "word": "cross-referencing",
+    "count": 1,
+    "base": ["cross-reference"]
+  },
+  {
+    "word": "promises",
+    "count": 4,
+    "base": ["promise"]
+  },
+  {
+    "word": "turns",
+    "count": 3,
+    "base": ["turn"]
+  },
+  {
+    "word": "priorities",
+    "count": 1,
+    "base": ["priority"]
+  },
+  {
+    "word": "mother's",
+    "count": 8,
+    "base": []
+  },
+  {
+    "word": "wore",
+    "count": 2,
+    "base": ["wear"]
+  },
+  {
+    "word": "climbs",
+    "count": 1,
+    "base": ["climb"]
+  },
+  {
+    "word": "sighed",
+    "count": 4,
+    "base": ["sigh"]
+  },
+  {
+    "word": "apologised",
+    "count": 1,
+    "base": ["apologise"]
+  },
+  {
+    "word": "excludes",
+    "count": 1,
+    "base": ["exclude"]
+  },
+  {
+    "word": "blew",
+    "count": 2,
+    "base": ["blow"]
+  },
+  {
+    "word": "doesn't",
+    "count": 5,
+    "base": []
+  },
+  {
+    "word": "investigates",
+    "count": 1,
+    "base": ["investigate"]
+  },
+  {
+    "word": "glances",
+    "count": 1,
+    "base": ["glance"]
+  },
+  {
+    "word": "cooks",
+    "count": 8,
+    "base": ["cook"]
+  },
+  {
+    "word": "responded",
+    "count": 1,
+    "base": ["respond"]
+  },
+  {
+    "word": "mzi",
+    "count": 4,
+    "base": []
+  },
+  {
+    "word": "firmer",
+    "count": 1,
+    "base": ["firm"]
+  },
+  {
+    "word": "jumped",
+    "count": 17,
+    "base": ["jump"]
+  },
+  {
+    "word": "tidying",
+    "count": 1,
+    "base": ["tidy"]
+  },
+  {
+    "word": "good,'",
+    "count": 1,
+    "base": []
+  },
+  {
+    "word": "trucks",
+    "count": 4,
+    "base": ["truck"]
+  },
+  {
+    "word": "stories",
+    "count": 15,
+    "base": ["story"]
+  },
+  {
+    "word": "plants",
+    "count": 7,
+    "base": ["plant"]
+  },
+  {
+    "word": "millipedes",
+    "count": 2,
+    "base": ["millipede"]
+  },
+  {
+    "word": "drives",
+    "count": 1,
+    "base": ["drive"]
+  },
+  {
+    "word": "flittered",
+    "count": 1,
+    "base": ["flitter"]
+  },
+  {
+    "word": "end-of-internship",
+    "count": 1,
+    "base": []
+  },
+  {
+    "word": "does",
+    "count": 10,
+    "base": ["do", "doe"]
+  },
+  {
+    "word": "optimizations",
+    "count": 1,
+    "base": ["optimization"]
+  },
+  {
+    "word": "features",
+    "count": 1,
+    "base": ["feature"]
+  },
+  {
+    "word": "flickered",
+    "count": 2,
+    "base": ["flicker"]
+  },
+  {
+    "word": "rearview",
+    "count": 1,
+    "base": []
+  },
+  {
+    "word": "inès",
+    "count": 3,
+    "base": []
+  },
+  {
+    "word": "impalas",
+    "count": 2,
+    "base": ["impala"]
+  },
+  {
+    "word": "finds",
+    "count": 4,
+    "base": ["find"]
+  },
+  {
+    "word": "oranges",
+    "count": 7,
+    "base": ["orange"]
+  },
+  {
+    "word": "strikes",
+    "count": 6,
+    "base": ["strike"]
+  },
+  {
+    "word": "specializing",
+    "count": 1,
+    "base": ["specialize"]
+  },
+  {
+    "word": "well-used",
+    "count": 1,
+    "base": []
+  },
+  {
+    "word": "meadows",
+    "count": 1,
+    "base": ["meadow"]
+  },
+  {
+    "word": "huts",
+    "count": 1,
+    "base": ["hut"]
+  },
+  {
+    "word": "thanked",
+    "count": 3,
+    "base": ["thank"]
+  },
+  {
+    "word": "larvae",
+    "count": 2,
+    "base": ["larva"]
+  },
+  {
+    "word": "mixes",
+    "count": 1,
+    "base": ["mix"]
+  },
+  {
+    "word": "faces",
+    "count": 3,
+    "base": ["face"]
+  },
+  {
+    "word": "showed",
+    "count": 12,
+    "base": ["show"]
+  },
+  {
+    "word": "cycles",
+    "count": 1,
+    "base": ["cycle"]
+  },
+  {
+    "word": "greets",
+    "count": 1,
+    "base": ["greet"]
+  },
+  {
+    "word": "shone",
+    "count": 7,
+    "base": ["shine"]
+  },
+  {
+    "word": "reaches",
+    "count": 2,
+    "base": ["reach"]
+  },
+  {
+    "word": "sleeps",
+    "count": 8,
+    "base": ["sleep"]
+  },
+  {
+    "word": "richer",
+    "count": 1,
+    "base": ["rich"]
+  },
+  {
+    "word": "picked",
+    "count": 6,
+    "base": ["pick"]
+  },
+  {
+    "word": "shrugging",
+    "count": 1,
+    "base": ["shrug"]
+  },
+  {
+    "word": "fights",
+    "count": 3,
+    "base": ["fight"]
+  },
+  {
+    "word": "insisted",
+    "count": 4,
+    "base": ["insist"]
+  },
+  {
+    "word": "specialists",
+    "count": 1,
+    "base": ["specialist"]
+  },
+  {
+    "word": "you'll",
+    "count": 5,
+    "base": []
+  },
+  {
+    "word": "years.'",
+    "count": 1,
+    "base": []
+  },
+  {
+    "word": "cleaned",
+    "count": 2,
+    "base": ["clean"]
+  },
+  {
+    "word": "cracks",
+    "count": 1,
+    "base": ["crack"]
+  },
+  {
+    "word": "begun",
+    "count": 1,
+    "base": ["begin"]
+  },
+  {
+    "word": "shutters",
+    "count": 1,
+    "base": ["shutter"]
+  },
+  {
+    "word": "forests",
+    "count": 2,
+    "base": ["forest"]
+  },
+  {
+    "word": "dawned",
+    "count": 1,
+    "base": ["dawn"]
+  },
+  {
+    "word": "awakens",
+    "count": 1,
+    "base": ["awaken"]
+  },
+  {
+    "word": "wouldn't",
+    "count": 4,
+    "base": []
+  },
+  {
+    "word": "sailor's",
+    "count": 1,
+    "base": []
+  },
+  {
+    "word": "mathilde",
+    "count": 1,
+    "base": []
+  },
+  {
+    "word": "hamisi's",
+    "count": 4,
+    "base": []
+  },
+  {
+    "word": "longed",
+    "count": 1,
+    "base": ["long", "longe"]
+  },
+  {
+    "word": "bees",
+    "count": 4,
+    "base": ["bee"]
+  },
+  {
+    "word": "interjected",
+    "count": 1,
+    "base": ["interject"]
+  },
+  {
+    "word": "admits",
+    "count": 1,
+    "base": ["admit"]
+  },
+  {
+    "word": "sandals",
+    "count": 1,
+    "base": ["sandal"]
+  },
+  {
+    "word": "dribbled",
+    "count": 2,
+    "base": ["dribble"]
+  },
+  {
+    "word": "mid-morning",
+    "count": 1,
+    "base": []
+  },
+  {
+    "word": "suitcases",
+    "count": 1,
+    "base": ["suitcase"]
+  },
+  {
+    "word": "everywhere,'",
+    "count": 1,
+    "base": []
+  },
+  {
+    "word": "hmmm...that",
+    "count": 3,
+    "base": []
+  },
+  {
+    "word": "boarded",
+    "count": 3,
+    "base": ["board"]
+  },
+  {
+    "word": "arrested",
+    "count": 3,
+    "base": ["arrest"]
+  },
+  {
+    "word": "snacks",
+    "count": 1,
+    "base": ["snack"]
+  },
+  {
+    "word": "trembled",
+    "count": 4,
+    "base": ["tremble"]
+  },
+  {
+    "word": "highest",
+    "count": 29,
+    "base": ["high"]
+  },
+  {
+    "word": "extraordinary—just",
+    "count": 1,
+    "base": []
+  },
+  {
+    "word": "repeats",
+    "count": 2,
+    "base": ["repeat"]
+  },
+  {
+    "word": "nyar-kanyada",
+    "count": 6,
+    "base": []
+  },
+  {
+    "word": "crashed",
+    "count": 7,
+    "base": ["crash"]
+  },
+  {
+    "word": "vielen",
+    "count": 1,
+    "base": []
+  },
+  {
+    "word": "themba",
+    "count": 6,
+    "base": []
+  },
+  {
+    "word": "images",
+    "count": 1,
+    "base": ["image"]
+  },
+  {
+    "word": "admitting",
+    "count": 1,
+    "base": ["admit"]
+  },
+  {
+    "word": "that's",
+    "count": 11,
+    "base": []
+  },
+  {
+    "word": "photos",
+    "count": 8,
+    "base": ["photo"]
+  },
+  {
+    "word": "threw",
+    "count": 13,
+    "base": ["throw"]
+  },
+  {
+    "word": "knows",
+    "count": 4,
+    "base": ["know"]
+  },
+  {
+    "word": "created",
+    "count": 1,
+    "base": ["create"]
+  },
+  {
+    "word": "cardin",
+    "count": 1,
+    "base": []
+  },
+  {
+    "word": "fixed-term",
+    "count": 1,
+    "base": []
+  },
+  {
+    "word": "rahim",
+    "count": 4,
+    "base": []
+  },
+  {
+    "word": "rabbits",
+    "count": 1,
+    "base": ["rabbit"]
+  },
+  {
+    "word": "happens",
+    "count": 2,
+    "base": ["happen"]
+  },
+  {
+    "word": "driver's",
+    "count": 1,
+    "base": []
+  },
+  {
+    "word": "ticked",
+    "count": 1,
+    "base": ["tick"]
+  },
+  {
+    "word": "sketches",
+    "count": 2,
+    "base": ["sketch"]
+  },
+  {
+    "word": "rains",
+    "count": 1,
+    "base": ["rain"]
+  },
+  {
+    "word": "products",
+    "count": 1,
+    "base": ["product"]
+  },
+  {
+    "word": "positions",
+    "count": 1,
+    "base": ["position"]
+  },
+  {
+    "word": "biggest",
+    "count": 1,
+    "base": ["big"]
+  },
+  {
+    "word": "knew",
+    "count": 28,
+    "base": ["know"]
+  },
+  {
+    "word": "almonds",
+    "count": 1,
+    "base": ["almond"]
+  },
+  {
+    "word": "voices",
+    "count": 5,
+    "base": ["voice"]
+  },
+  {
+    "word": "results",
+    "count": 1,
+    "base": ["result"]
+  },
+  {
+    "word": "passed",
+    "count": 13,
+    "base": ["pass", "passe"]
+  },
+  {
+    "word": "containers",
+    "count": 4,
+    "base": ["container"]
+  },
+  {
+    "word": "owes",
+    "count": 1,
+    "base": ["owe"]
+  },
+  {
+    "word": "everywhere.\"i",
+    "count": 4,
+    "base": []
+  },
+  {
+    "word": "seasons",
+    "count": 7,
+    "base": ["season"]
+  },
+  {
+    "word": "repaired'",
+    "count": 1,
+    "base": []
+  },
+  {
+    "word": "belongs",
+    "count": 1,
+    "base": ["belong"]
+  },
+  {
+    "word": "offered",
+    "count": 3,
+    "base": ["offer"]
+  },
+  {
+    "word": "limped",
+    "count": 7,
+    "base": ["limp"]
+  },
+  {
+    "word": "eight-year-old",
+    "count": 2,
+    "base": []
+  },
+  {
+    "word": "stares",
+    "count": 1,
+    "base": ["stare"]
+  },
+  {
+    "word": "memorised",
+    "count": 1,
+    "base": ["memorise"]
+  },
+  {
+    "word": "fingers",
+    "count": 3,
+    "base": ["finger"]
+  },
+  {
+    "word": "milestones",
+    "count": 1,
+    "base": ["milestone"]
+  },
+  {
+    "word": "worlds",
+    "count": 1,
+    "base": ["world"]
+  },
+  {
+    "word": "visited",
+    "count": 2,
+    "base": ["visit"]
+  },
+  {
+    "word": "tricks",
+    "count": 6,
+    "base": ["trick"]
+  },
+  {
+    "word": "uncle's",
+    "count": 1,
+    "base": []
+  },
+  {
+    "word": "thinks",
+    "count": 14,
+    "base": ["think"]
+  },
+  {
+    "word": "lets",
+    "count": 1,
+    "base": ["let"]
+  },
+  {
+    "word": "wakes",
+    "count": 5,
+    "base": ["wake"]
+  },
+  {
+    "word": "elephants",
+    "count": 1,
+    "base": ["elephant"]
+  },
+  {
+    "word": "pulls",
+    "count": 1,
+    "base": ["pull"]
+  },
+  {
+    "word": "didn't",
+    "count": 47,
+    "base": []
+  },
+  {
+    "word": "begins",
+    "count": 3,
+    "base": ["begin"]
+  },
+  {
+    "word": "sandwiches",
+    "count": 1,
+    "base": ["sandwich"]
+  },
+  {
+    "word": "weak.'",
+    "count": 1,
+    "base": []
+  },
+  {
+    "word": "visits",
+    "count": 3,
+    "base": ["visit"]
+  },
+  {
+    "word": "colleagues",
+    "count": 5,
+    "base": ["colleague"]
+  },
+  {
+    "word": "overflowed",
+    "count": 1,
+    "base": ["overflow"]
+  },
+  {
+    "word": "roofs",
+    "count": 1,
+    "base": ["roof"]
+  },
+  {
+    "word": "tracks",
+    "count": 2,
+    "base": ["track"]
+  },
+  {
+    "word": "gingile",
+    "count": 2,
+    "base": []
+  },
+  {
+    "word": "chores",
+    "count": 4,
+    "base": ["chore"]
+  },
+  {
+    "word": "items",
+    "count": 5,
+    "base": ["item"]
+  },
+  {
+    "word": "khalai",
+    "count": 8,
+    "base": []
+  },
+  {
+    "word": "emotions",
+    "count": 1,
+    "base": ["emotion"]
+  },
+  {
+    "word": "visitors",
+    "count": 2,
+    "base": ["visitor"]
+  },
+  {
+    "word": "he's",
+    "count": 1,
+    "base": []
+  },
+  {
+    "word": "hid",
+    "count": 8,
+    "base": ["hide"]
+  },
+  {
+    "word": "loses",
+    "count": 1,
+    "base": ["lose"]
+  },
+  {
+    "word": "price?'",
+    "count": 1,
+    "base": []
+  },
+  {
+    "word": "criteria",
+    "count": 1,
+    "base": ["criterion", "criterium"]
+  },
+  {
+    "word": "ideas",
+    "count": 1,
+    "base": ["idea"]
+  },
+  {
+    "word": "shares",
+    "count": 1,
+    "base": ["share"]
+  },
+  {
+    "word": "same—she",
+    "count": 1,
+    "base": []
+  },
+  {
+    "word": "maama",
+    "count": 2,
+    "base": []
+  },
+  {
+    "word": "handfuls",
+    "count": 1,
+    "base": ["handful"]
+  },
+  {
+    "word": "chatting",
+    "count": 2,
+    "base": ["chat"]
+  },
+  {
+    "word": "workers",
+    "count": 3,
+    "base": ["worker"]
+  },
+  {
+    "word": "harsher",
+    "count": 1,
+    "base": ["harsh"]
+  },
+  {
+    "word": "detours",
+    "count": 1,
+    "base": ["detour"]
+  },
+  {
+    "word": "rulers",
+    "count": 6,
+    "base": ["ruler"]
+  },
+  {
+    "word": "invited",
+    "count": 11,
+    "base": ["invite"]
+  },
+  {
+    "word": "stings",
+    "count": 2,
+    "base": ["sting"]
+  }
+]

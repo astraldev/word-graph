@@ -1,7 +1,7 @@
 //! Scores the analyser on a JSON list of `{ "word", "count", "base" }` rows, where `base` lists the
 //! headwords a word should reach and is empty when none exists.
 //!
-//! cargo run --release --bin score -- --lang fr --set fr-train.json --words ../../data [--misses]
+//! cargo run --release --bin score -- --lang fr --set sets/fr-train.json --words ../../data [--misses]
 //!
 //! `--words` is word-graph's `data` folder. The first column of `<lang>/words/*.tsv` is the list of
 //! known headwords. `--misses` prints each row that did not get the right word first.
@@ -14,7 +14,7 @@ use serde_json::Value;
 use word_analyser::{analyse, read_headwords};
 
 const USAGE: &str =
-    "Usage: score --lang fr --set fr-train.json --words <word-graph>/data [--misses]";
+    "Usage: score --lang fr --set sets/fr-train.json --words <word-graph>/data [--misses]";
 
 struct Arguments {
     language: String,

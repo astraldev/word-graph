@@ -1,0 +1,2022 @@
+[
+  {
+    "word": "jugaban",
+    "count": 1,
+    "base": ["jugar"]
+  },
+  {
+    "word": "siéntate",
+    "count": 1,
+    "base": ["sentar"]
+  },
+  {
+    "word": "hechos",
+    "count": 3,
+    "base": ["hacer", "hecho"]
+  },
+  {
+    "word": "llamarme",
+    "count": 1,
+    "base": ["llamar"]
+  },
+  {
+    "word": "parecían",
+    "count": 1,
+    "base": ["parecer"]
+  },
+  {
+    "word": "creo",
+    "count": 1,
+    "base": ["crear", "creer"]
+  },
+  {
+    "word": "antiguos",
+    "count": 1,
+    "base": ["antiguo"]
+  },
+  {
+    "word": "cortan",
+    "count": 1,
+    "base": ["cortar"]
+  },
+  {
+    "word": "rara",
+    "count": 1,
+    "base": ["raro"]
+  },
+  {
+    "word": "perseguía",
+    "count": 1,
+    "base": ["perseguir"]
+  },
+  {
+    "word": "disfrutan",
+    "count": 1,
+    "base": ["disfrutar"]
+  },
+  {
+    "word": "dirigiendo",
+    "count": 1,
+    "base": ["dirigir"]
+  },
+  {
+    "word": "profesionales",
+    "count": 1,
+    "base": ["profesional"]
+  },
+  {
+    "word": "acondicionado",
+    "count": 1,
+    "base": ["acondicionar"]
+  },
+  {
+    "word": "dibujó",
+    "count": 1,
+    "base": ["dibujar"]
+  },
+  {
+    "word": "mensuales",
+    "count": 1,
+    "base": ["mensual"]
+  },
+  {
+    "word": "gritara",
+    "count": 1,
+    "base": ["gritar"]
+  },
+  {
+    "word": "zanahorias",
+    "count": 1,
+    "base": ["zanahoria"]
+  },
+  {
+    "word": "infinita",
+    "count": 1,
+    "base": ["infinito"]
+  },
+  {
+    "word": "aterrizó",
+    "count": 1,
+    "base": ["aterrizar"]
+  },
+  {
+    "word": "podía",
+    "count": 3,
+    "base": ["poder"]
+  },
+  {
+    "word": "tengo",
+    "count": 5,
+    "base": ["tener"]
+  },
+  {
+    "word": "explica",
+    "count": 2,
+    "base": ["explicar"]
+  },
+  {
+    "word": "observó",
+    "count": 1,
+    "base": ["observar"]
+  },
+  {
+    "word": "escribía",
+    "count": 2,
+    "base": ["escribir"]
+  },
+  {
+    "word": "dedicatorias",
+    "count": 1,
+    "base": ["dedicatoria"]
+  },
+  {
+    "word": "tratarle",
+    "count": 1,
+    "base": ["tratar"]
+  },
+  {
+    "word": "justas",
+    "count": 1,
+    "base": ["justa", "justar", "justo"]
+  },
+  {
+    "word": "sabía",
+    "count": 5,
+    "base": ["saber"]
+  },
+  {
+    "word": "elevaba",
+    "count": 1,
+    "base": ["elevar"]
+  },
+  {
+    "word": "servilletas",
+    "count": 1,
+    "base": ["servilleta"]
+  },
+  {
+    "word": "dice",
+    "count": 12,
+    "base": ["decir"]
+  },
+  {
+    "word": "temblorosas",
+    "count": 1,
+    "base": ["tembloroso"]
+  },
+  {
+    "word": "propuso",
+    "count": 1,
+    "base": ["proponer"]
+  },
+  {
+    "word": "simbólica",
+    "count": 1,
+    "base": ["simbólico"]
+  },
+  {
+    "word": "ordenaba",
+    "count": 1,
+    "base": ["ordenar"]
+  },
+  {
+    "word": "ilumino",
+    "count": 1,
+    "base": ["iluminar"]
+  },
+  {
+    "word": "abre",
+    "count": 2,
+    "base": ["abrir"]
+  },
+  {
+    "word": "sueltas",
+    "count": 1,
+    "base": ["soltar", "solver", "suelta", "suelto"]
+  },
+  {
+    "word": "discutiría",
+    "count": 1,
+    "base": ["discutir"]
+  },
+  {
+    "word": "quería",
+    "count": 6,
+    "base": ["querer"]
+  },
+  {
+    "word": "decía",
+    "count": 2,
+    "base": ["decir"]
+  },
+  {
+    "word": "solapaban",
+    "count": 1,
+    "base": ["solapar"]
+  },
+  {
+    "word": "considerara",
+    "count": 1,
+    "base": ["considerar"]
+  },
+  {
+    "word": "habló",
+    "count": 1,
+    "base": ["hablar"]
+  },
+  {
+    "word": "llevó",
+    "count": 1,
+    "base": ["llevar"]
+  },
+  {
+    "word": "ríen",
+    "count": 1,
+    "base": ["reír"]
+  },
+  {
+    "word": "acompañó",
+    "count": 1,
+    "base": ["acompañar"]
+  },
+  {
+    "word": "llamaba",
+    "count": 2,
+    "base": ["llamar"]
+  },
+  {
+    "word": "sienta",
+    "count": 3,
+    "base": ["sentar", "sentir"]
+  },
+  {
+    "word": "aceptó",
+    "count": 2,
+    "base": ["aceptar"]
+  },
+  {
+    "word": "semanas",
+    "count": 2,
+    "base": ["semana"]
+  },
+  {
+    "word": "cantara",
+    "count": 1,
+    "base": ["cantar"]
+  },
+  {
+    "word": "funcionaba",
+    "count": 1,
+    "base": ["funcionar"]
+  },
+  {
+    "word": "tenerlo",
+    "count": 1,
+    "base": []
+  },
+  {
+    "word": "tus",
+    "count": 1,
+    "base": ["tu"]
+  },
+  {
+    "word": "metió",
+    "count": 2,
+    "base": ["meter"]
+  },
+  {
+    "word": "celebraron",
+    "count": 1,
+    "base": ["celebrar"]
+  },
+  {
+    "word": "señalaba",
+    "count": 1,
+    "base": ["señalar"]
+  },
+  {
+    "word": "necesitaba",
+    "count": 3,
+    "base": ["necesitar"]
+  },
+  {
+    "word": "frijoles",
+    "count": 1,
+    "base": ["frijol", "fríjol"]
+  },
+  {
+    "word": "devolvérmela",
+    "count": 1,
+    "base": []
+  },
+  {
+    "word": "escuché",
+    "count": 1,
+    "base": ["escuchar"]
+  },
+  {
+    "word": "cruzó",
+    "count": 2,
+    "base": ["cruzar"]
+  },
+  {
+    "word": "arbustos",
+    "count": 2,
+    "base": ["arbusto"]
+  },
+  {
+    "word": "respondía",
+    "count": 2,
+    "base": ["responder"]
+  },
+  {
+    "word": "sintió",
+    "count": 6,
+    "base": ["sentir"]
+  },
+  {
+    "word": "miraba",
+    "count": 2,
+    "base": ["mirar"]
+  },
+  {
+    "word": "aprendió",
+    "count": 1,
+    "base": ["aprender"]
+  },
+  {
+    "word": "brillaba",
+    "count": 3,
+    "base": ["brillar"]
+  },
+  {
+    "word": "entregó",
+    "count": 1,
+    "base": ["entregar"]
+  },
+  {
+    "word": "había",
+    "count": 30,
+    "base": ["haber"]
+  },
+  {
+    "word": "thabo",
+    "count": 1,
+    "base": []
+  },
+  {
+    "word": "escondida",
+    "count": 1,
+    "base": ["esconder", "escondido"]
+  },
+  {
+    "word": "rojos",
+    "count": 1,
+    "base": ["rojo"]
+  },
+  {
+    "word": "llegó",
+    "count": 11,
+    "base": ["llegar"]
+  },
+  {
+    "word": "vasos",
+    "count": 1,
+    "base": ["vaso"]
+  },
+  {
+    "word": "pagas",
+    "count": 1,
+    "base": ["paga", "pagar"]
+  },
+  {
+    "word": "consiguió",
+    "count": 1,
+    "base": ["conseguir"]
+  },
+  {
+    "word": "dictó",
+    "count": 1,
+    "base": ["dictar"]
+  },
+  {
+    "word": "ganarme",
+    "count": 1,
+    "base": ["ganar"]
+  },
+  {
+    "word": "llamaré",
+    "count": 1,
+    "base": ["llamar"]
+  },
+  {
+    "word": "tomaran",
+    "count": 1,
+    "base": ["tomar"]
+  },
+  {
+    "word": "formas",
+    "count": 1,
+    "base": ["forma", "formar"]
+  },
+  {
+    "word": "recogió",
+    "count": 1,
+    "base": ["recoger"]
+  },
+  {
+    "word": "jugamos",
+    "count": 1,
+    "base": ["jugar"]
+  },
+  {
+    "word": "juntas",
+    "count": 3,
+    "base": ["junta", "juntar", "junto"]
+  },
+  {
+    "word": "respondiendo",
+    "count": 1,
+    "base": ["responder"]
+  },
+  {
+    "word": "debería",
+    "count": 2,
+    "base": ["deber"]
+  },
+  {
+    "word": "esperaron",
+    "count": 1,
+    "base": ["esperar"]
+  },
+  {
+    "word": "ensayado",
+    "count": 1,
+    "base": ["ensayar"]
+  },
+  {
+    "word": "trocea",
+    "count": 1,
+    "base": ["trocear"]
+  },
+  {
+    "word": "faltaban",
+    "count": 1,
+    "base": ["faltar"]
+  },
+  {
+    "word": "exactas",
+    "count": 1,
+    "base": ["exacto"]
+  },
+  {
+    "word": "ligera",
+    "count": 1,
+    "base": ["ligero"]
+  },
+  {
+    "word": "podamos",
+    "count": 1,
+    "base": ["podar", "poder"]
+  },
+  {
+    "word": "dijo",
+    "count": 59,
+    "base": ["decir"]
+  },
+  {
+    "word": "majestuosa",
+    "count": 1,
+    "base": ["majestuoso"]
+  },
+  {
+    "word": "quedamos",
+    "count": 1,
+    "base": ["quedar"]
+  },
+  {
+    "word": "cambiando",
+    "count": 1,
+    "base": ["cambiar"]
+  },
+  {
+    "word": "gritó",
+    "count": 1,
+    "base": ["gritar"]
+  },
+  {
+    "word": "duerme",
+    "count": 1,
+    "base": ["dormir"]
+  },
+  {
+    "word": "materna",
+    "count": 1,
+    "base": ["materno"]
+  },
+  {
+    "word": "marcaba",
+    "count": 2,
+    "base": ["marcar"]
+  },
+  {
+    "word": "seguirle",
+    "count": 1,
+    "base": ["seguir"]
+  },
+  {
+    "word": "tuvieron",
+    "count": 1,
+    "base": ["tener"]
+  },
+  {
+    "word": "enseñado",
+    "count": 1,
+    "base": ["enseñar"]
+  },
+  {
+    "word": "probando",
+    "count": 1,
+    "base": ["probar"]
+  },
+  {
+    "word": "fueron",
+    "count": 1,
+    "base": ["ir", "ser"]
+  },
+  {
+    "word": "nuevos",
+    "count": 2,
+    "base": ["nuevo"]
+  },
+  {
+    "word": "lágrimas",
+    "count": 1,
+    "base": ["lágrima"]
+  },
+  {
+    "word": "iban",
+    "count": 1,
+    "base": ["ir"]
+  },
+  {
+    "word": "acerca",
+    "count": 1,
+    "base": ["acercar"]
+  },
+  {
+    "word": "apretó",
+    "count": 2,
+    "base": ["apretar"]
+  },
+  {
+    "word": "parece",
+    "count": 1,
+    "base": ["parecer"]
+  },
+  {
+    "word": "acompañe",
+    "count": 2,
+    "base": ["acompañar"]
+  },
+  {
+    "word": "movía",
+    "count": 1,
+    "base": ["mover"]
+  },
+  {
+    "word": "renunciaron",
+    "count": 1,
+    "base": ["renunciar"]
+  },
+  {
+    "word": "calló",
+    "count": 1,
+    "base": ["callar"]
+  },
+  {
+    "word": "verla",
+    "count": 1,
+    "base": ["ver"]
+  },
+  {
+    "word": "pegada",
+    "count": 1,
+    "base": ["pegado", "pegar"]
+  },
+  {
+    "word": "roja",
+    "count": 3,
+    "base": ["rojo"]
+  },
+  {
+    "word": "pidieron",
+    "count": 1,
+    "base": ["pedir"]
+  },
+  {
+    "word": "sonrió",
+    "count": 8,
+    "base": ["sonreír"]
+  },
+  {
+    "word": "días",
+    "count": 7,
+    "base": ["día"]
+  },
+  {
+    "word": "caminaba",
+    "count": 2,
+    "base": ["caminar"]
+  },
+  {
+    "word": "parecía",
+    "count": 3,
+    "base": ["parecer"]
+  },
+  {
+    "word": "carteles",
+    "count": 1,
+    "base": ["cartel"]
+  },
+  {
+    "word": "elevó",
+    "count": 2,
+    "base": ["elevar"]
+  },
+  {
+    "word": "textiles",
+    "count": 1,
+    "base": ["textil"]
+  },
+  {
+    "word": "frescas",
+    "count": 2,
+    "base": ["fresco"]
+  },
+  {
+    "word": "jazmines",
+    "count": 1,
+    "base": ["jazmín"]
+  },
+  {
+    "word": "pezuñas",
+    "count": 4,
+    "base": ["pezuña"]
+  },
+  {
+    "word": "arrastrarte",
+    "count": 1,
+    "base": ["arrastrar"]
+  },
+  {
+    "word": "saltó",
+    "count": 2,
+    "base": ["saltar"]
+  },
+  {
+    "word": "tienes",
+    "count": 1,
+    "base": ["tener"]
+  },
+  {
+    "word": "llamo",
+    "count": 1,
+    "base": ["llamar"]
+  },
+  {
+    "word": "indicaba",
+    "count": 1,
+    "base": ["indicar"]
+  },
+  {
+    "word": "feos",
+    "count": 1,
+    "base": ["feo"]
+  },
+  {
+    "word": "pequeños",
+    "count": 4,
+    "base": ["pequeño"]
+  },
+  {
+    "word": "pediría",
+    "count": 1,
+    "base": ["pedir"]
+  },
+  {
+    "word": "quiero",
+    "count": 1,
+    "base": ["querer"]
+  },
+  {
+    "word": "preocupada",
+    "count": 1,
+    "base": ["preocupado", "preocupar"]
+  },
+  {
+    "word": "diré",
+    "count": 1,
+    "base": ["decir"]
+  },
+  {
+    "word": "invita",
+    "count": 1,
+    "base": ["invitar"]
+  },
+  {
+    "word": "añadió",
+    "count": 1,
+    "base": ["añadir"]
+  },
+  {
+    "word": "larga",
+    "count": 1,
+    "base": ["largar", "largo"]
+  },
+  {
+    "word": "humanos",
+    "count": 1,
+    "base": ["humana", "humano"]
+  },
+  {
+    "word": "altas",
+    "count": 2,
+    "base": ["alta", "alto"]
+  },
+  {
+    "word": "metálica",
+    "count": 1,
+    "base": ["metálico"]
+  },
+  {
+    "word": "debía",
+    "count": 1,
+    "base": ["deber"]
+  },
+  {
+    "word": "tomamos",
+    "count": 1,
+    "base": ["tomar"]
+  },
+  {
+    "word": "describía",
+    "count": 1,
+    "base": ["describir"]
+  },
+  {
+    "word": "saluda",
+    "count": 1,
+    "base": ["saludar"]
+  },
+  {
+    "word": "aromáticas",
+    "count": 1,
+    "base": ["aromático"]
+  },
+  {
+    "word": "deseó",
+    "count": 1,
+    "base": ["desear"]
+  },
+  {
+    "word": "quejó",
+    "count": 1,
+    "base": ["quejar"]
+  },
+  {
+    "word": "temblaban",
+    "count": 1,
+    "base": ["temblar"]
+  },
+  {
+    "word": "debes",
+    "count": 1,
+    "base": ["deber"]
+  },
+  {
+    "word": "piezas",
+    "count": 2,
+    "base": ["pieza"]
+  },
+  {
+    "word": "actuó",
+    "count": 1,
+    "base": ["actuar"]
+  },
+  {
+    "word": "terminados",
+    "count": 1,
+    "base": ["terminado", "terminar"]
+  },
+  {
+    "word": "gritarle",
+    "count": 1,
+    "base": ["gritar"]
+  },
+  {
+    "word": "curaría",
+    "count": 1,
+    "base": ["curar"]
+  },
+  {
+    "word": "decidió",
+    "count": 4,
+    "base": ["decidir"]
+  },
+  {
+    "word": "tendría",
+    "count": 2,
+    "base": ["tener"]
+  },
+  {
+    "word": "cuánto",
+    "count": 1,
+    "base": []
+  },
+  {
+    "word": "tenían",
+    "count": 2,
+    "base": ["tener"]
+  },
+  {
+    "word": "llegues",
+    "count": 1,
+    "base": ["llegar"]
+  },
+  {
+    "word": "gusta",
+    "count": 5,
+    "base": ["gustar"]
+  },
+  {
+    "word": "respiró",
+    "count": 5,
+    "base": ["respirar"]
+  },
+  {
+    "word": "fija",
+    "count": 1,
+    "base": ["fijar", "fijo"]
+  },
+  {
+    "word": "arrastrándose",
+    "count": 1,
+    "base": ["arrastrar"]
+  },
+  {
+    "word": "estudiaba",
+    "count": 1,
+    "base": ["estudiar"]
+  },
+  {
+    "word": "volaron",
+    "count": 1,
+    "base": ["volar"]
+  },
+  {
+    "word": "atascó",
+    "count": 1,
+    "base": ["atascar"]
+  },
+  {
+    "word": "juega",
+    "count": 1,
+    "base": ["jugar"]
+  },
+  {
+    "word": "montañas",
+    "count": 3,
+    "base": ["montaña"]
+  },
+  {
+    "word": "bonitos",
+    "count": 2,
+    "base": ["bonito"]
+  },
+  {
+    "word": "permite",
+    "count": 1,
+    "base": ["permitir"]
+  },
+  {
+    "word": "hablaba",
+    "count": 1,
+    "base": ["hablar"]
+  },
+  {
+    "word": "regresaba",
+    "count": 1,
+    "base": ["regresar"]
+  },
+  {
+    "word": "confirmarlo",
+    "count": 1,
+    "base": ["confirmar"]
+  },
+  {
+    "word": "mezclaba",
+    "count": 2,
+    "base": ["mezclar"]
+  },
+  {
+    "word": "representada",
+    "count": 1,
+    "base": ["representar"]
+  },
+  {
+    "word": "decide",
+    "count": 1,
+    "base": ["decidir"]
+  },
+  {
+    "word": "confundidos",
+    "count": 1,
+    "base": ["confundido", "confundir"]
+  },
+  {
+    "word": "paneles",
+    "count": 1,
+    "base": ["panel"]
+  },
+  {
+    "word": "explicaba",
+    "count": 1,
+    "base": ["explicar"]
+  },
+  {
+    "word": "lejanos",
+    "count": 1,
+    "base": ["lejano"]
+  },
+  {
+    "word": "respuestas",
+    "count": 1,
+    "base": ["respuesta"]
+  },
+  {
+    "word": "atraparlo",
+    "count": 1,
+    "base": ["atrapar"]
+  },
+  {
+    "word": "gustaría",
+    "count": 1,
+    "base": ["gustar"]
+  },
+  {
+    "word": "mostró",
+    "count": 2,
+    "base": ["mostrar"]
+  },
+  {
+    "word": "buscaba",
+    "count": 2,
+    "base": ["buscar"]
+  },
+  {
+    "word": "pasó",
+    "count": 1,
+    "base": ["pasar"]
+  },
+  {
+    "word": "molestaba",
+    "count": 1,
+    "base": ["molestar"]
+  },
+  {
+    "word": "calculó",
+    "count": 1,
+    "base": ["calcular"]
+  },
+  {
+    "word": "frescos",
+    "count": 1,
+    "base": ["fresco"]
+  },
+  {
+    "word": "corriendo",
+    "count": 3,
+    "base": ["correr"]
+  },
+  {
+    "word": "isa",
+    "count": 3,
+    "base": []
+  },
+  {
+    "word": "pastoreaban",
+    "count": 1,
+    "base": ["pastorear"]
+  },
+  {
+    "word": "prometió",
+    "count": 1,
+    "base": ["prometer"]
+  },
+  {
+    "word": "títulos",
+    "count": 1,
+    "base": ["título"]
+  },
+  {
+    "word": "avanzaron",
+    "count": 1,
+    "base": ["avanzar"]
+  },
+  {
+    "word": "iba",
+    "count": 1,
+    "base": ["ir"]
+  },
+  {
+    "word": "plazas",
+    "count": 1,
+    "base": ["plaza"]
+  },
+  {
+    "word": "cojeaba",
+    "count": 1,
+    "base": ["cojear"]
+  },
+  {
+    "word": "revuelvo",
+    "count": 1,
+    "base": ["revolver"]
+  },
+  {
+    "word": "oídos",
+    "count": 2,
+    "base": ["oído", "oír"]
+  },
+  {
+    "word": "acercó",
+    "count": 1,
+    "base": ["acercar"]
+  },
+  {
+    "word": "insistía",
+    "count": 1,
+    "base": ["insistir"]
+  },
+  {
+    "word": "manchas",
+    "count": 1,
+    "base": ["mancha", "manchar"]
+  },
+  {
+    "word": "jugando",
+    "count": 3,
+    "base": ["jugar"]
+  },
+  {
+    "word": "envuelve",
+    "count": 1,
+    "base": ["envolver"]
+  },
+  {
+    "word": "entendió",
+    "count": 2,
+    "base": ["entender"]
+  },
+  {
+    "word": "jugaba",
+    "count": 1,
+    "base": ["jugar"]
+  },
+  {
+    "word": "tenía",
+    "count": 14,
+    "base": ["tener"]
+  },
+  {
+    "word": "comiera",
+    "count": 1,
+    "base": ["comer"]
+  },
+  {
+    "word": "hay",
+    "count": 5,
+    "base": ["haber"]
+  },
+  {
+    "word": "anotó",
+    "count": 1,
+    "base": ["anotar"]
+  },
+  {
+    "word": "amigos",
+    "count": 4,
+    "base": ["amiga", "amigo"]
+  },
+  {
+    "word": "cruasanes",
+    "count": 1,
+    "base": ["cruasán"]
+  },
+  {
+    "word": "quise",
+    "count": 1,
+    "base": ["querer"]
+  },
+  {
+    "word": "perdidos",
+    "count": 1,
+    "base": ["perder", "perdido"]
+  },
+  {
+    "word": "ilumina",
+    "count": 1,
+    "base": ["iluminar"]
+  },
+  {
+    "word": "comenta",
+    "count": 2,
+    "base": ["comentar"]
+  },
+  {
+    "word": "grandes",
+    "count": 4,
+    "base": ["grande"]
+  },
+  {
+    "word": "escucharla",
+    "count": 1,
+    "base": ["escuchar"]
+  },
+  {
+    "word": "recomendarle",
+    "count": 1,
+    "base": ["recomendar"]
+  },
+  {
+    "word": "estará",
+    "count": 6,
+    "base": ["estar"]
+  },
+  {
+    "word": "calentaba",
+    "count": 1,
+    "base": ["calentar"]
+  },
+  {
+    "word": "carreteras",
+    "count": 1,
+    "base": ["carretera", "carretero"]
+  },
+  {
+    "word": "salía",
+    "count": 1,
+    "base": ["salir"]
+  },
+  {
+    "word": "comenzó",
+    "count": 2,
+    "base": ["comenzar"]
+  },
+  {
+    "word": "susurró",
+    "count": 1,
+    "base": ["susurrar"]
+  },
+  {
+    "word": "detuvo",
+    "count": 2,
+    "base": ["detener"]
+  },
+  {
+    "word": "caminó",
+    "count": 2,
+    "base": ["caminar"]
+  },
+  {
+    "word": "tiendas",
+    "count": 1,
+    "base": ["tender", "tienda"]
+  },
+  {
+    "word": "elogió",
+    "count": 1,
+    "base": ["elogiar"]
+  },
+  {
+    "word": "trescientos",
+    "count": 2,
+    "base": []
+  },
+  {
+    "word": "cafetería-panadería",
+    "count": 1,
+    "base": []
+  },
+  {
+    "word": "mirarlo",
+    "count": 1,
+    "base": ["mirar"]
+  },
+  {
+    "word": "señalando",
+    "count": 2,
+    "base": ["señalar"]
+  },
+  {
+    "word": "sienten",
+    "count": 1,
+    "base": ["sentar", "sentir"]
+  },
+  {
+    "word": "aplastó",
+    "count": 1,
+    "base": ["aplastar"]
+  },
+  {
+    "word": "plantitas",
+    "count": 1,
+    "base": []
+  },
+  {
+    "word": "planas",
+    "count": 2,
+    "base": ["plana", "plano"]
+  },
+  {
+    "word": "reconocía",
+    "count": 2,
+    "base": ["reconocer"]
+  },
+  {
+    "word": "miraban",
+    "count": 1,
+    "base": ["mirar"]
+  },
+  {
+    "word": "disfrutando",
+    "count": 2,
+    "base": ["disfrutar"]
+  },
+  {
+    "word": "tienen",
+    "count": 3,
+    "base": ["tener"]
+  },
+  {
+    "word": "salga",
+    "count": 2,
+    "base": ["salir"]
+  },
+  {
+    "word": "típica",
+    "count": 1,
+    "base": ["típico"]
+  },
+  {
+    "word": "sencillos",
+    "count": 1,
+    "base": ["sencillo"]
+  },
+  {
+    "word": "burbujea",
+    "count": 1,
+    "base": ["burbujear"]
+  },
+  {
+    "word": "diminuta",
+    "count": 1,
+    "base": ["diminuto"]
+  },
+  {
+    "word": "ordenó",
+    "count": 2,
+    "base": ["ordenar"]
+  },
+  {
+    "word": "supo",
+    "count": 2,
+    "base": ["saber"]
+  },
+  {
+    "word": "quieres",
+    "count": 4,
+    "base": ["querer"]
+  },
+  {
+    "word": "retrasa",
+    "count": 1,
+    "base": ["retrasar"]
+  },
+  {
+    "word": "hijos",
+    "count": 4,
+    "base": ["hija", "hijo"]
+  },
+  {
+    "word": "escondieran",
+    "count": 1,
+    "base": ["esconder"]
+  },
+  {
+    "word": "seguía",
+    "count": 1,
+    "base": ["seguir"]
+  },
+  {
+    "word": "volvió",
+    "count": 5,
+    "base": ["volver"]
+  },
+  {
+    "word": "invitaron",
+    "count": 1,
+    "base": ["invitar"]
+  },
+  {
+    "word": "respondió",
+    "count": 2,
+    "base": ["responder"]
+  },
+  {
+    "word": "trae",
+    "count": 1,
+    "base": ["traer"]
+  },
+  {
+    "word": "llamó",
+    "count": 1,
+    "base": ["llamar"]
+  },
+  {
+    "word": "describa",
+    "count": 1,
+    "base": ["describir"]
+  },
+  {
+    "word": "arrancarle",
+    "count": 1,
+    "base": ["arrancar"]
+  },
+  {
+    "word": "quédate",
+    "count": 1,
+    "base": ["quedar"]
+  },
+  {
+    "word": "preparó",
+    "count": 1,
+    "base": ["preparar"]
+  },
+  {
+    "word": "ocupadas",
+    "count": 1,
+    "base": ["ocupado", "ocupar"]
+  },
+  {
+    "word": "anunciaron",
+    "count": 1,
+    "base": ["anunciar"]
+  },
+  {
+    "word": "tecleó",
+    "count": 1,
+    "base": ["teclear"]
+  },
+  {
+    "word": "conseguí",
+    "count": 1,
+    "base": ["conseguir"]
+  },
+  {
+    "word": "tomates",
+    "count": 3,
+    "base": ["tomate"]
+  },
+  {
+    "word": "guardó",
+    "count": 7,
+    "base": ["guardar"]
+  },
+  {
+    "word": "he",
+    "count": 1,
+    "base": ["haber"]
+  },
+  {
+    "word": "thuli",
+    "count": 1,
+    "base": []
+  },
+  {
+    "word": "terminó",
+    "count": 2,
+    "base": ["terminar"]
+  },
+  {
+    "word": "textos",
+    "count": 1,
+    "base": ["texto"]
+  },
+  {
+    "word": "tramos",
+    "count": 1,
+    "base": ["tramo"]
+  },
+  {
+    "word": "enteros",
+    "count": 1,
+    "base": ["entero"]
+  },
+  {
+    "word": "agradecida",
+    "count": 1,
+    "base": ["agradecer", "agradecido"]
+  },
+  {
+    "word": "asintieron",
+    "count": 1,
+    "base": ["asentir"]
+  },
+  {
+    "word": "haría",
+    "count": 1,
+    "base": ["hacer"]
+  },
+  {
+    "word": "canta",
+    "count": 1,
+    "base": ["cantar"]
+  },
+  {
+    "word": "firmada",
+    "count": 1,
+    "base": ["firmado", "firmar"]
+  },
+  {
+    "word": "ofrecerían",
+    "count": 1,
+    "base": ["ofrecer"]
+  },
+  {
+    "word": "tachado",
+    "count": 1,
+    "base": ["tachar"]
+  },
+  {
+    "word": "dormidos",
+    "count": 1,
+    "base": ["dormido", "dormir"]
+  },
+  {
+    "word": "miró",
+    "count": 9,
+    "base": ["mirar"]
+  },
+  {
+    "word": "salidas",
+    "count": 1,
+    "base": ["salida", "salir"]
+  },
+  {
+    "word": "altos",
+    "count": 1,
+    "base": ["alto"]
+  },
+  {
+    "word": "billetes",
+    "count": 1,
+    "base": ["billete"]
+  },
+  {
+    "word": "oyeron",
+    "count": 1,
+    "base": ["oír"]
+  },
+  {
+    "word": "preocupó",
+    "count": 1,
+    "base": ["preocupar"]
+  },
+  {
+    "word": "sonó",
+    "count": 1,
+    "base": ["sonar"]
+  },
+  {
+    "word": "escaleras",
+    "count": 2,
+    "base": ["escalera"]
+  },
+  {
+    "word": "sonríes",
+    "count": 1,
+    "base": ["sonreír"]
+  },
+  {
+    "word": "tradujo",
+    "count": 1,
+    "base": ["traducir"]
+  },
+  {
+    "word": "añade",
+    "count": 2,
+    "base": ["añadir"]
+  },
+  {
+    "word": "asomó",
+    "count": 1,
+    "base": ["asomar"]
+  },
+  {
+    "word": "cambió",
+    "count": 2,
+    "base": ["cambiar"]
+  },
+  {
+    "word": "atónitos",
+    "count": 1,
+    "base": ["atónito"]
+  },
+  {
+    "word": "camina",
+    "count": 2,
+    "base": ["caminar"]
+  },
+  {
+    "word": "colecciona",
+    "count": 1,
+    "base": ["coleccionar"]
+  },
+  {
+    "word": "volé",
+    "count": 1,
+    "base": ["volar"]
+  },
+  {
+    "word": "vuelve",
+    "count": 7,
+    "base": ["volver"]
+  },
+  {
+    "word": "brillantes",
+    "count": 2,
+    "base": ["brillante"]
+  },
+  {
+    "word": "estirándose",
+    "count": 1,
+    "base": ["estirar"]
+  },
+  {
+    "word": "pusieran",
+    "count": 1,
+    "base": ["poner"]
+  },
+  {
+    "word": "pasara",
+    "count": 1,
+    "base": ["pasar"]
+  },
+  {
+    "word": "despidiéndose",
+    "count": 1,
+    "base": ["despedir"]
+  },
+  {
+    "word": "creció",
+    "count": 1,
+    "base": ["crecer"]
+  },
+  {
+    "word": "releía",
+    "count": 1,
+    "base": ["releer"]
+  },
+  {
+    "word": "reía",
+    "count": 2,
+    "base": ["reír"]
+  },
+  {
+    "word": "querían",
+    "count": 3,
+    "base": ["querer"]
+  },
+  {
+    "word": "frutas",
+    "count": 1,
+    "base": ["fruta", "fruto"]
+  },
+  {
+    "word": "lavo",
+    "count": 2,
+    "base": ["lavar"]
+  },
+  {
+    "word": "opiniones",
+    "count": 1,
+    "base": ["opinión"]
+  },
+  {
+    "word": "bebiendo",
+    "count": 1,
+    "base": ["beber"]
+  },
+  {
+    "word": "merece",
+    "count": 1,
+    "base": ["merecer"]
+  },
+  {
+    "word": "puestos",
+    "count": 1,
+    "base": ["poner", "puesto"]
+  },
+  {
+    "word": "empañada",
+    "count": 1,
+    "base": ["empañar"]
+  },
+  {
+    "word": "despierta",
+    "count": 1,
+    "base": ["despertar", "despierto"]
+  },
+  {
+    "word": "levantó",
+    "count": 2,
+    "base": ["levantar"]
+  },
+  {
+    "word": "disfruta",
+    "count": 1,
+    "base": ["disfrutar"]
+  },
+  {
+    "word": "construido",
+    "count": 1,
+    "base": ["construir"]
+  },
+  {
+    "word": "caminan",
+    "count": 1,
+    "base": ["caminar"]
+  },
+  {
+    "word": "quemadas",
+    "count": 1,
+    "base": ["quemado", "quemar"]
+  },
+  {
+    "word": "viajeros",
+    "count": 1,
+    "base": ["viajero"]
+  },
+  {
+    "word": "esperó",
+    "count": 2,
+    "base": ["esperar"]
+  },
+  {
+    "word": "deja",
+    "count": 1,
+    "base": ["dejar"]
+  },
+  {
+    "word": "tiene",
+    "count": 13,
+    "base": ["tener"]
+  },
+  {
+    "word": "pájaros",
+    "count": 6,
+    "base": ["pájaro"]
+  },
+  {
+    "word": "pesos",
+    "count": 2,
+    "base": ["peso"]
+  },
+  {
+    "word": "sorprendió",
+    "count": 4,
+    "base": ["sorprender"]
+  },
+  {
+    "word": "gestos",
+    "count": 1,
+    "base": ["gesto"]
+  },
+  {
+    "word": "escondidos",
+    "count": 1,
+    "base": ["esconder", "escondido"]
+  },
+  {
+    "word": "aumentó",
+    "count": 1,
+    "base": ["aumentar"]
+  },
+  {
+    "word": "tiradlo",
+    "count": 1,
+    "base": ["tirar"]
+  },
+  {
+    "word": "descansaba",
+    "count": 1,
+    "base": ["descansar"]
+  },
+  {
+    "word": "turnos",
+    "count": 1,
+    "base": ["turno"]
+  },
+  {
+    "word": "gustaba",
+    "count": 1,
+    "base": ["gustar"]
+  },
+  {
+    "word": "valió",
+    "count": 1,
+    "base": ["valer"]
+  },
+  {
+    "word": "pareció",
+    "count": 1,
+    "base": ["parecer"]
+  },
+  {
+    "word": "amigas",
+    "count": 1,
+    "base": ["amiga", "amigar", "amigo"]
+  },
+  {
+    "word": "hizo",
+    "count": 5,
+    "base": ["hacer"]
+  },
+  {
+    "word": "vas",
+    "count": 2,
+    "base": ["ir"]
+  },
+  {
+    "word": "pensarlo",
+    "count": 1,
+    "base": ["pensar"]
+  },
+  {
+    "word": "agresiva",
+    "count": 1,
+    "base": ["agresivo"]
+  },
+  {
+    "word": "sentó",
+    "count": 3,
+    "base": ["sentar"]
+  },
+  {
+    "word": "funcionó",
+    "count": 1,
+    "base": ["funcionar"]
+  },
+  {
+    "word": "queréis",
+    "count": 1,
+    "base": ["querer"]
+  },
+  {
+    "word": "llevaba",
+    "count": 3,
+    "base": ["llevar"]
+  },
+  {
+    "word": "pegaría",
+    "count": 1,
+    "base": ["pegar"]
+  },
+  {
+    "word": "disculpas",
+    "count": 2,
+    "base": ["disculpa", "disculpar"]
+  },
+  {
+    "word": "durmió",
+    "count": 2,
+    "base": ["dormir"]
+  },
+  {
+    "word": "fuertes",
+    "count": 1,
+    "base": ["fuerte"]
+  },
+  {
+    "word": "despertadores",
+    "count": 1,
+    "base": ["despertador"]
+  },
+  {
+    "word": "contarle",
+    "count": 1,
+    "base": ["contar"]
+  },
+  {
+    "word": "escuchando",
+    "count": 3,
+    "base": ["escuchar"]
+  },
+  {
+    "word": "estoy",
+    "count": 6,
+    "base": ["estar"]
+  },
+  {
+    "word": "barras",
+    "count": 1,
+    "base": ["barra", "barrar", "barrer"]
+  },
+  {
+    "word": "admite",
+    "count": 1,
+    "base": ["admitir"]
+  },
+  {
+    "word": "ten",
+    "count": 1,
+    "base": ["tener"]
+  },
+  {
+    "word": "olvides",
+    "count": 1,
+    "base": ["olvidar"]
+  },
+  {
+    "word": "peligrosos",
+    "count": 1,
+    "base": ["peligroso"]
+  },
+  {
+    "word": "ganó",
+    "count": 1,
+    "base": ["ganar"]
+  },
+  {
+    "word": "subieron",
+    "count": 1,
+    "base": ["subir"]
+  },
+  {
+    "word": "pimientos",
+    "count": 1,
+    "base": ["pimiento"]
+  },
+  {
+    "word": "cansada",
+    "count": 1,
+    "base": ["cansado", "cansar"]
+  },
+  {
+    "word": "persigues",
+    "count": 1,
+    "base": ["perseguir"]
+  },
+  {
+    "word": "rugiendo",
+    "count": 1,
+    "base": ["rugir"]
+  },
+  {
+    "word": "listas",
+    "count": 1,
+    "base": ["lista", "listar", "listo"]
+  },
+  {
+    "word": "fue",
+    "count": 8,
+    "base": ["ir", "ser"]
+  },
+  {
+    "word": "listos",
+    "count": 1,
+    "base": ["listo"]
+  },
+  {
+    "word": "últimos",
+    "count": 1,
+    "base": ["último"]
+  },
+  {
+    "word": "volviera",
+    "count": 1,
+    "base": ["volver"]
+  },
+  {
+    "word": "podríamos",
+    "count": 1,
+    "base": ["poder"]
+  },
+  {
+    "word": "deliciosa",
+    "count": 2,
+    "base": ["delicioso"]
+  },
+  {
+    "word": "hacemos",
+    "count": 1,
+    "base": ["hacer"]
+  },
+  {
+    "word": "hiervo",
+    "count": 1,
+    "base": ["hervir"]
+  },
+  {
+    "word": "empezaron",
+    "count": 3,
+    "base": ["empezar"]
+  },
+  {
+    "word": "repartía",
+    "count": 1,
+    "base": ["repartir"]
+  },
+  {
+    "word": "eran",
+    "count": 3,
+    "base": ["ser"]
+  },
+  {
+    "word": "sigue",
+    "count": 2,
+    "base": ["seguir"]
+  },
+  {
+    "word": "cronológica",
+    "count": 1,
+    "base": ["cronológico"]
+  },
+  {
+    "word": "ruge",
+    "count": 1,
+    "base": ["rugir"]
+  },
+  {
+    "word": "aventuras",
+    "count": 1,
+    "base": ["aventura", "aventurar"]
+  },
+  {
+    "word": "explicó",
+    "count": 1,
+    "base": ["explicar"]
+  },
+  {
+    "word": "apuntes",
+    "count": 1,
+    "base": ["apuntar", "apunte"]
+  },
+  {
+    "word": "cogí",
+    "count": 1,
+    "base": ["coger"]
+  },
+  {
+    "word": "suspiró",
+    "count": 2,
+    "base": ["suspirar"]
+  },
+  {
+    "word": "corre",
+    "count": 1,
+    "base": ["correr"]
+  },
+  {
+    "word": "guardaste",
+    "count": 1,
+    "base": ["guardar"]
+  },
+  {
+    "word": "releyó",
+    "count": 1,
+    "base": ["releer"]
+  },
+  {
+    "word": "invadía",
+    "count": 1,
+    "base": ["invadir"]
+  },
+  {
+    "word": "empezó",
+    "count": 11,
+    "base": ["empezar"]
+  },
+  {
+    "word": "preguntarle",
+    "count": 1,
+    "base": ["preguntar"]
+  },
+  {
+    "word": "parpadeó",
+    "count": 1,
+    "base": ["parpadear"]
+  }
+]
