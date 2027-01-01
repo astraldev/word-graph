@@ -39,6 +39,8 @@ const wikdict: Record<string, string[][]> = {
     ['eng/bustling__Adjective__1', 'full of noisy activity', 'bustling', 'animé | trépidant'],
     ['eng/bank__Noun__1', 'institution', 'bank', 'banque'],
     ['eng/bank__Noun__2', 'edge of river or lake', 'bank', 'rive | &'],
+    ['eng/shoe__Noun__1', 'footwear', 'shoe', 'chaussure'],
+    ['eng/spikes__Noun__1', 'running shoes with spikes', 'spikes', 'chaussures'],
   ],
   'fr-en': [['fra/animé__adj__1', 'Excité, actif', 'animé', 'busy | full of life']],
   'en-es': [
@@ -69,6 +71,7 @@ const panlex: Record<string, string[][]> = {
 /** Base word, then its form. */
 const unimorph: Record<string, string[][]> = {
   eng: [['heart', 'hearts']],
+  fra: [['chaussure', 'chaussures']],
   spa: [
     ['libro', 'libro'],
     ['libro', 'libros'],

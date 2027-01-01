@@ -111,6 +111,13 @@ it.each([
   expect(body.meta.match).toBe('form')
 })
 
+it('finds the base word of a form that has an entry of its own', async () => {
+  const { body } = await ask('/v1/words', { word: 'chaussures', from: 'fr', to: 'en' })
+
+  expect(body.words).toEqual(['spikes', 'shoe'])
+  expect(body.meta.match).toBe('exact')
+})
+
 it('finds a form typed with a capital', async () => {
   const { body } = await ask('/v1/words', { word: 'Libros', from: 'es', to: 'en' })
 

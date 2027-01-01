@@ -1,4 +1,4 @@
-import { orderBy, round, uniq } from 'es-toolkit'
+import { orderBy, round, uniq, uniqBy } from 'es-toolkit'
 
 import type { Language, Translation, WordStore } from '#src/core/contracts/word-store.ts'
 import { normalizeSpelling, toPlain } from '#src/core/spelling.ts'
@@ -93,9 +93,10 @@ export class WordGraph {
   }
 
   /**
-   * Look for the word itself, then for its base word, and then for both without accents and capitals.
-   * A word without a translation does not end the search: `corazones` can be listed for one language
-   * only, and its base word for more.
+   * Look for the word and its base word together, and then for both without accents and capitals. An
+   * entry of its own does not hide the base word: `chaussures` is listed as spikes, and its base word
+   * as shoe. A word without a translation does not end the search: `corazones` can be listed for one
+   * language only, and its base word for more.
    */
   private async findTranslations(
     query: WordQuery,
@@ -104,21 +105,33 @@ export class WordGraph {
     const spelling = normalizeSpelling(query.word)
     const plain = toPlain(query.word)
     const steps = [
-      { match: 'exact', find: () => this.store.findWords(from, spelling) },
-      { match: 'form', find: () => this.store.findBaseWords(from, spelling) },
-      { match: 'plain', find: () => this.store.findPlainWords(from, plain) },
-      { match: 'plain', find: () => this.store.findPlainBaseWords(from, plain) },
+      {
+        words: () => this.store.findWords(from, spelling),
+        bases: () => this.store.findBaseWords(from, spelling),
+        match: 'exact',
+        baseMatch: 'form',
+      },
+      {
+        words: () => this.store.findPlainWords(from, plain),
+        bases: () => this.store.findPlainBaseWords(from, plain),
+        match: 'plain',
+        baseMatch: 'plain',
+      },
     ] as const
 
     let firstMatch: FoundWords['match'] = null
-    for (const { match, find } of steps) {
-      const ids = await find()
-      const translations = await this.listTranslations(ids, to)
+    for (const step of steps) {
+      const [words, bases] = await Promise.all([step.words(), step.bases()])
+      const [own, ofBases] = await Promise.all([
+        this.listTranslations(words, to),
+        this.listTranslations(bases, to),
+      ])
+      const translations = uniqBy([...own, ...ofBases], (item) => item.wordId)
       if (translations.length > 0) {
-        return { translations, match }
+        return { translations, match: own.length > 0 ? step.match : step.baseMatch }
       }
-      if (ids.length > 0) {
-        firstMatch ??= match
+      if (words.length > 0 || bases.length > 0) {
+        firstMatch ??= words.length > 0 ? step.match : step.baseMatch
       }
     }
     return { translations: [], match: firstMatch }
