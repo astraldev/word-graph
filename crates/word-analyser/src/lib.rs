@@ -1,10 +1,12 @@
 //! Finds the base words of a word that has no entry of its own, such as `deviner` for `devinait`,
 //! with rules for endings and a short list of irregular words instead of a list of every form.
 
+mod headwords;
 mod language;
 
 use std::collections::HashMap;
 
+pub use headwords::read_headwords;
 use language::{EndingRule, Language, StemChange, StemPlace, find_language};
 
 /// The shortest stem an ending rule may leave, so that `as` does not become `er`.

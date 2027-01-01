@@ -11,7 +11,7 @@ use std::path::{Path, PathBuf};
 use std::{env, fs, process};
 
 use serde_json::Value;
-use word_analyser::analyse;
+use word_analyser::{analyse, read_headwords};
 
 const USAGE: &str =
     "Usage: score --lang fr --set fr-train.json --words <word-graph>/data [--misses]";
@@ -38,7 +38,8 @@ fn main() {
         eprintln!("{message}\n{USAGE}");
         process::exit(1)
     });
-    let headwords = read_headwords(&arguments.words.join(&arguments.language).join("words"));
+    let headwords = read_headwords(&arguments.words.join(&arguments.language).join("words"))
+        .unwrap_or_else(|message| fail(&message));
     let text = fs::read_to_string(&arguments.set)
         .unwrap_or_else(|error| fail(&format!("cannot read {}: {error}", arguments.set.display())));
     let rows: Vec<Value> = serde_json::from_str(&text)
@@ -132,36 +133,6 @@ fn judge(base: &[&str], candidates: &[String], totals: &mut Totals) -> &'static 
     };
     *total += 1;
     outcome
-}
-
-/// How many word lists have each headword, in lower case, as the analyser compares them.
-fn read_headwords(folder: &Path) -> HashMap<String, usize> {
-    let entries = fs::read_dir(folder).unwrap_or_else(|error| {
-        fail(&format!(
-            "cannot read the word lists in {}: {error}",
-            folder.display()
-        ))
-    });
-    let mut counts = HashMap::new();
-    for entry in entries.flatten() {
-        let path = entry.path();
-        if path.extension().is_none_or(|extension| extension != "tsv") {
-            continue;
-        }
-        let text = fs::read_to_string(&path)
-            .unwrap_or_else(|error| fail(&format!("cannot read {}: {error}", path.display())));
-        let mut words: Vec<String> = text
-            .lines()
-            .filter_map(|line| line.split('\t').next())
-            .map(str::to_lowercase)
-            .collect();
-        words.sort_unstable();
-        words.dedup();
-        for word in words {
-            *counts.entry(word).or_insert(0) += 1;
-        }
-    }
-    counts
 }
 
 fn read_arguments() -> Result<Arguments, String> {
