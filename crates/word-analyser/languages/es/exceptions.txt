@@ -34,7 +34,7 @@ decir future: dir
 decir strong-past: dij
 decir present-yo: dig
 
-poder: pudiendo
+poder: puedo puedes puede podemos podéis pueden pueda puedas puedan pudiendo
 poder future: podr
 poder strong-past: pud
 
@@ -73,7 +73,7 @@ andar strong-past: anduv
 dar: doy das da damos dais dan dé des den dado
 dar past-di: d
 
-ver: veo ves ve vemos veis ven vi vio visto vista vistos
+ver: veo ves ve vemos veis ven vi vio vimos vieron viera vieran viendo visto vista vistos
 ver imperfect-ía: ve
 ver present-yo: ve
 
@@ -82,8 +82,12 @@ traer present-yo: traig
 
 caer present-yo: caig
 
-oír: oigo oyes oye oyen oyó oyeron oyera oyeran oído oída oídos oídas oyendo
+oír: oí oigo oyes oye oyen oyó oyeron oyera oyeran oído oída oídos oídas oyendo
 oír present-yo: oig
+
+reír: río ríes ríe reímos reís ríen rio rió rieron riera riendo reído
+
+oler: huelo hueles huele huelen huela huelan
 
 morir: muerto muerta muertos muertas
 escribir: escrito escrita escritos escritas
