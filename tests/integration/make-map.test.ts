@@ -46,6 +46,18 @@ it('finds an answer that the text has in another form', async () => {
   expect(map).toEqual({ corazones: ['hearts'] })
 })
 
+it('finds a word that has short words joined to it', async () => {
+  const map = await makeMap('والكتاب', { graph, from: 'ar', to: 'es' })
+
+  expect(map).toEqual({ والكتاب: ['libro'] })
+})
+
+it('finds an answer that the text joins to short words', async () => {
+  const map = await makeMap('libro\tقرأت والكتاب', { graph, from: 'es', to: 'ar' })
+
+  expect(map).toEqual({ libro: ['والكتاب'] })
+})
+
 it('joins the answers of a word that comes with several texts', async () => {
   const map = await makeMap('animé\tA bustling café.\nanimé\tA busy café.', {
     graph,

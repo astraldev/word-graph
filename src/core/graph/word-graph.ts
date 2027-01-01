@@ -1,7 +1,7 @@
 import { orderBy, round, uniq, uniqBy } from 'es-toolkit'
 
 import type { Language, Translation, WordStore } from '#src/core/contracts/word-store.ts'
-import { normalizeSpelling, toPlain } from '#src/core/spelling.ts'
+import { listWithoutPrefixes, normalizeSpelling, toPlain } from '#src/core/spelling.ts'
 
 import { readConfidence } from './confidence.ts'
 
@@ -64,11 +64,23 @@ export class WordGraph {
 
     const translates = await Promise.all(
       textWords.map(async (word) => {
-        const bases = await this.store.listBases(query.to, word)
-        return [word, ...bases].some((spelling) => answers.has(toPlain(spelling)))
+        const spellings = [word, ...listWithoutPrefixes(query.to, word)]
+        const bases = await Promise.all(
+          spellings.map((spelling) => this.store.listBases(query.to, spelling)),
+        )
+        return [...spellings, ...bases.flat()].some((spelling) =>
+          answers.has(toPlain(spelling)),
+        )
       }),
     )
     return textWords.filter((_, index) => translates[index])
+  }
+
+  private async findEach(
+    spellings: string[],
+    find: (spelling: string) => Promise<number[]>,
+  ): Promise<number[]> {
+    return uniq((await Promise.all(spellings.map(find))).flat())
   }
 
   /** List what the words mean. One spelling can stand for several words, and their scores add up. */
@@ -104,6 +116,7 @@ export class WordGraph {
     const { from, to } = query
     const spelling = normalizeSpelling(query.word)
     const plain = toPlain(query.word)
+    const rests = listWithoutPrefixes(from, spelling)
     const steps = [
       {
         words: () => this.store.findWords(from, spelling),
@@ -116,6 +129,12 @@ export class WordGraph {
         bases: () => this.store.findPlainBaseWords(from, plain),
         match: 'plain',
         baseMatch: 'plain',
+      },
+      {
+        words: () => this.findEach(rests, (rest) => this.store.findWords(from, rest)),
+        bases: () => this.findEach(rests, (rest) => this.store.findBaseWords(from, rest)),
+        match: 'form',
+        baseMatch: 'form',
       },
     ] as const
 
