@@ -1,0 +1,5514 @@
+{
+  "look": [
+    "mira",
+    "mirar",
+    "miraba"
+  ],
+  "at": [
+    "a",
+    "en",
+    "antes"
+  ],
+  "the": [
+    "los",
+    "la",
+    "el",
+    "las",
+    "lo"
+  ],
+  "animals": [
+    "animales"
+  ],
+  "cow": [
+    "vaca"
+  ],
+  "says": [
+    "dice",
+    "hablan",
+    "dijo"
+  ],
+  "goat": [
+    "cabra"
+  ],
+  "horse": [
+    "caballo"
+  ],
+  "pig": [
+    "cerdo"
+  ],
+  "chicken": [
+    "gallina"
+  ],
+  "dog": [
+    "perro"
+  ],
+  "woof": [
+    "guau"
+  ],
+  "farmer": [
+    "granjero"
+  ],
+  "this": [
+    "este",
+    "esta",
+    "esto"
+  ],
+  "dress": [
+    "vestido"
+  ],
+  "is": [
+    "este",
+    "es",
+    "está",
+    "estará",
+    "ser",
+    "tiene",
+    "hay",
+    "duro",
+    "esta",
+    "eres",
+    "soy",
+    "estoy",
+    "tienen",
+    "sois"
+  ],
+  "long": [
+    "largo",
+    "mucho"
+  ],
+  "big": [
+    "grande",
+    "gran",
+    "grandes"
+  ],
+  "bag": [
+    "bolso",
+    "bolsa",
+    "maleta"
+  ],
+  "belt": [
+    "cinturón"
+  ],
+  "hat": [
+    "sombrero"
+  ],
+  "small": [
+    "pequeño",
+    "pequeña",
+    "pequeños",
+    "sencillos"
+  ],
+  "socks": [
+    "calcetines"
+  ],
+  "are": [
+    "son",
+    "estás",
+    "hay",
+    "están",
+    "somos",
+    "eres",
+    "soy",
+    "has",
+    "tienen",
+    "es",
+    "había",
+    "fue",
+    "ser",
+    "he",
+    "esta",
+    "para",
+    "estoy",
+    "sois",
+    "sigue"
+  ],
+  "short": [
+    "cortos",
+    "corto"
+  ],
+  "but": [
+    "pero",
+    "solo",
+    "sino"
+  ],
+  "these": [
+    "estos"
+  ],
+  "shoes": [
+    "zapatos",
+    "hierro",
+    "lugar",
+    "luego"
+  ],
+  "new": [
+    "nuevos",
+    "nuevo",
+    "nuevas",
+    "nueva"
+  ],
+  "they": [
+    "ellos",
+    "una",
+    "se",
+    "unos"
+  ],
+  "fit": [
+    "quedan"
+  ],
+  "well": [
+    "bien",
+    "bueno"
+  ],
+  "i": [
+    "una",
+    "un",
+    "uno"
+  ],
+  "am": [
+    "estoy",
+    "tengo",
+    "soy",
+    "eres",
+    "somos",
+    "para",
+    "pasara",
+    "estaba",
+    "has",
+    "ser",
+    "está",
+    "tenía",
+    "había",
+    "tienen",
+    "sois"
+  ],
+  "singing": [
+    "cantando",
+    "canto"
+  ],
+  "she": [
+    "ella"
+  ],
+  "clapping": [
+    "aplaudiendo"
+  ],
+  "stretching": [
+    "estirándose"
+  ],
+  "he": [
+    "él"
+  ],
+  "calling": [
+    "llamando",
+    "llame",
+    "llamar"
+  ],
+  "answering": [
+    "respondiendo"
+  ],
+  "listening": [
+    "escuchando"
+  ],
+  "what": [
+    "qué",
+    "que"
+  ],
+  "you": [
+    "una",
+    "las",
+    "la",
+    "tú",
+    "le",
+    "lo",
+    "los",
+    "sus",
+    "uno",
+    "vosotros",
+    "se",
+    "te",
+    "contigo",
+    "les",
+    "usted",
+    "unos"
+  ],
+  "doing": [
+    "haciendo"
+  ],
+  "where": [
+    "dónde",
+    "donde"
+  ],
+  "my": [
+    "mi",
+    "mis"
+  ],
+  "cat": [
+    "gato"
+  ],
+  "it": [
+    "la",
+    "él",
+    "ella",
+    "le",
+    "lo",
+    "los",
+    "les",
+    "las"
+  ],
+  "under": [
+    "debajo",
+    "bajo"
+  ],
+  "bed": [
+    "cama"
+  ],
+  "on": [
+    "en",
+    "al",
+    "sobre"
+  ],
+  "of": [
+    "de",
+    "menos"
+  ],
+  "cupboard": [
+    "armario"
+  ],
+  "behind": [
+    "detrás",
+    "colas"
+  ],
+  "couch": [
+    "sofá"
+  ],
+  "next": [
+    "siguiente",
+    "próximo",
+    "contigua"
+  ],
+  "to": [
+    "para",
+    "a",
+    "aire",
+    "hacia",
+    "puedo",
+    "que",
+    "en",
+    "puede",
+    "puedes",
+    "larga",
+    "ensayo",
+    "podamos"
+  ],
+  "bin": [
+    "bote"
+  ],
+  "inside": [
+    "dentro"
+  ],
+  "basket": [
+    "cesta"
+  ],
+  "outside": [
+    "afuera",
+    "fuera"
+  ],
+  "house": [
+    "casa",
+    "familia"
+  ],
+  "here": [
+    "aquí"
+  ],
+  "has": [
+    "tiene",
+    "ha"
+  ],
+  "many": [
+    "muchos"
+  ],
+  "colours": [
+    "colores"
+  ],
+  "appear": [
+    "aparecen"
+  ],
+  "together": [
+    "juntos"
+  ],
+  "see": [
+    "ver",
+    "mira",
+    "verás",
+    "veas",
+    "oyó"
+  ],
+  "orange": [
+    "anaranjado",
+    "naranja"
+  ],
+  "blue": [
+    "azul",
+    "azules"
+  ],
+  "red": [
+    "rojo",
+    "rojos"
+  ],
+  "so": [
+    "tan",
+    "así",
+    "entonces",
+    "tantas",
+    "más",
+    "tanto"
+  ],
+  "beautiful": [
+    "bonitos",
+    "bonito",
+    "hermoso",
+    "hermosa",
+    "preciosos"
+  ],
+  "peel": [
+    "pelo"
+  ],
+  "potatoes": [
+    "papas",
+    "patatas"
+  ],
+  "chop": [
+    "corto",
+    "pico"
+  ],
+  "a": [
+    "una",
+    "un",
+    "a",
+    "al"
+  ],
+  "cabbage": [
+    "repollo"
+  ],
+  "grate": [
+    "rallo"
+  ],
+  "carrots": [
+    "zanahorias"
+  ],
+  "wash": [
+    "lavo",
+    "lavar"
+  ],
+  "beans": [
+    "frijoles"
+  ],
+  "cut": [
+    "corto",
+    "cortado"
+  ],
+  "spinach": [
+    "espinaca"
+  ],
+  "mom": [
+    "mamá"
+  ],
+  "chops": [
+    "trocea"
+  ],
+  "onions": [
+    "cebollas"
+  ],
+  "make": [
+    "hacen",
+    "fue",
+    "hacemos",
+    "mío",
+    "dar",
+    "hizo"
+  ],
+  "me": [
+    "me",
+    "conmigo",
+    "yo",
+    "mí"
+  ],
+  "cry": [
+    "llorar",
+    "gritar"
+  ],
+  "when": [
+    "cuando",
+    "al"
+  ],
+  "chopped": [
+    "cortan"
+  ],
+  "can": [
+    "podré",
+    "podrás"
+  ],
+  "run": [
+    "correr",
+    "corro",
+    "lleva",
+    "huía",
+    "corriendo",
+    "dijo",
+    "cuenta"
+  ],
+  "with": [
+    "con",
+    "por",
+    "conmigo",
+    "contigo"
+  ],
+  "jump": [
+    "brincar"
+  ],
+  "dance": [
+    "bailar"
+  ],
+  "swim": [
+    "nadar"
+  ],
+  "skip": [
+    "saltar"
+  ],
+  "kick": [
+    "patear"
+  ],
+  "escape": [
+    "escapar"
+  ],
+  "never": [
+    "nunca"
+  ],
+  "fly": [
+    "volar",
+    "elevó",
+    "voló",
+    "volando",
+    "volé"
+  ],
+  "hair": [
+    "pelo"
+  ],
+  "anna": [
+    "anna"
+  ],
+  "longest": [
+    "largo"
+  ],
+  "zama": [
+    "zama"
+  ],
+  "plaited": [
+    "trenzado"
+  ],
+  "her": [
+    "ella",
+    "su",
+    "las",
+    "la",
+    "le"
+  ],
+  "baba": [
+    "baba"
+  ],
+  "beard": [
+    "barba"
+  ],
+  "combed": [
+    "peinado"
+  ],
+  "his": [
+    "su",
+    "sus",
+    "suya"
+  ],
+  "shaved": [
+    "rapado"
+  ],
+  "skipping": [
+    "saltar"
+  ],
+  "running": [
+    "correr",
+    "cuenta",
+    "corriendo",
+    "hace",
+    "dijo"
+  ],
+  "kicking": [
+    "patada"
+  ],
+  "ball": [
+    "pelota"
+  ],
+  "jumping": [
+    "saltar"
+  ],
+  "girl": [
+    "chica",
+    "niña",
+    "muchacha"
+  ],
+  "bird": [
+    "ave",
+    "pájaro",
+    "pájaros"
+  ],
+  "lion": [
+    "león"
+  ],
+  "two": [
+    "dos"
+  ],
+  "little": [
+    "pequeños",
+    "poco",
+    "bajo"
+  ],
+  "hands": [
+    "manos",
+    "entrega"
+  ],
+  "hold": [
+    "para",
+    "sostener",
+    "tenían",
+    "sujetarse",
+    "retrasos",
+    "miró",
+    "espera"
+  ],
+  "feet": [
+    "pies"
+  ],
+  "eyes": [
+    "ojos",
+    "miró"
+  ],
+  "hear": [
+    "oídos",
+    "escuchar",
+    "oír"
+  ],
+  "and": [
+    "y"
+  ],
+  "loving": [
+    "amorosos"
+  ],
+  "arms": [
+    "brazos"
+  ],
+  "hug": [
+    "abrazar"
+  ],
+  "fire": [
+    "fuego",
+    "quema",
+    "despierto",
+    "enciendo",
+    "arde",
+    "encendido"
+  ],
+  "burns": [
+    "quema"
+  ],
+  "cooks": [
+    "cocina",
+    "prepara"
+  ],
+  "gives": [
+    "da"
+  ],
+  "light": [
+    "fuego",
+    "ilumina",
+    "ilumino"
+  ],
+  "wonderful": [
+    "maravilloso"
+  ],
+  "powerful": [
+    "poderoso",
+    "poderosa"
+  ],
+  "every": [
+    "cada"
+  ],
+  "morning": [
+    "mañana"
+  ],
+  "wakes": [
+    "despierta"
+  ],
+  "up": [
+    "arriba"
+  ],
+  "seven": [
+    "siete"
+  ],
+  "aroma": [
+    "aroma",
+    "olor"
+  ],
+  "coffee": [
+    "café"
+  ],
+  "goes": [
+    "va",
+    "con"
+  ],
+  "kitchen": [
+    "cocina"
+  ],
+  "gently": [
+    "suavemente"
+  ],
+  "bubbles": [
+    "burbujea"
+  ],
+  "strong": [
+    "fuerte",
+    "fuertes"
+  ],
+  "hot": [
+    "caliente"
+  ],
+  "filling": [
+    "llenando"
+  ],
+  "air": [
+    "aire"
+  ],
+  "its": [
+    "su"
+  ],
+  "fragrance": [
+    "fragancia"
+  ],
+  "sits": [
+    "sienta"
+  ],
+  "table": [
+    "mesa"
+  ],
+  "looks": [
+    "mira"
+  ],
+  "through": [
+    "por"
+  ],
+  "open": [
+    "abierta",
+    "abría"
+  ],
+  "window": [
+    "ventana",
+    "ventanilla"
+  ],
+  "today": [
+    "hoy"
+  ],
+  "sun": [
+    "sol"
+  ],
+  "shines": [
+    "brilla"
+  ],
+  "in": [
+    "en",
+    "a",
+    "para",
+    "durante"
+  ],
+  "sky": [
+    "cielo"
+  ],
+  "smiles": [
+    "sonríe"
+  ],
+  "enjoying": [
+    "disfrutando"
+  ],
+  "day": [
+    "día"
+  ],
+  "that": [
+    "que",
+    "los",
+    "eso",
+    "esa",
+    "ese",
+    "lo",
+    "tan",
+    "isa",
+    "aquella"
+  ],
+  "begins": [
+    "comienza"
+  ],
+  "going": [
+    "va",
+    "con",
+    "voy",
+    "hacer",
+    "dijo",
+    "ir",
+    "liderar",
+    "decir",
+    "dirigiendo"
+  ],
+  "be": [
+    "ser",
+    "ten",
+    "ha",
+    "sido",
+    "tiene",
+    "soy",
+    "eres",
+    "tengo",
+    "tuvo",
+    "será",
+    "había"
+  ],
+  "good": [
+    "buen",
+    "buenos",
+    "bien",
+    "buena"
+  ],
+  "thinks": [
+    "piensa"
+  ],
+  "eats": [
+    "come"
+  ],
+  "crunchy": [
+    "crujiente"
+  ],
+  "toast": [
+    "tostada"
+  ],
+  "sweet": [
+    "dulce"
+  ],
+  "jam": [
+    "mermelada"
+  ],
+  "afterwards": [
+    "después"
+  ],
+  "showers": [
+    "ducha"
+  ],
+  "warm": [
+    "caliente",
+    "calientes",
+    "calentaba"
+  ],
+  "water": [
+    "agua"
+  ],
+  "dresses": [
+    "viste",
+    "ropa"
+  ],
+  "comfortable": [
+    "cómoda"
+  ],
+  "clothes": [
+    "viste",
+    "ropa"
+  ],
+  "eight": [
+    "ocho"
+  ],
+  "walks": [
+    "camina"
+  ],
+  "work": [
+    "trabajo",
+    "trabajamos"
+  ],
+  "feeling": [
+    "sintiendo"
+  ],
+  "fresh": [
+    "fresco",
+    "frescas",
+    "frescos",
+    "fresca"
+  ],
+  "it's": [
+    "la",
+    "ellos",
+    "les",
+    "los",
+    "le",
+    "lo"
+  ],
+  "saturday": [
+    "sábado",
+    "sábados"
+  ],
+  "market": [
+    "mercado"
+  ],
+  "full": [
+    "lleno",
+    "perfecto",
+    "ancho"
+  ],
+  "life": [
+    "vida"
+  ],
+  "vibrant": [
+    "vibrantes"
+  ],
+  "colors": [
+    "colores"
+  ],
+  "there": [
+    "allí"
+  ],
+  "juicy": [
+    "jugosas"
+  ],
+  "fruits": [
+    "frutas"
+  ],
+  "vegetables": [
+    "verduras"
+  ],
+  "fragrant": [
+    "aromáticas"
+  ],
+  "flowers": [
+    "flores"
+  ],
+  "needs": [
+    "necesita"
+  ],
+  "ripe": [
+    "maduros"
+  ],
+  "tomatoes": [
+    "tomates"
+  ],
+  "crusty": [
+    "crujiente"
+  ],
+  "bread": [
+    "pan"
+  ],
+  "sir": [
+    "señor"
+  ],
+  "smile": [
+    "sonrisa",
+    "sonríes"
+  ],
+  "would": [
+    "quiero",
+    "quieres",
+    "quisiera",
+    "herida",
+    "querían",
+    "quiere"
+  ],
+  "like": [
+    "gusta",
+    "como",
+    "igual",
+    "gustaría"
+  ],
+  "kilo": [
+    "kilo"
+  ],
+  "adds": [
+    "añade"
+  ],
+  "seller": [
+    "vendedor"
+  ],
+  "kind": [
+    "amable"
+  ],
+  "man": [
+    "hombre",
+    "personas"
+  ],
+  "him": [
+    "el",
+    "le",
+    "los",
+    "lo",
+    "él"
+  ],
+  "large": [
+    "grandes",
+    "grande"
+  ],
+  "summer": [
+    "verano"
+  ],
+  "also": [
+    "también"
+  ],
+  "buys": [
+    "compra"
+  ],
+  "golden": [
+    "dorado"
+  ],
+  "pays": [
+    "paga"
+  ],
+  "shiny": [
+    "brillantes"
+  ],
+  "coins": [
+    "monedas"
+  ],
+  "everything": [
+    "todo"
+  ],
+  "arriving": [
+    "llegar"
+  ],
+  "home": [
+    "casa"
+  ],
+  "soup": [
+    "sopa"
+  ],
+  "delicious": [
+    "deliciosa"
+  ],
+  "sunny": [
+    "soleada"
+  ],
+  "sunday": [
+    "domingo"
+  ],
+  "afternoon": [
+    "tarde"
+  ],
+  "takes": [
+    "lleva",
+    "coge"
+  ],
+  "max": [
+    "max"
+  ],
+  "park": [
+    "parque"
+  ],
+  "spacious": [
+    "amplio"
+  ],
+  "tall": [
+    "altos",
+    "alto"
+  ],
+  "trees": [
+    "árboles"
+  ],
+  "joyfully": [
+    "alegremente"
+  ],
+  "runs": [
+    "amplio",
+    "corre",
+    "juega"
+  ],
+  "grass": [
+    "césped",
+    "hierba"
+  ],
+  "plays": [
+    "juega"
+  ],
+  "other": [
+    "otros",
+    "otro"
+  ],
+  "dogs": [
+    "perros"
+  ],
+  "bench": [
+    "banco"
+  ],
+  "enjoys": [
+    "disfruta",
+    "disfrutan"
+  ],
+  "favorite": [
+    "favorito",
+    "favorita"
+  ],
+  "book": [
+    "libro"
+  ],
+  "approaches": [
+    "acerca"
+  ],
+  "asks": [
+    "pregunta",
+    "pide"
+  ],
+  "pet": [
+    "acariciar"
+  ],
+  "your": [
+    "tu",
+    "su",
+    "vuestro",
+    "tus"
+  ],
+  "course": [
+    "claro",
+    "tiempo"
+  ],
+  "replies": [
+    "responde"
+  ],
+  "pets": [
+    "acaricia"
+  ],
+  "happily": [
+    "felizmente"
+  ],
+  "tail": [
+    "cola"
+  ],
+  "sets": [
+    "pone"
+  ],
+  "slowly": [
+    "lentamente",
+    "despacio"
+  ],
+  "painting": [
+    "pintando"
+  ],
+  "calls": [
+    "llama"
+  ],
+  "go": [
+    "con",
+    "vamos",
+    "casa",
+    "salgas",
+    "ir",
+    "dijo",
+    "id",
+    "vas"
+  ],
+  "walk": [
+    "caminan",
+    "andar"
+  ],
+  "along": [
+    "por"
+  ],
+  "peaceful": [
+    "tranquilo"
+  ],
+  "path": [
+    "sendero"
+  ],
+  "perfect": [
+    "perfecto",
+    "perfecta"
+  ],
+  "special": [
+    "especiales",
+    "especial"
+  ],
+  "moments": [
+    "momentos"
+  ],
+  "follows": [
+    "sigue"
+  ],
+  "oil": [
+    "aceite"
+  ],
+  "as": [
+    "como",
+    "tan"
+  ],
+  "plaza": [
+    "plaza"
+  ],
+  "churros": [
+    "churros"
+  ],
+  "thick": [
+    "espeso"
+  ],
+  "chocolate": [
+    "chocolate"
+  ],
+  "three": [
+    "tres"
+  ],
+  "or": [
+    "o"
+  ],
+  "six": [
+    "seis"
+  ],
+  "because": [
+    "porque",
+    "que"
+  ],
+  "first": [
+    "primera",
+    "principio",
+    "primero",
+    "primer"
+  ],
+  "time": [
+    "vez",
+    "hora",
+    "por",
+    "tiempo",
+    "horas"
+  ],
+  "wraps": [
+    "envuelve"
+  ],
+  "paper": [
+    "papel"
+  ],
+  "explains": [
+    "explica"
+  ],
+  "not": [
+    "no"
+  ],
+  "too": [
+    "muy",
+    "demasiado",
+    "también"
+  ],
+  "over": [
+    "a",
+    "sobre",
+    "terminado",
+    "encima",
+    "entre"
+  ],
+  "thank": [
+    "agradecer"
+  ],
+  "very": [
+    "muy"
+  ],
+  "much": [
+    "muchas",
+    "mucha"
+  ],
+  "waits": [
+    "espera",
+    "banco"
+  ],
+  "by": [
+    "para",
+    "por"
+  ],
+  "old": [
+    "viejo",
+    "de",
+    "anciana"
+  ],
+  "crispy": [
+    "crujiente"
+  ],
+  "churro": [
+    "churro"
+  ],
+  "into": [
+    "en"
+  ],
+  "decides": [
+    "decide"
+  ],
+  "snack": [
+    "merienda"
+  ],
+  "neighborhood": [
+    "barrio"
+  ],
+  "read": [
+    "leer",
+    "leyó",
+    "tomó",
+    "dijo",
+    "tomamos",
+    "marcaba"
+  ],
+  "who": [
+    "quién",
+    "que"
+  ],
+  "sister": [
+    "hermana"
+  ],
+  "asleep": [
+    "dormido"
+  ],
+  "mother": [
+    "madre",
+    "mamá"
+  ],
+  "grandmother": [
+    "abuela"
+  ],
+  "busy": [
+    "ocupadas",
+    "ocupados",
+    "ocupado"
+  ],
+  "father": [
+    "padre"
+  ],
+  "grandfather": [
+    "abuelo"
+  ],
+  "myself": [
+    "mismo"
+  ],
+  "wake": [
+    "despierto",
+    "enciendo"
+  ],
+  "boil": [
+    "hiervo"
+  ],
+  "some": [
+    "cerca",
+    "unos",
+    "algunos",
+    "algunas"
+  ],
+  "firewood": [
+    "leña"
+  ],
+  "stir": [
+    "revuelvo"
+  ],
+  "pot": [
+    "olla"
+  ],
+  "sweep": [
+    "barro"
+  ],
+  "floor": [
+    "piso",
+    "suelo"
+  ],
+  "dishes": [
+    "platos"
+  ],
+  "why": [
+    "por"
+  ],
+  "do": [
+    "voy",
+    "hacer",
+    "haría"
+  ],
+  "hard": [
+    "duro"
+  ],
+  "brother": [
+    "hermano"
+  ],
+  "playing": [
+    "jugando"
+  ],
+  "was": [
+    "había",
+    "tenía",
+    "estaba",
+    "era",
+    "para",
+    "parar",
+    "estoy",
+    "has",
+    "hubiera",
+    "fue",
+    "tuvo",
+    "hubo",
+    "esto",
+    "tenían",
+    "fuera",
+    "eran",
+    "valió",
+    "seguir",
+    "haber",
+    "estar",
+    "andar",
+    "esta",
+    "estaban",
+    "ponerse",
+    "vivían",
+    "estuve",
+    "tener",
+    "pasaron",
+    "vivía",
+    "estuvo",
+    "durante",
+    "es",
+    "existía",
+    "seguía"
+  ],
+  "crocodile": [
+    "cocodrilo"
+  ],
+  "searched": [
+    "buscaba"
+  ],
+  "for": [
+    "por",
+    "para",
+    "durante",
+    "pues",
+    "como"
+  ],
+  "food": [
+    "comida"
+  ],
+  "quietly": [
+    "silenciosamente"
+  ],
+  "then": [
+    "luego",
+    "entonces",
+    "después"
+  ],
+  "pow": [
+    "zas"
+  ],
+  "after": [
+    "después"
+  ],
+  "no": [
+    "no"
+  ],
+  "happy": [
+    "contento",
+    "feliz"
+  ],
+  "until": [
+    "hasta"
+  ],
+  "gets": [
+    "vuelve",
+    "dar"
+  ],
+  "tonight": [
+    "esta"
+  ],
+  "rodríguez": [
+    "rodríguez"
+  ],
+  "family": [
+    "familia",
+    "casa"
+  ],
+  "preparing": [
+    "prepara",
+    "cocina"
+  ],
+  "dinner": [
+    "cena"
+  ],
+  "famous": [
+    "famosa"
+  ],
+  "paella": [
+    "paella"
+  ],
+  "seafood": [
+    "mariscos"
+  ],
+  "arranges": [
+    "arregla"
+  ],
+  "white": [
+    "blancos"
+  ],
+  "plates": [
+    "platos"
+  ],
+  "crystal": [
+    "cristal"
+  ],
+  "glasses": [
+    "vasos",
+    "cristal",
+    "gafas"
+  ],
+  "children": [
+    "niños",
+    "hijos"
+  ],
+  "help": [
+    "ayudan",
+    "ayuda",
+    "ayude"
+  ],
+  "splashing": [
+    "salpicando"
+  ],
+  "more": [
+    "más"
+  ],
+  "saffron": [
+    "azafrán"
+  ],
+  "remarks": [
+    "comenta"
+  ],
+  "scent": [
+    "olor",
+    "aroma"
+  ],
+  "fills": [
+    "llena"
+  ],
+  "whole": [
+    "toda",
+    "enteros",
+    "todo"
+  ],
+  "eager": [
+    "ansiosa"
+  ],
+  "eat": [
+    "comer"
+  ],
+  "meal": [
+    "comida"
+  ],
+  "everyone": [
+    "todos"
+  ],
+  "talks": [
+    "dice",
+    "hablan",
+    "habla"
+  ],
+  "about": [
+    "por",
+    "sobre",
+    "de",
+    "unos",
+    "más"
+  ],
+  "their": [
+    "su",
+    "sus"
+  ],
+  "exciting": [
+    "emocionantes"
+  ],
+  "stories": [
+    "historias"
+  ],
+  "from": [
+    "de",
+    "desde"
+  ],
+  "school": [
+    "colegio"
+  ],
+  "part": [
+    "parte"
+  ],
+  "neighbor": [
+    "vecino",
+    "vecina"
+  ],
+  "arrives": [
+    "llega"
+  ],
+  "building": [
+    "edificio"
+  ],
+  "name": [
+    "llama",
+    "nombre",
+    "llamaba"
+  ],
+  "carlos": [
+    "carlos"
+  ],
+  "mexico": [
+    "méxico"
+  ],
+  "brings": [
+    "trae"
+  ],
+  "box": [
+    "caja"
+  ],
+  "curious": [
+    "curioso"
+  ],
+  "hello": [
+    "hola"
+  ],
+  "i'm": [
+    "una"
+  ],
+  "meet": [
+    "quedaron",
+    "cumplir"
+  ],
+  "welcome": [
+    "bienvenido",
+    "bienvenida"
+  ],
+  "kindly": [
+    "amablemente"
+  ],
+  "helps": [
+    "ayuda"
+  ],
+  "boxes": [
+    "cajas"
+  ],
+  "cat's": [
+    "gato"
+  ],
+  "luna": [
+    "luna"
+  ],
+  "bright": [
+    "brillantes",
+    "luminoso"
+  ],
+  "green": [
+    "verdes"
+  ],
+  "moving": [
+    "mover"
+  ],
+  "invites": [
+    "invita"
+  ],
+  "talk": [
+    "hablan"
+  ],
+  "laugh": [
+    "ríen"
+  ],
+  "now": [
+    "ahora",
+    "buenos"
+  ],
+  "have": [
+    "tengo",
+    "tienes",
+    "tenía",
+    "hagamos",
+    "has",
+    "hace",
+    "hacer",
+    "tenemos",
+    "tenían",
+    "quisiera",
+    "tendría",
+    "han",
+    "había",
+    "tomado",
+    "como",
+    "tener",
+    "hizo",
+    "tenerlo",
+    "entregó",
+    "tiene",
+    "hubiera",
+    "tomaran"
+  ],
+  "days": [
+    "días"
+  ],
+  "call": [
+    "llamaré",
+    "llamo",
+    "llamarme",
+    "llamar"
+  ],
+  "thee": [
+    "te"
+  ],
+  "joy": [
+    "alegría"
+  ],
+  "pretty": [
+    "bonita"
+  ],
+  "thou": [
+    "tú"
+  ],
+  "sing": [
+    "canto",
+    "canta",
+    "cantara"
+  ],
+  "while": [
+    "mientras"
+  ],
+  "out": [
+    "salió",
+    "salga",
+    "fuera",
+    "salía"
+  ],
+  "subway": [
+    "metro"
+  ],
+  "exhausted": [
+    "agotado"
+  ],
+  "energy": [
+    "energía"
+  ],
+  "before": [
+    "antes"
+  ],
+  "dials": [
+    "marca"
+  ],
+  "mom's": [
+    "mamá"
+  ],
+  "number": [
+    "número"
+  ],
+  "answers": [
+    "contesta",
+    "respuestas",
+    "servir"
+  ],
+  "quickly": [
+    "rápido"
+  ],
+  "boiling": [
+    "hirviendo"
+  ],
+  "eaten": [
+    "comiera"
+  ],
+  "yet": [
+    "ya"
+  ],
+  "son": [
+    "hijo"
+  ],
+  "rest": [
+    "descansar"
+  ],
+  "minutes": [
+    "minutos"
+  ],
+  "cooking": [
+    "cocinar"
+  ],
+  "reminds": [
+    "recuerda"
+  ],
+  "hang": [
+    "colgar"
+  ],
+  "coat": [
+    "abrigo"
+  ],
+  "near": [
+    "cerca",
+    "cercano"
+  ],
+  "balcony": [
+    "balcón"
+  ],
+  "close": [
+    "cerca",
+    "cerrar",
+    "cerrarse"
+  ],
+  "refrigerator": [
+    "frigorífico"
+  ],
+  "door": [
+    "puerta"
+  ],
+  "don't": [
+    "no",
+    "salgas",
+    "voy",
+    "hacer",
+    "conseguí",
+    "hace",
+    "corriendo"
+  ],
+  "forget": [
+    "olvides"
+  ],
+  "tomorrow": [
+    "mañana"
+  ],
+  "serious": [
+    "grave",
+    "serio"
+  ],
+  "conversation": [
+    "conversación"
+  ],
+  "mother's": [
+    "madre"
+  ],
+  "affection": [
+    "cariño"
+  ],
+  "makes": [
+    "es",
+    "hace"
+  ],
+  "an": [
+    "un",
+    "una"
+  ],
+  "better": [
+    "mejor"
+  ],
+  "let": [
+    "déjame",
+    "dejado"
+  ],
+  "tell": [
+    "contarte",
+    "contarle",
+    "dijo",
+    "diré",
+    "cuénteme"
+  ],
+  "story": [
+    "historia"
+  ],
+  "start": [
+    "empiezo",
+    "salirse",
+    "empezó"
+  ],
+  "spark": [
+    "chispa"
+  ],
+  "wind": [
+    "viento"
+  ],
+  "carries": [
+    "lleva"
+  ],
+  "friends": [
+    "amigos",
+    "amigas",
+    "amiguitos",
+    "amigo"
+  ],
+  "cook": [
+    "cocino"
+  ],
+  "night": [
+    "noche"
+  ],
+  "tricks": [
+    "trucos"
+  ],
+  "invite": [
+    "invites"
+  ],
+  "left": [
+    "dejen",
+    "dejó",
+    "salió",
+    "despedida"
+  ],
+  "alone": [
+    "solo"
+  ],
+  "hare": [
+    "liebre"
+  ],
+  "hyena": [
+    "hiena"
+  ],
+  "were": [
+    "eran",
+    "pasar",
+    "para",
+    "pasara",
+    "soy",
+    "tenía",
+    "había",
+    "estaban",
+    "has",
+    "estado",
+    "tener",
+    "tenerlo",
+    "pasaron",
+    "ponerse",
+    "fue",
+    "fuera",
+    "pasado"
+  ],
+  "decided": [
+    "decidieron",
+    "decidió"
+  ],
+  "farm": [
+    "cultivar",
+    "granja"
+  ],
+  "worked": [
+    "trabajaron",
+    "funcionó",
+    "trabajaban",
+    "trabajaba",
+    "llevo"
+  ],
+  "played": [
+    "jugaban",
+    "jugaron",
+    "jugaba"
+  ],
+  "chased": [
+    "perseguía",
+    "corriendo"
+  ],
+  "away": [
+    "lejos",
+    "fuera",
+    "por"
+  ],
+  "one": [
+    "un",
+    "único",
+    "es",
+    "uno",
+    "una",
+    "se"
+  ],
+  "asked": [
+    "preguntó",
+    "preguntaron",
+    "pidieron",
+    "pidió",
+    "pido"
+  ],
+  "if": [
+    "si",
+    "cuando"
+  ],
+  "friend": [
+    "amiga",
+    "amigo",
+    "amiguitos"
+  ],
+  "chase": [
+    "persigues"
+  ],
+  "play": [
+    "jugamos",
+    "juega",
+    "jugar"
+  ],
+  "someone": [
+    "es",
+    "alguien",
+    "fuera"
+  ],
+  "always": [
+    "siempre"
+  ],
+  "ant": [
+    "hormiga"
+  ],
+  "looked": [
+    "miró",
+    "miraron",
+    "parecía",
+    "lucía",
+    "calculó",
+    "miraba",
+    "mirada"
+  ],
+  "around": [
+    "alrededor"
+  ],
+  "said": [
+    "dijo",
+    "decir",
+    "contigo",
+    "leyó",
+    "voz",
+    "dijeron",
+    "diré",
+    "supuesto",
+    "ponte",
+    "decía",
+    "pusieran",
+    "hablar",
+    "dice"
+  ],
+  "squirrel": [
+    "ardilla"
+  ],
+  "rhinoceros": [
+    "rinoceronte"
+  ],
+  "elephant": [
+    "elefante"
+  ],
+  "stars": [
+    "estrellas"
+  ],
+  "wide": [
+    "ancho"
+  ],
+  "direction": [
+    "direcciones",
+    "dirección"
+  ],
+  "either": [
+    "tampoco"
+  ],
+  "all": [
+    "todos",
+    "todo",
+    "todas"
+  ],
+  "come": [
+    "está",
+    "salgas",
+    "ven",
+    "venido",
+    "vamos",
+    "vengas",
+    "venir",
+    "esta",
+    "entra"
+  ],
+  "back": [
+    "atrás",
+    "fondo"
+  ],
+  "sit": [
+    "siéntate"
+  ],
+  "stay": [
+    "quédate",
+    "quedamos"
+  ],
+  "right": [
+    "no",
+    "buen",
+    "adecuado",
+    "derecho",
+    "correctas",
+    "bien"
+  ],
+  "that's": [
+    "eso",
+    "ese",
+    "que"
+  ],
+  "way": [
+    "camino"
+  ],
+  "high": [
+    "alto"
+  ],
+  "yours": [
+    "tuyo"
+  ],
+  "got": [
+    "vuelve",
+    "tienes",
+    "llegó",
+    "lleva",
+    "puestas",
+    "conseguí",
+    "hace",
+    "vengas",
+    "hizo",
+    "volvieran",
+    "llegar"
+  ],
+  "nap": [
+    "siesta"
+  ],
+  "town": [
+    "ciudad"
+  ],
+  "looking": [
+    "mira",
+    "miraba",
+    "mirar",
+    "mirarlo",
+    "buscaba",
+    "mirando",
+    "mirarla"
+  ],
+  "shops": [
+    "tiendas"
+  ],
+  "bored": [
+    "aburrido"
+  ],
+  "something": [
+    "algo"
+  ],
+  "likes": [
+    "gusta"
+  ],
+  "tries": [
+    "prueba"
+  ],
+  "them": [
+    "los",
+    "ellos",
+    "les",
+    "las",
+    "le"
+  ],
+  "soccer": [
+    "fútbol"
+  ],
+  "such": [
+    "qué"
+  ],
+  "hurry": [
+    "prisa"
+  ],
+  "get": [
+    "tienen",
+    "llegar",
+    "volvieron",
+    "tuvo",
+    "será",
+    "tendría",
+    "conseguir",
+    "hacer",
+    "llegues",
+    "dar",
+    "conseguirte",
+    "tiene"
+  ],
+  "field": [
+    "campo"
+  ],
+  "wearing": [
+    "lleva"
+  ],
+  "bought": [
+    "compró",
+    "mercado",
+    "comprado"
+  ],
+  "train": [
+    "tren"
+  ],
+  "ticket": [
+    "billete"
+  ],
+  "visit": [
+    "visitar"
+  ],
+  "cousin": [
+    "prima"
+  ],
+  "arrived": [
+    "llegó",
+    "llegar",
+    "llegaron"
+  ],
+  "station": [
+    "estación"
+  ],
+  "early": [
+    "temprano"
+  ],
+  "want": [
+    "quería",
+    "queréis",
+    "quieres",
+    "quiero",
+    "quise"
+  ],
+  "miss": [
+    "perder"
+  ],
+  "screen": [
+    "pantalla"
+  ],
+  "saw": [
+    "vio",
+    "ver",
+    "observó",
+    "verla"
+  ],
+  "twenty": [
+    "veinte"
+  ],
+  "late": [
+    "tarde"
+  ],
+  "worried": [
+    "preocupó",
+    "preocupada"
+  ],
+  "waited": [
+    "esperó",
+    "esperaba",
+    "esperando",
+    "esperaron",
+    "esperado",
+    "retrasos",
+    "espera"
+  ],
+  "seated": [
+    "sentado"
+  ],
+  "backpack": [
+    "mochila",
+    "bolsa"
+  ],
+  "woman": [
+    "mujer"
+  ],
+  "seat": [
+    "asiento"
+  ],
+  "free": [
+    "libre",
+    "gratis"
+  ],
+  "began": [
+    "empezaron",
+    "empezó",
+    "inicio",
+    "comenzó"
+  ],
+  "traveling": [
+    "viajaba"
+  ],
+  "sat": [
+    "sentó"
+  ],
+  "during": [
+    "durante"
+  ],
+  "journey": [
+    "viaje"
+  ],
+  "fields": [
+    "campos"
+  ],
+  "listened": [
+    "escuchó",
+    "escuchaba"
+  ],
+  "music": [
+    "música"
+  ],
+  "thought": [
+    "pensó"
+  ],
+  "delay": [
+    "retraso"
+  ],
+  "friday": [
+    "viernes"
+  ],
+  "suitcase": [
+    "maleta"
+  ],
+  "squeaked": [
+    "chirriaba"
+  ],
+  "mouse": [
+    "ratón"
+  ],
+  "staircase": [
+    "escalera"
+  ],
+  "walked": [
+    "caminó",
+    "caminaba"
+  ],
+  "lookout": [
+    "mirador"
+  ],
+  "alhambra": [
+    "alhambra"
+  ],
+  "shone": [
+    "brillaba"
+  ],
+  "treasure": [
+    "tesoro"
+  ],
+  "against": [
+    "contra"
+  ],
+  "lost": [
+    "perdió",
+    "perdido",
+    "perdidos",
+    "perdida"
+  ],
+  "steep": [
+    "empinadas"
+  ],
+  "scented": [
+    "olían"
+  ],
+  "jasmine": [
+    "jazmines"
+  ],
+  "freshly": [
+    "recién"
+  ],
+  "ground": [
+    "molido",
+    "suelo"
+  ],
+  "bar": [
+    "bar"
+  ],
+  "waiter": [
+    "camarero",
+    "esperar"
+  ],
+  "suggested": [
+    "sugirió"
+  ],
+  "wait": [
+    "esperar",
+    "espera",
+    "espero"
+  ],
+  "entering": [
+    "entrar"
+  ],
+  "reservation": [
+    "reserva"
+  ],
+  "down": [
+    "tumbó",
+    "bajo",
+    "por"
+  ],
+  "advice": [
+    "consejo"
+  ],
+  "without": [
+    "sin"
+  ],
+  "protest": [
+    "protestar"
+  ],
+  "sleeping": [
+    "dormir",
+    "dormido",
+    "durmiendo"
+  ],
+  "shared": [
+    "compartió",
+    "compartida"
+  ],
+  "spanish": [
+    "española",
+    "español"
+  ],
+  "omelette": [
+    "tortilla"
+  ],
+  "savoring": [
+    "disfrutando"
+  ],
+  "slow": [
+    "lento"
+  ],
+  "breakfast": [
+    "desayuno"
+  ],
+  "boarded": [
+    "subir",
+    "subió"
+  ],
+  "map": [
+    "mapa"
+  ],
+  "best": [
+    "mejor"
+  ],
+  "memory": [
+    "recuerdo",
+    "memoria"
+  ],
+  "corner": [
+    "rincón",
+    "esquina"
+  ],
+  "explored": [
+    "explorado"
+  ],
+  "baked": [
+    "horneado",
+    "hornearan"
+  ],
+  "line": [
+    "cola"
+  ],
+  "bakery": [
+    "panadería"
+  ],
+  "don": [
+    "don"
+  ],
+  "knew": [
+    "conocía",
+    "sabía",
+    "reconocía"
+  ],
+  "nearly": [
+    "casi"
+  ],
+  "greetings": [
+    "saludos"
+  ],
+  "napkin": [
+    "servilleta"
+  ],
+  "shoulder": [
+    "hombro"
+  ],
+  "handed": [
+    "entregó"
+  ],
+  "slice": [
+    "trozo"
+  ],
+  "rosemary": [
+    "romero"
+  ],
+  "had": [
+    "tenía",
+    "tomó",
+    "había",
+    "tuvo",
+    "habían",
+    "tuvieron",
+    "tenían",
+    "hacemos",
+    "hizo",
+    "hace",
+    "querían",
+    "dio",
+    "haber",
+    "han",
+    "tomado",
+    "quedaba",
+    "como",
+    "hacía",
+    "presentado",
+    "puesto"
+  ],
+  "exams": [
+    "exámenes"
+  ],
+  "week": [
+    "semana"
+  ],
+  "did": [
+    "sí",
+    "hacer",
+    "conseguir",
+    "hizo",
+    "hicimos",
+    "hace",
+    "dos",
+    "cumplir",
+    "salió",
+    "puerta"
+  ],
+  "sleep": [
+    "dormir",
+    "dormirse",
+    "dormí"
+  ],
+  "alarms": [
+    "despertadores"
+  ],
+  "paid": [
+    "pagó",
+    "pagado"
+  ],
+  "bills": [
+    "billetes"
+  ],
+  "jacket": [
+    "chaqueta"
+  ],
+  "pocket": [
+    "bolsillo"
+  ],
+  "crossed": [
+    "cruzó"
+  ],
+  "gentle": [
+    "ligera",
+    "suave"
+  ],
+  "drizzle": [
+    "llovizna"
+  ],
+  "yeast": [
+    "levadura"
+  ],
+  "plan": [
+    "pensando",
+    "plan"
+  ],
+  "enough": [
+    "suficiente"
+  ],
+  "gardens": [
+    "jardines"
+  ],
+  "vale": [
+    "valle"
+  ],
+  "autumn": [
+    "otoño"
+  ],
+  "bonfires": [
+    "hogueras"
+  ],
+  "smoke": [
+    "humo"
+  ],
+  "trail": [
+    "sendero"
+  ],
+  "pleasant": [
+    "agradable"
+  ],
+  "grey": [
+    "gris",
+    "grises"
+  ],
+  "song": [
+    "canción"
+  ],
+  "seasons": [
+    "estaciones"
+  ],
+  "fires": [
+    "hogueras"
+  ],
+  "fall": [
+    "otoño"
+  ],
+  "fifteen": [
+    "quince"
+  ],
+  "heard": [
+    "escuchó",
+    "oyó",
+    "ver",
+    "oído",
+    "oyeron"
+  ],
+  "important": [
+    "importante"
+  ],
+  "tried": [
+    "intentó",
+    "intentaron"
+  ],
+  "times": [
+    "veces"
+  ],
+  "ended": [
+    "terminó"
+  ],
+  "complicated": [
+    "complicada"
+  ],
+  "password": [
+    "contraseña"
+  ],
+  "patiently": [
+    "pacientemente"
+  ],
+  "elevator": [
+    "ascensor"
+  ],
+  "empty": [
+    "vacía",
+    "vacío"
+  ],
+  "mug": [
+    "taza"
+  ],
+  "showed": [
+    "mostró"
+  ],
+  "use": [
+    "usar"
+  ],
+  "card": [
+    "tarjeta"
+  ],
+  "pressing": [
+    "pulsar"
+  ],
+  "button": [
+    "pulsar",
+    "botón"
+  ],
+  "ask": [
+    "pedir",
+    "preguntarle",
+    "pediría",
+    "pido",
+    "preguntó"
+  ],
+  "microwave": [
+    "microondas"
+  ],
+  "mixes": [
+    "mezcla"
+  ],
+  "absurd": [
+    "absurdas"
+  ],
+  "instructions": [
+    "instrucciones"
+  ],
+  "english": [
+    "inglés"
+  ],
+  "took": [
+    "tomó",
+    "sacó",
+    "durante",
+    "leyó",
+    "tomé"
+  ],
+  "notes": [
+    "notas"
+  ],
+  "midday": [
+    "mediodía"
+  ],
+  "already": [
+    "ya"
+  ],
+  "thanked": [
+    "agradecido"
+  ],
+  "team": [
+    "equipo"
+  ],
+  "sent": [
+    "envió",
+    "enviaba"
+  ],
+  "brief": [
+    "breve"
+  ],
+  "email": [
+    "envió",
+    "un",
+    "correo",
+    "enviaba"
+  ],
+  "modest": [
+    "modestas"
+  ],
+  "monthly": [
+    "mensuales"
+  ],
+  "goals": [
+    "metas"
+  ],
+  "promised": [
+    "prometió"
+  ],
+  "reply": [
+    "responder",
+    "respuesta"
+  ],
+  "closing": [
+    "metas",
+    "cerrar",
+    "cierre",
+    "cierra"
+  ],
+  "still": [
+    "todavía",
+    "calma",
+    "sigue",
+    "seguía"
+  ],
+  "recognize": [
+    "reconocía",
+    "sabía"
+  ],
+  "professional": [
+    "profesionales",
+    "profesional"
+  ],
+  "mailing": [
+    "envió",
+    "correo"
+  ],
+  "lists": [
+    "listas"
+  ],
+  "needed": [
+    "necesitaba"
+  ],
+  "study": [
+    "estudiar"
+  ],
+  "exam": [
+    "examen"
+  ],
+  "noise": [
+    "ruido"
+  ],
+  "phone": [
+    "teléfono",
+    "llamar"
+  ],
+  "library": [
+    "biblioteca"
+  ],
+  "haven": [
+    "refugio"
+  ],
+  "silence": [
+    "silencio"
+  ],
+  "found": [
+    "encontró",
+    "encontrado"
+  ],
+  "books": [
+    "sacó",
+    "libros"
+  ],
+  "hour": [
+    "hora",
+    "minuto"
+  ],
+  "older": [
+    "mayor",
+    "de"
+  ],
+  "dropped": [
+    "dejó",
+    "caer"
+  ],
+  "papers": [
+    "papeles"
+  ],
+  "helped": [
+    "ayudó"
+  ],
+  "pick": [
+    "recogerlos"
+  ],
+  "smiled": [
+    "sonrió"
+  ],
+  "told": [
+    "dijo",
+    "contó",
+    "dicho"
+  ],
+  "been": [
+    "había",
+    "sido",
+    "durante",
+    "ha",
+    "pasado"
+  ],
+  "history": [
+    "historia"
+  ],
+  "teacher": [
+    "profesor"
+  ],
+  "thirty": [
+    "treinta"
+  ],
+  "years": [
+    "años"
+  ],
+  "leaving": [
+    "irse",
+    "salirse",
+    "salir"
+  ],
+  "recommended": [
+    "recomendó"
+  ],
+  "fascinating": [
+    "fascinante"
+  ],
+  "ancient": [
+    "antiguos"
+  ],
+  "travels": [
+    "viajes"
+  ],
+  "went": [
+    "casa",
+    "con",
+    "pasó",
+    "empezó",
+    "jugar",
+    "paso",
+    "di",
+    "hechos",
+    "vivía",
+    "salía",
+    "hicimos"
+  ],
+  "finished": [
+    "terminados",
+    "para",
+    "fin",
+    "terminó"
+  ],
+  "intriguing": [
+    "intrigante"
+  ],
+  "rabbit": [
+    "conejo"
+  ],
+  "snail": [
+    "caracol",
+    "caracoles"
+  ],
+  "can't": [
+    "sabes",
+    "suelo",
+    "poder"
+  ],
+  "know": [
+    "sabes",
+    "supo",
+    "sabe",
+    "sabía",
+    "entendido",
+    "sintió"
+  ],
+  "how": [
+    "lo",
+    "cómo",
+    "los"
+  ],
+  "will": [
+    "deja"
+  ],
+  "prepared": [
+    "preparó",
+    "preparadas"
+  ],
+  "hundred": [
+    "cien"
+  ],
+  "bits": [
+    "trozos"
+  ],
+  "wrote": [
+    "escribió",
+    "escribía"
+  ],
+  "same": [
+    "mismo",
+    "misma"
+  ],
+  "message": [
+    "mensaje"
+  ],
+  "comes": [
+    "entre",
+    "venga",
+    "llega",
+    "voy",
+    "salga"
+  ],
+  "must": [
+    "debe",
+    "tiene",
+    "debes"
+  ],
+  "say": [
+    "dijo",
+    "decir",
+    "dicho"
+  ],
+  "hide": [
+    "escondieran"
+  ],
+  "bushes": [
+    "arbustos"
+  ],
+  "pass": [
+    "iban",
+    "pasar"
+  ],
+  "race": [
+    "carrera"
+  ],
+  "win": [
+    "ganar"
+  ],
+  "snails": [
+    "caracoles",
+    "caracol"
+  ],
+  "lined": [
+    "fila"
+  ],
+  "track": [
+    "pista"
+  ],
+  "each": [
+    "cada"
+  ],
+  "passed": [
+    "pasara",
+    "pasado",
+    "prueba"
+  ],
+  "shout": [
+    "gritara",
+    "gritarle"
+  ],
+  "called": [
+    "gritaba",
+    "llamó"
+  ],
+  "hidden": [
+    "escondidos",
+    "escondida"
+  ],
+  "answered": [
+    "respondía",
+    "respondió"
+  ],
+  "finally": [
+    "finalmente"
+  ],
+  "tired": [
+    "cansado",
+    "cansada"
+  ],
+  "lay": [
+    "estaba",
+    "tumbó",
+    "estoy"
+  ],
+  "saying": [
+    "dijo"
+  ],
+  "won": [
+    "ganado",
+    "ganó"
+  ],
+  "cleverness": [
+    "astucia"
+  ],
+  "ago": [
+    "hace"
+  ],
+  "group": [
+    "grupo"
+  ],
+  "horned": [
+    "cuernos"
+  ],
+  "party": [
+    "fiesta",
+    "parte"
+  ],
+  "mountains": [
+    "montañas"
+  ],
+  "only": [
+    "solo"
+  ],
+  "invited": [
+    "invitaron"
+  ],
+  "horns": [
+    "cuernos"
+  ],
+  "else": [
+    "más"
+  ],
+  "idea": [
+    "idea"
+  ],
+  "stick": [
+    "pegaría"
+  ],
+  "head": [
+    "cabeza"
+  ],
+  "wax": [
+    "cera"
+  ],
+  "felt": [
+    "sintió",
+    "sentía",
+    "pareció"
+  ],
+  "clever": [
+    "listo"
+  ],
+  "allowed": [
+    "dejaron"
+  ],
+  "problem": [
+    "problema"
+  ],
+  "place": [
+    "dejaron",
+    "lugar",
+    "figura"
+  ],
+  "started": [
+    "empezó",
+    "comenzó"
+  ],
+  "heating": [
+    "calentarse"
+  ],
+  "melt": [
+    "derretirse"
+  ],
+  "fell": [
+    "cayeron",
+    "cayó",
+    "bajo",
+    "volé"
+  ],
+  "shocked": [
+    "atónitos"
+  ],
+  "who's": [
+    "quién",
+    "que"
+  ],
+  "king": [
+    "rey"
+  ],
+  "commanded": [
+    "ordenó"
+  ],
+  "grab": [
+    "agarrad",
+    "agarraron"
+  ],
+  "throw": [
+    "tiradlo",
+    "tiraron"
+  ],
+  "earth": [
+    "tierra"
+  ],
+  "grabbed": [
+    "agarrad",
+    "agarraron",
+    "cogí"
+  ],
+  "threw": [
+    "tiradlo",
+    "tiraron"
+  ],
+  "poor": [
+    "pobre"
+  ],
+  "landed": [
+    "aterrizó"
+  ],
+  "nose": [
+    "nariz",
+    "hocico"
+  ],
+  "snout": [
+    "hocico"
+  ],
+  "surprised": [
+    "sorprendas",
+    "sorprendió"
+  ],
+  "pig's": [
+    "cerdo"
+  ],
+  "flat": [
+    "plano"
+  ],
+  "since": [
+    "desde"
+  ],
+  "yes": [
+    "sí"
+  ],
+  "hit": [
+    "marcaba",
+    "pegada"
+  ],
+  "fun": [
+    "divertido"
+  ],
+  "wall": [
+    "muro",
+    "pared"
+  ],
+  "jumped": [
+    "saltó"
+  ],
+  "soon": [
+    "pronto",
+    "luego",
+    "próximamente"
+  ],
+  "walking": [
+    "caminaba"
+  ],
+  "met": [
+    "encontró"
+  ],
+  "resting": [
+    "descansaba"
+  ],
+  "winter": [
+    "invierno"
+  ],
+  "meeting": [
+    "encuentro",
+    "reunión",
+    "quedó",
+    "junto"
+  ],
+  "sudden": [
+    "repentino"
+  ],
+  "fear": [
+    "miedo"
+  ],
+  "low": [
+    "bajo"
+  ],
+  "rumble": [
+    "ruido"
+  ],
+  "stomach": [
+    "estómago",
+    "hambre"
+  ],
+  "tree": [
+    "árbol"
+  ],
+  "waiting": [
+    "esperando",
+    "esperar",
+    "esperaban"
+  ],
+  "seemed": [
+    "parecía",
+    "miraba",
+    "parecían"
+  ],
+  "woke": [
+    "despertarse",
+    "despertaron"
+  ],
+  "dozed": [
+    "adormeció"
+  ],
+  "fast": [
+    "profundamente",
+    "rápido"
+  ],
+  "crashed": [
+    "cayó"
+  ],
+  "both": [
+    "ambos"
+  ],
+  "confused": [
+    "confundidos",
+    "confundido"
+  ],
+  "frightened": [
+    "asustados"
+  ],
+  "forgot": [
+    "olvidó"
+  ],
+  "ran": [
+    "corrió",
+    "hizo",
+    "escaleras"
+  ],
+  "changed": [
+    "cambiado"
+  ],
+  "planned": [
+    "planeado"
+  ],
+  "september": [
+    "septiembre"
+  ],
+  "cádiz": [
+    "cádiz"
+  ],
+  "lying": [
+    "tumbarse"
+  ],
+  "swimming": [
+    "nadar"
+  ],
+  "hostel": [
+    "hostal"
+  ],
+  "owner": [
+    "dueña",
+    "dueño"
+  ],
+  "sixty": [
+    "sesenta"
+  ],
+  "gave": [
+    "dio"
+  ],
+  "keys": [
+    "llaves"
+  ],
+  "wished": [
+    "deseó"
+  ],
+  "dawned": [
+    "amaneció"
+  ],
+  "cloudy": [
+    "nublado"
+  ],
+  "blowing": [
+    "soplaba"
+  ],
+  "rain": [
+    "llover",
+    "lluvia"
+  ],
+  "take": [
+    "leyó",
+    "tomamos",
+    "pidió",
+    "llevara"
+  ],
+  "shelter": [
+    "refugiarse"
+  ],
+  "promenade": [
+    "paseo"
+  ],
+  "elderly": [
+    "anciano",
+    "mayor"
+  ],
+  "local": [
+    "local"
+  ],
+  "talking": [
+    "hablar",
+    "dijo"
+  ],
+  "beach": [
+    "playa"
+  ],
+  "birds": [
+    "pájaros"
+  ],
+  "cove": [
+    "cala"
+  ],
+  "b": [
+    "b"
+  ],
+  "seem": [
+    "miraron",
+    "parecía"
+  ],
+  "stop": [
+    "parar",
+    "deja"
+  ],
+  "could": [
+    "podríamos",
+    "pudo",
+    "podía",
+    "pudiera",
+    "cerraba",
+    "podido"
+  ],
+  "try": [
+    "probar"
+  ],
+  "drew": [
+    "dibujó"
+  ],
+  "narrow": [
+    "estrecho"
+  ],
+  "slippery": [
+    "resbaladizo"
+  ],
+  "rocks": [
+    "rocas"
+  ],
+  "keep": [
+    "quedaba",
+    "seguir",
+    "siguieron",
+    "seguirle"
+  ],
+  "falling": [
+    "caerse"
+  ],
+  "landscape": [
+    "paisaje"
+  ],
+  "stunning": [
+    "impresionante"
+  ],
+  "reached": [
+    "llegaron",
+    "paso",
+    "llegó",
+    "llegar"
+  ],
+  "stopped": [
+    "dejó",
+    "detuvo"
+  ],
+  "raining": [
+    "llover"
+  ],
+  "broke": [
+    "dejó",
+    "paso"
+  ],
+  "clouds": [
+    "nubes"
+  ],
+  "turquoise": [
+    "turquesa"
+  ],
+  "formed": [
+    "formaban"
+  ],
+  "natural": [
+    "natural"
+  ],
+  "pool": [
+    "piscina"
+  ],
+  "nodded": [
+    "asintió",
+    "asintieron"
+  ],
+  "failed": [
+    "fracasado"
+  ],
+  "gleamed": [
+    "brillaba"
+  ],
+  "loaves": [
+    "barras"
+  ],
+  "ordered": [
+    "pidió",
+    "dictó",
+    "ordenó"
+  ],
+  "coffees": [
+    "cafés"
+  ],
+  "milk": [
+    "leche"
+  ],
+  "tray": [
+    "bandeja"
+  ],
+  "mini": [
+    "mini"
+  ],
+  "croissants": [
+    "cruasanes"
+  ],
+  "studio": [
+    "estudio"
+  ],
+  "counter": [
+    "mostrador"
+  ],
+  "waitress": [
+    "camarera"
+  ],
+  "came": [
+    "salió",
+    "venido",
+    "venir",
+    "esta",
+    "llegaron"
+  ],
+  "thinking": [
+    "pensando",
+    "supuesto",
+    "pienso",
+    "pensarlo"
+  ],
+  "receipt": [
+    "recibo"
+  ],
+  "among": [
+    "entre"
+  ],
+  "napkins": [
+    "servilletas"
+  ],
+  "put": [
+    "pusieran"
+  ],
+  "machine": [
+    "máquina"
+  ],
+  "pale": [
+    "pálida"
+  ],
+  "hesitated": [
+    "dudó"
+  ],
+  "between": [
+    "entre"
+  ],
+  "demanding": [
+    "exigir"
+  ],
+  "another": [
+    "otra",
+    "otro"
+  ],
+  "mistake": [
+    "equivocación",
+    "error",
+    "equivoca"
+  ],
+  "ours": [
+    "nuestra"
+  ],
+  "accepted": [
+    "aceptó"
+  ],
+  "condition": [
+    "condición"
+  ],
+  "customer": [
+    "cliente"
+  ],
+  "embarrass": [
+    "confundido",
+    "avergonzarían"
+  ],
+  "front": [
+    "frente"
+  ],
+  "ten": [
+    "diez"
+  ],
+  "later": [
+    "después"
+  ],
+  "almost": [
+    "casi"
+  ],
+  "sofia": [
+    "sofia"
+  ],
+  "office": [
+    "oficina",
+    "despacho"
+  ],
+  "hand": [
+    "mano"
+  ],
+  "doubt": [
+    "duda"
+  ],
+  "complaint": [
+    "reclamación"
+  ],
+  "letter": [
+    "carta"
+  ],
+  "sounding": [
+    "sonar"
+  ],
+  "aggressive": [
+    "agresiva"
+  ],
+  "boss": [
+    "jefe"
+  ],
+  "mr": [
+    "señor"
+  ],
+  "case": [
+    "caso"
+  ],
+  "client": [
+    "cliente"
+  ],
+  "weeks": [
+    "semanas"
+  ],
+  "order": [
+    "pedido",
+    "pusieron"
+  ],
+  "complete": [
+    "completo"
+  ],
+  "advance": [
+    "adelantado"
+  ],
+  "material": [
+    "material"
+  ],
+  "missing": [
+    "faltaban"
+  ],
+  "opened": [
+    "abrió",
+    "abría"
+  ],
+  "processor": [
+    "procesador"
+  ],
+  "dear": [
+    "estimado"
+  ],
+  "regret": [
+    "lamentamos"
+  ],
+  "inform": [
+    "informarle"
+  ],
+  "deleted": [
+    "borró"
+  ],
+  "colleague": [
+    "compañera"
+  ],
+  "isn't": [
+    "es",
+    "fue",
+    "durante",
+    "estaba",
+    "era",
+    "hubo"
+  ],
+  "acknowledging": [
+    "reconocer"
+  ],
+  "proposing": [
+    "proponer"
+  ],
+  "solution": [
+    "solución"
+  ],
+  "seeming": [
+    "parecer"
+  ],
+  "weak": [
+    "débil"
+  ],
+  "using": [
+    "usar"
+  ],
+  "conditional": [
+    "condicional"
+  ],
+  "appreciate": [
+    "agradeceríamos"
+  ],
+  "accept": [
+    "aceptara"
+  ],
+  "discount": [
+    "descuento"
+  ],
+  "sounded": [
+    "sonaba"
+  ],
+  "respectful": [
+    "respetuoso"
+  ],
+  "submissive": [
+    "sumiso"
+  ],
+  "wanted": [
+    "quería",
+    "querían",
+    "quisiera",
+    "deseaba"
+  ],
+  "firmer": [
+    "firme"
+  ],
+  "give": [
+    "regalar"
+  ],
+  "discounts": [
+    "descuentos"
+  ],
+  "warehouse": [
+    "almacén"
+  ],
+  "adjusted": [
+    "ajustó"
+  ],
+  "tone": [
+    "tono"
+  ],
+  "explained": [
+    "explicó"
+  ],
+  "offered": [
+    "ofreció",
+    "propuso"
+  ],
+  "apologies": [
+    "disculpas"
+  ],
+  "overdoing": [
+    "exagerar"
+  ],
+  "proposed": [
+    "propuso"
+  ],
+  "review": [
+    "revisar",
+    "revisión"
+  ],
+  "internal": [
+    "interno"
+  ],
+  "process": [
+    "proceso"
+  ],
+  "firm": [
+    "firmes"
+  ],
+  "knows": [
+    "sabe"
+  ],
+  "hadn't": [
+    "había",
+    "hubiera"
+  ],
+  "simply": [
+    "simplemente"
+  ],
+  "words": [
+    "palabras"
+  ],
+  "courtesy": [
+    "cortesía"
+  ],
+  "than": [
+    "que"
+  ],
+  "pressure": [
+    "presión"
+  ],
+  "placed": [
+    "colocó"
+  ],
+  "herself": [
+    "se"
+  ],
+  "end": [
+    "final",
+    "lados"
+  ],
+  "sighed": [
+    "suspiró"
+  ],
+  "bank": [
+    "banco"
+  ],
+  "teller": [
+    "cajera"
+  ],
+  "lady": [
+    "señora"
+  ],
+  "arguing": [
+    "discutía",
+    "discutían"
+  ],
+  "pension": [
+    "pensión"
+  ],
+  "change": [
+    "cambio",
+    "cambiar"
+  ],
+  "grew": [
+    "creció"
+  ],
+  "jammed": [
+    "atascó"
+  ],
+  "receptionist": [
+    "recepcionista"
+  ],
+  "restart": [
+    "reiniciarla"
+  ],
+  "watch": [
+    "miró",
+    "reloj"
+  ],
+  "calculated": [
+    "calculó"
+  ],
+  "doctor's": [
+    "médico"
+  ],
+  "appointment": [
+    "cita"
+  ],
+  "murmured": [
+    "murmuró"
+  ],
+  "commented": [
+    "comentó"
+  ],
+  "earlier": [
+    "antes"
+  ],
+  "lines": [
+    "colas"
+  ],
+  "doctor": [
+    "médico"
+  ],
+  "indicated": [
+    "indicaba"
+  ],
+  "battery": [
+    "batería"
+  ],
+  "young": [
+    "joven"
+  ],
+  "headphones": [
+    "auriculares"
+  ],
+  "staff": [
+    "personal"
+  ],
+  "several": [
+    "varias",
+    "varios"
+  ],
+  "people": [
+    "personas"
+  ],
+  "leave": [
+    "iba",
+    "salirse"
+  ],
+  "dial": [
+    "marcó"
+  ],
+  "mobile": [
+    "móvil"
+  ],
+  "speaking": [
+    "hablar",
+    "dijo"
+  ],
+  "worry": [
+    "preocupes"
+  ],
+  "money": [
+    "dinero"
+  ],
+  "calm": [
+    "tranquila",
+    "calma"
+  ],
+  "voice": [
+    "voz"
+  ],
+  "throat": [
+    "garganta"
+  ],
+  "hung": [
+    "colgó"
+  ],
+  "spot": [
+    "sintió",
+    "lugar",
+    "sitio"
+  ],
+  "reach": [
+    "llegar",
+    "llegues",
+    "llego"
+  ],
+  "fair": [
+    "feria"
+  ],
+  "roasted": [
+    "asados"
+  ],
+  "peppers": [
+    "pimientos"
+  ],
+  "mingled": [
+    "mezclaba"
+  ],
+  "visitors": [
+    "visitantes"
+  ],
+  "voices": [
+    "voces"
+  ],
+  "essay": [
+    "buscaba",
+    "ensayo"
+  ],
+  "bookseller": [
+    "librero"
+  ],
+  "accompanied": [
+    "acompañó"
+  ],
+  "nearby": [
+    "cercana"
+  ],
+  "tent": [
+    "carpa"
+  ],
+  "recommend": [
+    "recomendarle"
+  ],
+  "titles": [
+    "títulos"
+  ],
+  "novel": [
+    "novela"
+  ],
+  "protagonist": [
+    "protagonista"
+  ],
+  "collects": [
+    "colecciona"
+  ],
+  "posters": [
+    "carteles"
+  ],
+  "author": [
+    "autora",
+    "escribía",
+    "escribió"
+  ],
+  "writing": [
+    "escribía",
+    "escribir"
+  ],
+  "dedications": [
+    "dedicatorias"
+  ],
+  "confessed": [
+    "confesó"
+  ],
+  "pacing": [
+    "ritmo"
+  ],
+  "dedication": [
+    "dedicatoria"
+  ],
+  "reusable": [
+    "reutilizable"
+  ],
+  "encounter": [
+    "encuentro"
+  ],
+  "signed": [
+    "firmada"
+  ],
+  "chapter": [
+    "capítulo"
+  ],
+  "checking": [
+    "mirar"
+  ],
+  "nine": [
+    "nueve"
+  ],
+  "pharmacy": [
+    "farmacia"
+  ],
+  "conditioning": [
+    "acondicionado"
+  ],
+  "fights": [
+    "pelea"
+  ],
+  "heat": [
+    "calor"
+  ],
+  "opens": [
+    "abre"
+  ],
+  "watches": [
+    "mira"
+  ],
+  "ahead": [
+    "delante"
+  ],
+  "prices": [
+    "precios"
+  ],
+  "endless": [
+    "infinita",
+    "interminables"
+  ],
+  "nasal": [
+    "nasal"
+  ],
+  "spray": [
+    "spray"
+  ],
+  "city": [
+    "ciudad"
+  ],
+  "dust": [
+    "polvo"
+  ],
+  "dries": [
+    "seca"
+  ],
+  "trip": [
+    "viaje"
+  ],
+  "córdoba": [
+    "córdoba"
+  ],
+  "speakerphone": [
+    "altavoz"
+  ],
+  "village": [
+    "pueblo"
+  ],
+  "bring": [
+    "trae"
+  ],
+  "fruit": [
+    "fruta"
+  ],
+  "love": [
+    "nada"
+  ],
+  "granddaughter": [
+    "nieta"
+  ],
+  "does": [
+    "hace"
+  ],
+  "promises": [
+    "promete"
+  ],
+  "lowers": [
+    "baja"
+  ],
+  "volume": [
+    "volumen"
+  ],
+  "laughs": [
+    "ríe"
+  ],
+  "ear": [
+    "oído",
+    "oreja"
+  ],
+  "drink": [
+    "beba"
+  ],
+  "stranger": [
+    "desconocida"
+  ],
+  "queue": [
+    "cola"
+  ],
+  "moves": [
+    "avanza",
+    "paso"
+  ],
+  "step": [
+    "paso"
+  ],
+  "turn": [
+    "turno"
+  ],
+  "tells": [
+    "dice"
+  ],
+  "mum": [
+    "madre",
+    "mamá"
+  ],
+  "save": [
+    "guarda",
+    "para"
+  ],
+  "shade": [
+    "sombra"
+  ],
+  "just": [
+    "justo",
+    "solo"
+  ],
+  "should": [
+    "debía",
+    "debería",
+    "deberías"
+  ],
+  "eagle": [
+    "águila"
+  ],
+  "crown": [
+    "corona"
+  ],
+  "sounds": [
+    "suena"
+  ],
+  "sad": [
+    "triste"
+  ],
+  "ostrich": [
+    "avestruz"
+  ],
+  "largest": [
+    "grande",
+    "grandes"
+  ],
+  "think": [
+    "pienso",
+    "pensarlo"
+  ],
+  "peacock": [
+    "pavo"
+  ],
+  "proud": [
+    "orgulloso"
+  ],
+  "owl": [
+    "búho"
+  ],
+  "any": [
+    "cualquier"
+  ],
+  "shouted": [
+    "gritaron"
+  ],
+  "highest": [
+    "alto"
+  ],
+  "flew": [
+    "volaron",
+    "voló",
+    "elevó",
+    "volar",
+    "volando"
+  ],
+  "goose": [
+    "ganso"
+  ],
+  "straight": [
+    "directo"
+  ],
+  "world": [
+    "mundo"
+  ],
+  "above": [
+    "encima"
+  ],
+  "vulture": [
+    "buitre"
+  ],
+  "stopping": [
+    "parar"
+  ],
+  "toward": [
+    "hacia"
+  ],
+  "tiny": [
+    "diminuta",
+    "diminuto",
+    "pequeño"
+  ],
+  "smallest": [
+    "pequeño",
+    "diminuto"
+  ],
+  "held": [
+    "agarrado"
+  ],
+  "great": [
+    "grandes"
+  ],
+  "wing": [
+    "ala"
+  ],
+  "feathers": [
+    "plumas"
+  ],
+  "beat": [
+    "ganarme"
+  ],
+  "higher": [
+    "alto"
+  ],
+  "cried": [
+    "gritó"
+  ],
+  "furious": [
+    "furiosos"
+  ],
+  "ready": [
+    "listos"
+  ],
+  "pluck": [
+    "arrancarle"
+  ],
+  "quick": [
+    "veloz"
+  ],
+  "snake": [
+    "serpiente"
+  ],
+  "hole": [
+    "agujero"
+  ],
+  "guard": [
+    "vigilar"
+  ],
+  "catch": [
+    "atraparlo"
+  ],
+  "hunts": [
+    "caza"
+  ],
+  "sleeps": [
+    "duerme"
+  ],
+  "sight": [
+    "vista"
+  ],
+  "wound": [
+    "herida"
+  ],
+  "leg": [
+    "pierna"
+  ],
+  "stand": [
+    "pie",
+    "ponerse",
+    "ponte",
+    "para",
+    "pasaron"
+  ],
+  "lived": [
+    "vivía",
+    "pueblo",
+    "vivían"
+  ],
+  "wife": [
+    "mujer"
+  ],
+  "couple": [
+    "pareja"
+  ],
+  "sons": [
+    "hijos",
+    "hija"
+  ],
+  "daughter": [
+    "hijos",
+    "hija"
+  ],
+  "daughter's": [
+    "hijos",
+    "hija"
+  ],
+  "duty": [
+    "deber"
+  ],
+  "care": [
+    "cuidar"
+  ],
+  "land": [
+    "tierra",
+    "terreno"
+  ],
+  "grazed": [
+    "pastoreaban"
+  ],
+  "liked": [
+    "gustaron",
+    "gustaba"
+  ],
+  "respected": [
+    "respetaban"
+  ],
+  "parents": [
+    "padres"
+  ],
+  "husband": [
+    "marido",
+    "hombre"
+  ],
+  "set": [
+    "pusieron"
+  ],
+  "difficult": [
+    "difícil"
+  ],
+  "task": [
+    "tarea"
+  ],
+  "find": [
+    "encontrar"
+  ],
+  "anyone": [
+    "cualquiera"
+  ],
+  "marry": [
+    "casarse"
+  ],
+  "herb": [
+    "hierba"
+  ],
+  "lake": [
+    "lago"
+  ],
+  "heal": [
+    "curaría",
+    "curar"
+  ],
+  "father's": [
+    "padre"
+  ],
+  "filled": [
+    "lleno"
+  ],
+  "dangerous": [
+    "peligrosos"
+  ],
+  "spirits": [
+    "espíritus"
+  ],
+  "men": [
+    "hombres"
+  ],
+  "returned": [
+    "volvieron",
+    "volvía",
+    "volvió"
+  ],
+  "return": [
+    "volvieron",
+    "volviera"
+  ],
+  "even": [
+    "siquiera"
+  ],
+  "brothers": [
+    "hermanos"
+  ],
+  "fetch": [
+    "buscar"
+  ],
+  "succeed": [
+    "conseguir"
+  ],
+  "made": [
+    "mía",
+    "fue",
+    "hechos",
+    "hizo",
+    "era",
+    "fuera",
+    "hace",
+    "tenía"
+  ],
+  "mind": [
+    "molestaba"
+  ],
+  "carrying": [
+    "llevaba",
+    "llevar"
+  ],
+  "wood": [
+    "leña",
+    "madera"
+  ],
+  "carry": [
+    "llevaba",
+    "llevar"
+  ],
+  "spirit": [
+    "espíritus"
+  ],
+  "shore": [
+    "orilla"
+  ],
+  "drinking": [
+    "bebiendo"
+  ],
+  "dancing": [
+    "bailando"
+  ],
+  "watched": [
+    "vio",
+    "observó"
+  ],
+  "swam": [
+    "nadaba"
+  ],
+  "waves": [
+    "olas"
+  ],
+  "awake": [
+    "despiertos"
+  ],
+  "sang": [
+    "cantó"
+  ],
+  "taught": [
+    "enseñado"
+  ],
+  "treating": [
+    "tratarle"
+  ],
+  "entire": [
+    "todo"
+  ],
+  "danced": [
+    "bailó"
+  ],
+  "praised": [
+    "elogió"
+  ],
+  "cunning": [
+    "astuta"
+  ],
+  "vain": [
+    "vanidoso"
+  ],
+  "pair": [
+    "par"
+  ],
+  "iron": [
+    "hierro"
+  ],
+  "hare's": [
+    "liebre"
+  ],
+  "mine": [
+    "mío"
+  ],
+  "others": [
+    "demás"
+  ],
+  "excited": [
+    "entusiasmado"
+  ],
+  "agreed": [
+    "quedaron"
+  ],
+  "following": [
+    "siguiente",
+    "fue"
+  ],
+  "excuse": [
+    "perdona"
+  ],
+  "buy": [
+    "mercado",
+    "comprar"
+  ],
+  "calmed": [
+    "calmó"
+  ],
+  "last": [
+    "últimos",
+    "última"
+  ],
+  "led": [
+    "llevó",
+    "parte",
+    "lideré",
+    "salió"
+  ],
+  "lit": [
+    "encendido",
+    "fuego"
+  ],
+  "huge": [
+    "enorme"
+  ],
+  "forming": [
+    "formarse"
+  ],
+  "elephant's": [
+    "elefante"
+  ],
+  "hooves": [
+    "pezuñas"
+  ],
+  "burn": [
+    "quemarse"
+  ],
+  "pain": [
+    "dolor"
+  ],
+  "move": [
+    "movió",
+    "movía"
+  ],
+  "increased": [
+    "aumentaba",
+    "aumentó"
+  ],
+  "crying": [
+    "llorar",
+    "lágrimas"
+  ],
+  "ugly": [
+    "feos"
+  ],
+  "quietened": [
+    "calló"
+  ],
+  "tears": [
+    "lágrimas"
+  ],
+  "rolled": [
+    "rodaban"
+  ],
+  "face": [
+    "cara"
+  ],
+  "laughed": [
+    "reía"
+  ],
+  "burned": [
+    "quemado"
+  ],
+  "roaring": [
+    "rugiendo"
+  ],
+  "whispered": [
+    "susurró"
+  ],
+  "having": [
+    "has",
+    "tener",
+    "tenerlo",
+    "haber"
+  ],
+  "most": [
+    "cerca",
+    "más"
+  ],
+  "months": [
+    "meses"
+  ],
+  "burnt": [
+    "quemadas"
+  ],
+  "managed": [
+    "consiguió"
+  ],
+  "limping": [
+    "cojeaba"
+  ],
+  "limped": [
+    "cojeando"
+  ],
+  "limps": [
+    "cojeando"
+  ],
+  "building's": [
+    "edificio"
+  ],
+  "broken": [
+    "averiado"
+  ],
+  "stuck": [
+    "pegado"
+  ],
+  "lobby": [
+    "lobby"
+  ],
+  "repaired": [
+    "reparado"
+  ],
+  "handwriting": [
+    "letra"
+  ],
+  "humid": [
+    "húmedo"
+  ],
+  "thursday": [
+    "jueves"
+  ],
+  "evening": [
+    "tarde"
+  ],
+  "november": [
+    "noviembre"
+  ],
+  "sixth": [
+    "sexto"
+  ],
+  "climbing": [
+    "subía",
+    "subiendo"
+  ],
+  "stairs": [
+    "escaleras"
+  ],
+  "landing": [
+    "descansillo",
+    "rellano"
+  ],
+  "fourth": [
+    "cuarto"
+  ],
+  "returning": [
+    "regresaba"
+  ],
+  "envelope": [
+    "sobre"
+  ],
+  "neither": [
+    "ninguno"
+  ],
+  "pointing": [
+    "señalando"
+  ],
+  "trouble": [
+    "molestia"
+  ],
+  "continued": [
+    "siguieron",
+    "seguirle"
+  ],
+  "pace": [
+    "ritmo"
+  ],
+  "flight": [
+    "tramo",
+    "vuelo"
+  ],
+  "retired": [
+    "jubilarme"
+  ],
+  "printing": [
+    "imprenta"
+  ],
+  "press": [
+    "imprenta"
+  ],
+  "i've": [
+    "una"
+  ],
+  "forty": [
+    "cuarenta"
+  ],
+  "described": [
+    "describía"
+  ],
+  "aires": [
+    "aires"
+  ],
+  "seventies": [
+    "setenta"
+  ],
+  "precision": [
+    "precisión"
+  ],
+  "those": [
+    "esos"
+  ],
+  "containers": [
+    "contenedores"
+  ],
+  "street": [
+    "calle"
+  ],
+  "human": [
+    "humano"
+  ],
+  "wish": [
+    "dijo"
+  ],
+  "discovered": [
+    "descubrir"
+  ],
+  "opinions": [
+    "opiniones"
+  ],
+  "apartment": [
+    "departamento"
+  ],
+  "goodbye": [
+    "despedida"
+  ],
+  "fixed": [
+    "arregla",
+    "arreglarse",
+    "arreglaron"
+  ],
+  "downstairs": [
+    "abajo"
+  ],
+  "hope": [
+    "ojalá"
+  ],
+  "climbed": [
+    "subía",
+    "subieron"
+  ],
+  "flights": [
+    "tramos"
+  ],
+  "remember": [
+    "recordaba"
+  ],
+  "sitting": [
+    "sentado"
+  ],
+  "studied": [
+    "estudiaba"
+  ],
+  "graphic": [
+    "gráfico"
+  ],
+  "design": [
+    "diseño"
+  ],
+  "courtroom": [
+    "sala"
+  ],
+  "smelled": [
+    "olía"
+  ],
+  "accumulated": [
+    "acumulados"
+  ],
+  "decades": [
+    "décadas"
+  ],
+  "clock": [
+    "reloj"
+  ],
+  "thermostat": [
+    "termostato"
+  ],
+  "lawyer": [
+    "abogada",
+    "abogado"
+  ],
+  "andrea": [
+    "andrea"
+  ],
+  "deep": [
+    "hondo"
+  ],
+  "named": [
+    "llamado",
+    "llamaba"
+  ],
+  "confidence": [
+    "confianza",
+    "seguridad"
+  ],
+  "lawsuit": [
+    "demanda"
+  ],
+  "simple": [
+    "sencilla",
+    "simple"
+  ],
+  "poorly": [
+    "mal"
+  ],
+  "measured": [
+    "medido"
+  ],
+  "property": [
+    "finca",
+    "propiedad"
+  ],
+  "boundary": [
+    "límite"
+  ],
+  "judge": [
+    "juez"
+  ],
+  "grey-haired": [
+    "canoso"
+  ],
+  "trial": [
+    "juicio"
+  ],
+  "bang": [
+    "golpe"
+  ],
+  "gavel": [
+    "martillo"
+  ],
+  "you'll": [
+    "los"
+  ],
+  "allow": [
+    "permite"
+  ],
+  "present": [
+    "exponer"
+  ],
+  "represented": [
+    "representada"
+  ],
+  "insisted": [
+    "insistía"
+  ],
+  "built": [
+    "construido"
+  ],
+  "encroached": [
+    "invadía"
+  ],
+  "plaintiff's": [
+    "demandante"
+  ],
+  "respect": [
+    "respeto"
+  ],
+  "replied": [
+    "respondió"
+  ],
+  "insist": [
+    "insisto"
+  ],
+  "acted": [
+    "actuó"
+  ],
+  "faith": [
+    "fe"
+  ],
+  "deed": [
+    "escritura"
+  ],
+  "witness": [
+    "testigo"
+  ],
+  "testified": [
+    "declaró"
+  ],
+  "clearly": [
+    "claramente"
+  ],
+  "remembered": [
+    "recordaba"
+  ],
+  "original": [
+    "original"
+  ],
+  "child": [
+    "niña"
+  ],
+  "sure": [
+    "segura"
+  ],
+  "mentioned": [
+    "mencionó"
+  ],
+  "wasn't": [
+    "fue",
+    "durante",
+    "estaba",
+    "es",
+    "era",
+    "hubo",
+    "existía"
+  ],
+  "estate": [
+    "finca",
+    "hubo"
+  ],
+  "verbal": [
+    "verbal"
+  ],
+  "agreement": [
+    "acuerdo"
+  ],
+  "written": [
+    "escribió"
+  ],
+  "beneath": [
+    "bajo"
+  ],
+  "staring": [
+    "mirada"
+  ],
+  "trembling": [
+    "temblorosas"
+  ],
+  "requested": [
+    "pidió"
+  ],
+  "recess": [
+    "receso"
+  ],
+  "hallway": [
+    "pasillo",
+    "sala"
+  ],
+  "america": [
+    "américa"
+  ],
+  "sixties": [
+    "sesenta"
+  ],
+  "delicate": [
+    "delicado"
+  ],
+  "promise": [
+    "promesa"
+  ],
+  "law": [
+    "derecho"
+  ],
+  "strategy": [
+    "estrategia"
+  ],
+  "argue": [
+    "discutiría"
+  ],
+  "consider": [
+    "discutiría",
+    "considerara"
+  ],
+  "possession": [
+    "posesión"
+  ],
+  "fifty": [
+    "cincuenta"
+  ],
+  "sufficient": [
+    "suficiente"
+  ],
+  "title": [
+    "título"
+  ],
+  "arguments": [
+    "argumentos"
+  ],
+  "silent": [
+    "silenciosa"
+  ],
+  "minute": [
+    "minuto",
+    "hora"
+  ],
+  "issued": [
+    "dictó"
+  ],
+  "ruling": [
+    "dictó",
+    "fallo"
+  ],
+  "sides": [
+    "lados"
+  ],
+  "recognized": [
+    "reconoció"
+  ],
+  "pay": [
+    "pagar",
+    "pagas"
+  ],
+  "symbolic": [
+    "simbólica"
+  ],
+  "compensation": [
+    "indemnización"
+  ],
+  "plaintiff": [
+    "demandante"
+  ],
+  "lack": [
+    "falta"
+  ],
+  "documentation": [
+    "documentación"
+  ],
+  "oaxaca": [
+    "oaxaca"
+  ],
+  "artisan": [
+    "artesanos",
+    "artesano"
+  ],
+  "mornings": [
+    "mañana"
+  ],
+  "tourist": [
+    "turista"
+  ],
+  "guide": [
+    "recorría",
+    "guía"
+  ],
+  "pointed": [
+    "señalaba"
+  ],
+  "textiles": [
+    "textiles"
+  ],
+  "masks": [
+    "máscaras"
+  ],
+  "clay": [
+    "barro"
+  ],
+  "pieces": [
+    "piezas",
+    "pieza"
+  ],
+  "explaining": [
+    "explicaba"
+  ],
+  "origin": [
+    "origen"
+  ],
+  "piece": [
+    "piezas",
+    "pieza"
+  ],
+  "admired": [
+    "admiraba"
+  ],
+  "stall": [
+    "puesto"
+  ],
+  "zapotec": [
+    "zapoteca"
+  ],
+  "arranging": [
+    "puesto",
+    "ordenaba"
+  ],
+  "shaped": [
+    "formas"
+  ],
+  "figure": [
+    "clara",
+    "figura"
+  ],
+  "jaguar": [
+    "jaguar"
+  ],
+  "spots": [
+    "manchas"
+  ],
+  "cost": [
+    "cuesta",
+    "precio"
+  ],
+  "halting": [
+    "titubeante"
+  ],
+  "price": [
+    "precio"
+  ],
+  "pesos": [
+    "pesos"
+  ],
+  "expensive": [
+    "caro"
+  ],
+  "authentic": [
+    "auténtico"
+  ],
+  "cheap": [
+    "barato"
+  ],
+  "artisan's": [
+    "artesano"
+  ],
+  "gaze": [
+    "mirada"
+  ],
+  "feel": [
+    "sentir",
+    "sintió"
+  ],
+  "travel": [
+    "viaje"
+  ],
+  "souvenir": [
+    "recuerdo"
+  ],
+  "switched": [
+    "cambió"
+  ],
+  "tongue": [
+    "lengua"
+  ],
+  "understand": [
+    "entendió"
+  ],
+  "frowned": [
+    "frunció",
+    "ceño"
+  ],
+  "translate": [
+    "tradujo",
+    "traducirlo"
+  ],
+  "workshop": [
+    "taller"
+  ],
+  "things": [
+    "cosas"
+  ],
+  "haggle": [
+    "regatear"
+  ],
+  "avoiding": [
+    "evitaba"
+  ],
+  "stayed": [
+    "quedó"
+  ],
+  "directly": [
+    "directamente"
+  ],
+  "gestures": [
+    "gestos"
+  ],
+  "guardian": [
+    "guardián"
+  ],
+  "spring": [
+    "manantial"
+  ],
+  "protected": [
+    "protegido"
+  ],
+  "roads": [
+    "carreteras"
+  ],
+  "holds": [
+    "para"
+  ],
+  "glass": [
+    "cristal"
+  ],
+  "decorative": [
+    "decorativo"
+  ],
+  "testimony": [
+    "testimonio"
+  ],
+  "existed": [
+    "era",
+    "existía"
+  ],
+  "prefer": [
+    "prefiero"
+  ],
+  "understood": [
+    "entendido"
+  ],
+  "translation": [
+    "traducción"
+  ],
+  "exact": [
+    "exactas"
+  ],
+  "recent": [
+    "reciente"
+  ],
+  "airline": [
+    "aerolínea"
+  ],
+  "app": [
+    "app"
+  ],
+  "flickered": [
+    "parpadeó"
+  ],
+  "cancelled": [
+    "cancelaron"
+  ],
+  "fog": [
+    "niebla"
+  ],
+  "lisbon": [
+    "lisboa"
+  ],
+  "loudspeakers": [
+    "altavoces"
+  ],
+  "announced": [
+    "anunciaron"
+  ],
+  "delays": [
+    "retrasos",
+    "espera"
+  ],
+  "metallic": [
+    "metálica"
+  ],
+  "pressed": [
+    "apretó"
+  ],
+  "seats": [
+    "plazas"
+  ],
+  "tomorrow's": [
+    "mañana"
+  ],
+  "remain": [
+    "quedan"
+  ],
+  "agent": [
+    "agente"
+  ],
+  "connection": [
+    "enlace"
+  ],
+  "dawn": [
+    "amanecer"
+  ],
+  "company": [
+    "compañía"
+  ],
+  "travellers": [
+    "viajeros"
+  ],
+  "typed": [
+    "tecleó"
+  ],
+  "code": [
+    "código"
+  ],
+  "confirm": [
+    "confirmar",
+    "confirmarlo"
+  ],
+  "sandwich": [
+    "bocadillo"
+  ],
+  "platform": [
+    "andén"
+  ],
+  "café": [
+    "cafetería"
+  ],
+  "saved": [
+    "guardó"
+  ],
+  "picked": [
+    "recogió"
+  ],
+  "tourists": [
+    "turistas"
+  ],
+  "breathed": [
+    "respiró"
+  ],
+  "hours": [
+    "horas"
+  ],
+  "madrid": [
+    "madrid"
+  ],
+  "noon": [
+    "mediodía"
+  ],
+  "lunch": [
+    "almuerzo"
+  ],
+  "third": [
+    "tercera"
+  ],
+  "interview": [
+    "entrevista"
+  ],
+  "valeria": [
+    "valeria"
+  ],
+  "technical": [
+    "técnica"
+  ],
+  "test": [
+    "prueba"
+  ],
+  "area": [
+    "área"
+  ],
+  "manager": [
+    "técnica",
+    "gerente"
+  ],
+  "introduced": [
+    "presentado"
+  ],
+  "standard": [
+    "estándar"
+  ],
+  "questions": [
+    "preguntas"
+  ],
+  "experience": [
+    "experiencia"
+  ],
+  "leading": [
+    "liderando",
+    "liderar",
+    "va",
+    "dirigiendo"
+  ],
+  "teams": [
+    "equipos"
+  ],
+  "project": [
+    "proyecto"
+  ],
+  "delayed": [
+    "retrasa"
+  ],
+  "rehearsed": [
+    "ensayado"
+  ],
+  "answer": [
+    "respuesta",
+    "responder"
+  ],
+  "content": [
+    "contenido"
+  ],
+  "kept": [
+    "dejaba"
+  ],
+  "describe": [
+    "describa"
+  ],
+  "failure": [
+    "fracaso",
+    "error"
+  ],
+  "lesson": [
+    "lección"
+  ],
+  "learned": [
+    "aprendida",
+    "aprendí"
+  ],
+  "real": [
+    "real"
+  ],
+  "raised": [
+    "levantó"
+  ],
+  "eyebrow": [
+    "ceja"
+  ],
+  "question": [
+    "pregunta"
+  ],
+  "script": [
+    "guion"
+  ],
+  "lie": [
+    "mentir"
+  ],
+  "invent": [
+    "inventar"
+  ],
+  "minor": [
+    "menor"
+  ],
+  "woman's": [
+    "mujer"
+  ],
+  "detect": [
+    "detectaría"
+  ],
+  "fiction": [
+    "ficción"
+  ],
+  "spoke": [
+    "habló"
+  ],
+  "product": [
+    "producto"
+  ],
+  "launch": [
+    "lanzamiento"
+  ],
+  "listen": [
+    "escuché"
+  ],
+  "unilateral": [
+    "unilaterales"
+  ],
+  "decisions": [
+    "decisiones"
+  ],
+  "launched": [
+    "lanzamiento"
+  ],
+  "quit": [
+    "renunciaron"
+  ],
+  "afterward": [
+    "después"
+  ],
+  "learn": [
+    "aprendió"
+  ],
+  "typical": [
+    "típica"
+  ],
+  "genuine": [
+    "genuino"
+  ],
+  "curiosity": [
+    "curiosidad"
+  ],
+  "making": [
+    "es",
+    "crear",
+    "gana"
+  ],
+  "creating": [
+    "crear"
+  ],
+  "space": [
+    "espacio"
+  ],
+  "trust": [
+    "confianza"
+  ],
+  "earned": [
+    "gana"
+  ],
+  "directing": [
+    "liderar",
+    "dirigiendo"
+  ],
+  "closed": [
+    "cerró"
+  ],
+  "notebook": [
+    "cuaderno"
+  ],
+  "exactly": [
+    "exactamente"
+  ],
+  "honesty": [
+    "honestidad"
+  ],
+  "offer": [
+    "ofrecerían"
+  ],
+  "position": [
+    "puesto"
+  ],
+  "valuable": [
+    "valioso"
+  ],
+  "truth": [
+    "verdad"
+  ],
+  "candidate": [
+    "candidata"
+  ],
+  "person": [
+    "persona"
+  ],
+  "caught": [
+    "alcanzó"
+  ],
+  "admits": [
+    "admite"
+  ],
+  "speak": [
+    "hablar"
+  ],
+  "seems": [
+    "parece"
+  ],
+  "diagonal": [
+    "diagonal"
+  ],
+  "reheated": [
+    "recalentado"
+  ],
+  "printer": [
+    "impresora"
+  ],
+  "ink": [
+    "tinta"
+  ],
+  "tapping": [
+    "golpeaba"
+  ],
+  "tuesday's": [
+    "martes"
+  ],
+  "comments": [
+    "comentarios"
+  ],
+  "shut": [
+    "cerraba"
+  ],
+  "raising": [
+    "alzar"
+  ],
+  "room": [
+    "sala"
+  ],
+  "loudspeaker": [
+    "altavoz"
+  ],
+  "laptop": [
+    "portátil"
+  ],
+  "subject": [
+    "asunto"
+  ],
+  "voluntary": [
+    "voluntaria"
+  ],
+  "resignation": [
+    "renuncia"
+  ],
+  "trembled": [
+    "temblaban"
+  ],
+  "though": [
+    "aunque"
+  ],
+  "spoken": [
+    "hablar"
+  ],
+  "decision": [
+    "decisión"
+  ],
+  "added": [
+    "añadió"
+  ],
+  "testing": [
+    "probando"
+  ],
+  "subjunctive": [
+    "subjuntivo"
+  ],
+  "sentence": [
+    "frase"
+  ],
+  "parking": [
+    "parking"
+  ],
+  "may": [
+    "que"
+  ],
+  "lift": [
+    "ascensor",
+    "subía"
+  ],
+  "hum": [
+    "zumbido"
+  ],
+  "blended": [
+    "mezclaba"
+  ],
+  "distant": [
+    "lejanos"
+  ],
+  "announcements": [
+    "anuncios"
+  ],
+  "send": [
+    "enviar"
+  ],
+  "struck": [
+    "pegada"
+  ],
+  "server": [
+    "servidor"
+  ],
+  "second": [
+    "segundo"
+  ],
+  "epilogue": [
+    "epílogo"
+  ]
+}

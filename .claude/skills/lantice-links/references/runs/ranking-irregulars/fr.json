@@ -1,0 +1,5945 @@
+{
+  "my": [
+    "mon",
+    "ma",
+    "mes"
+  ],
+  "brother": [
+    "frère"
+  ],
+  "is": [
+    "est",
+    "suis",
+    "es",
+    "êtes",
+    "fait",
+    "faire",
+    "fais",
+    "a",
+    "ai",
+    "ont",
+    "vais",
+    "vent",
+    "trouva",
+    "non"
+  ],
+  "reading": [
+    "lit",
+    "lecture"
+  ],
+  "a": [
+    "un",
+    "une",
+    "a",
+    "par",
+    "pars",
+    "de",
+    "des"
+  ],
+  "school": [
+    "école",
+    "collège",
+    "scolaire"
+  ],
+  "book": [
+    "livre"
+  ],
+  "mother": [
+    "mère",
+    "ont",
+    "avait",
+    "sont"
+  ],
+  "bible": [
+    "bible"
+  ],
+  "sister": [
+    "sœur"
+  ],
+  "recipe": [
+    "recettes"
+  ],
+  "uncle": [
+    "oncle"
+  ],
+  "newspaper": [
+    "journal"
+  ],
+  "granny": [
+    "mamie",
+    "grand-mère"
+  ],
+  "magazine": [
+    "magazine"
+  ],
+  "little": [
+    "petite",
+    "petit",
+    "petits",
+    "peu"
+  ],
+  "picture": [
+    "images",
+    "virent"
+  ],
+  "i": [
+    "un",
+    "une",
+    "moi",
+    "mois",
+    "je"
+  ],
+  "am": [
+    "suis",
+    "était",
+    "est",
+    "être",
+    "êtes",
+    "ai",
+    "as",
+    "avait",
+    "ont",
+    "fais",
+    "faire",
+    "vais",
+    "viendra",
+    "viens"
+  ],
+  "this": [
+    "ce",
+    "cette",
+    "celui-ci",
+    "ta"
+  ],
+  "soon": [
+    "bientôt"
+  ],
+  "will": [
+    "vais",
+    "est",
+    "sera",
+    "seras",
+    "seront"
+  ],
+  "be": [
+    "être",
+    "serait",
+    "sois",
+    "est",
+    "sont",
+    "suis",
+    "es",
+    "sera",
+    "seront",
+    "serions",
+    "ai",
+    "eut",
+    "a",
+    "fais",
+    "faire",
+    "ferai",
+    "irez",
+    "non"
+  ],
+  "to": [
+    "à",
+    "pour",
+    "aux",
+    "au",
+    "vers",
+    "en",
+    "des",
+    "de",
+    "avant",
+    "afin",
+    "contre"
+  ],
+  "read": [
+    "lire",
+    "lut",
+    "lu",
+    "lecture",
+    "entendre",
+    "dire"
+  ],
+  "everything": [
+    "tout"
+  ],
+  "likes": [
+    "aime",
+    "plaît"
+  ],
+  "books": [
+    "livres"
+  ],
+  "eat": [
+    "manger",
+    "mangent"
+  ],
+  "carrots": [
+    "carottes"
+  ],
+  "grazes": [
+    "paître"
+  ],
+  "after": [
+    "après",
+    "puis",
+    "en"
+  ],
+  "he": [
+    "il",
+    "ils",
+    "lui"
+  ],
+  "gives": [
+    "donne",
+    "est",
+    "part"
+  ],
+  "fresh": [
+    "frais"
+  ],
+  "water": [
+    "eau"
+  ],
+  "father": [
+    "père",
+    "papa",
+    "avait",
+    "ont",
+    "a",
+    "sont",
+    "était",
+    "suis"
+  ],
+  "grain": [
+    "grain"
+  ],
+  "milks": [
+    "trait"
+  ],
+  "every": [
+    "chaque"
+  ],
+  "day": [
+    "jours",
+    "jour",
+    "journée"
+  ],
+  "of": [
+    "de",
+    "des",
+    "en"
+  ],
+  "milk": [
+    "lait"
+  ],
+  "sells": [
+    "vend"
+  ],
+  "drinks": [
+    "boit"
+  ],
+  "says": [
+    "dit"
+  ],
+  "you": [
+    "vous",
+    "tu",
+    "te",
+    "tes",
+    "toi",
+    "on",
+    "ses",
+    "se"
+  ],
+  "in": [
+    "dans",
+    "en",
+    "à",
+    "intérieur",
+    "entrée",
+    "partant"
+  ],
+  "thatched": [
+    "chaume"
+  ],
+  "house": [
+    "maison"
+  ],
+  "square": [
+    "carrée"
+  ],
+  "rectangle": [
+    "rectangle"
+  ],
+  "the": [
+    "le",
+    "les",
+    "la",
+    "plus",
+    "léa"
+  ],
+  "roof": [
+    "toit"
+  ],
+  "triangle": [
+    "triangle"
+  ],
+  "man": [
+    "homme"
+  ],
+  "building": [
+    "construit",
+    "maison"
+  ],
+  "his": [
+    "son",
+    "sa",
+    "ses"
+  ],
+  "own": [
+    "propre",
+    "propres",
+    "avait"
+  ],
+  "new": [
+    "nouvel",
+    "nouvelles",
+    "nouvelle"
+  ],
+  "old": [
+    "vieille",
+    "vieux",
+    "anciennes",
+    "ai",
+    "a",
+    "avant",
+    "avait",
+    "âgée"
+  ],
+  "wish": [
+    "aimerais"
+  ],
+  "lived": [
+    "vivait",
+    "vivaient",
+    "habiter",
+    "habite",
+    "était"
+  ],
+  "look": [
+    "regard",
+    "regardez",
+    "regarde",
+    "regardons",
+    "chercherait"
+  ],
+  "at": [
+    "à",
+    "en",
+    "chez",
+    "sur",
+    "pour"
+  ],
+  "animals": [
+    "animaux",
+    "furent"
+  ],
+  "cow": [
+    "vache"
+  ],
+  "moo": [
+    "meuh"
+  ],
+  "goat": [
+    "chèvre"
+  ],
+  "horse": [
+    "cheval"
+  ],
+  "pig": [
+    "cochon"
+  ],
+  "chicken": [
+    "poule"
+  ],
+  "dog": [
+    "chien"
+  ],
+  "farmer": [
+    "fermier"
+  ],
+  "singing": [
+    "chante",
+    "chanter",
+    "chant"
+  ],
+  "she": [
+    "elle"
+  ],
+  "stretching": [
+    "étire"
+  ],
+  "calling": [
+    "appelle",
+    "appellera",
+    "dit",
+    "dire"
+  ],
+  "answering": [
+    "réponds",
+    "répondre"
+  ],
+  "listening": [
+    "écoute"
+  ],
+  "what": [
+    "que",
+    "quoi",
+    "comment"
+  ],
+  "are": [
+    "sont",
+    "sommes",
+    "est",
+    "es",
+    "être",
+    "suis",
+    "êtes",
+    "a",
+    "ai",
+    "ont",
+    "avez",
+    "fais",
+    "font",
+    "faire",
+    "fait",
+    "venue",
+    "venir",
+    "coûtent"
+  ],
+  "doing": [
+    "fais",
+    "faisait",
+    "fait",
+    "répondit"
+  ],
+  "where": [
+    "où",
+    "là"
+  ],
+  "cat": [
+    "chat"
+  ],
+  "it": [
+    "il",
+    "ils",
+    "le",
+    "les",
+    "la",
+    "ce",
+    "lui",
+    "elle",
+    "cela",
+    "chat"
+  ],
+  "under": [
+    "sous",
+    "moins"
+  ],
+  "bed": [
+    "lit"
+  ],
+  "on": [
+    "sur",
+    "à",
+    "en",
+    "allumé",
+    "avec",
+    "pour",
+    "le",
+    "les",
+    "par",
+    "de",
+    "des"
+  ],
+  "cupboard": [
+    "placard"
+  ],
+  "behind": [
+    "derrière"
+  ],
+  "couch": [
+    "canapé"
+  ],
+  "next": [
+    "suivant"
+  ],
+  "bin": [
+    "poubelle"
+  ],
+  "inside": [
+    "intérieur",
+    "dans"
+  ],
+  "basket": [
+    "panier"
+  ],
+  "outside": [
+    "dehors",
+    "extérieur"
+  ],
+  "here": [
+    "ici"
+  ],
+  "peel": [
+    "pèle"
+  ],
+  "potatoes": [
+    "pommes"
+  ],
+  "chop": [
+    "hache"
+  ],
+  "cabbage": [
+    "chou"
+  ],
+  "grate": [
+    "râpe"
+  ],
+  "wash": [
+    "lave"
+  ],
+  "cut": [
+    "coupe",
+    "coupé",
+    "coupa"
+  ],
+  "spinach": [
+    "épinards"
+  ],
+  "chops": [
+    "hache",
+    "coupe"
+  ],
+  "onions": [
+    "oignons"
+  ],
+  "make": [
+    "font",
+    "rendre",
+    "avoir",
+    "prépare",
+    "sont",
+    "devrais",
+    "devant"
+  ],
+  "me": [
+    "me",
+    "moi",
+    "mois"
+  ],
+  "cry": [
+    "pleurer",
+    "crier"
+  ],
+  "when": [
+    "quand",
+    "lorsque"
+  ],
+  "they": [
+    "elles",
+    "ils",
+    "on"
+  ],
+  "chopped": [
+    "hachés"
+  ],
+  "has": [
+    "a",
+    "avant",
+    "est",
+    "prendre"
+  ],
+  "short": [
+    "courts",
+    "courte"
+  ],
+  "hair": [
+    "cheveux"
+  ],
+  "long": [
+    "longs",
+    "longtemps",
+    "longuement"
+  ],
+  "longest": [
+    "longs"
+  ],
+  "zama": [
+    "zama"
+  ],
+  "plaited": [
+    "tressé"
+  ],
+  "her": [
+    "la",
+    "elle",
+    "le",
+    "les",
+    "lui",
+    "sa",
+    "son",
+    "sons",
+    "ses"
+  ],
+  "baba": [
+    "baba"
+  ],
+  "beard": [
+    "barbe"
+  ],
+  "combed": [
+    "peignée"
+  ],
+  "shaved": [
+    "rasé"
+  ],
+  "dry": [
+    "sec"
+  ],
+  "sun": [
+    "soleil"
+  ],
+  "hot": [
+    "chaud"
+  ],
+  "cold": [
+    "froid",
+    "froids"
+  ],
+  "raining": [
+    "pleut",
+    "pleuvait"
+  ],
+  "there": [
+    "là",
+    "y"
+  ],
+  "thunder": [
+    "tonnerre"
+  ],
+  "see": [
+    "vois",
+    "verras",
+    "vue",
+    "vous",
+    "verrez",
+    "voir",
+    "vos",
+    "semblait"
+  ],
+  "rainbow": [
+    "arc-en-ciel"
+  ],
+  "fire": [
+    "feu",
+    "brûle",
+    "brûler",
+    "puis"
+  ],
+  "burns": [
+    "brûle"
+  ],
+  "warmth": [
+    "chaleur"
+  ],
+  "light": [
+    "lumière",
+    "léger",
+    "feu",
+    "éclaire",
+    "court",
+    "donne",
+    "descend"
+  ],
+  "wonderful": [
+    "merveilleux"
+  ],
+  "and": [
+    "et",
+    "plus"
+  ],
+  "powerful": [
+    "puissant"
+  ],
+  "heart": [
+    "cœur"
+  ],
+  "feels": [
+    "ressent"
+  ],
+  "things": [
+    "choses"
+  ],
+  "feel": [
+    "sens"
+  ],
+  "happy": [
+    "heureux",
+    "content",
+    "contente"
+  ],
+  "tells": [
+    "raconte"
+  ],
+  "us": [
+    "nous"
+  ],
+  "stories": [
+    "histoires",
+    "récits"
+  ],
+  "evening": [
+    "même",
+    "soir",
+    "quittant"
+  ],
+  "silly": [
+    "ridicule"
+  ],
+  "play": [
+    "joue",
+    "jouer",
+    "amusant",
+    "mirent",
+    "mit"
+  ],
+  "with": [
+    "avec",
+    "à",
+    "de",
+    "des",
+    "contre"
+  ],
+  "friend": [
+    "amie",
+    "ami",
+    "amis"
+  ],
+  "bad": [
+    "mal"
+  ],
+  "dad": [
+    "papa",
+    "père"
+  ],
+  "not": [
+    "pas",
+    "non",
+    "ne",
+    "plus"
+  ],
+  "have": [
+    "a",
+    "ai",
+    "as",
+    "avons",
+    "ont",
+    "avait",
+    "avoir",
+    "aurais",
+    "était",
+    "suis",
+    "es",
+    "est",
+    "être",
+    "étais",
+    "pris",
+    "dois",
+    "devrais",
+    "devraient",
+    "dû",
+    "faisons",
+    "faire",
+    "fit",
+    "passa"
+  ],
+  "money": [
+    "argent",
+    "monnaie"
+  ],
+  "loved": [
+    "aimée"
+  ],
+  "hug": [
+    "câlin"
+  ],
+  "like": [
+    "comme",
+    "aime",
+    "aimerais",
+    "plaît",
+    "voudrais",
+    "voulaient"
+  ],
+  "who": [
+    "qui"
+  ],
+  "can": [
+    "peux",
+    "peut",
+    "puis",
+    "pourra",
+    "pourras",
+    "puissions",
+    "renvoyer"
+  ],
+  "asleep": [
+    "endormi"
+  ],
+  "grandmother": [
+    "grand-mère"
+  ],
+  "busy": [
+    "occupées",
+    "occupés"
+  ],
+  "grandfather": [
+    "grand-père"
+  ],
+  "myself": [
+    "me",
+    "moi-même"
+  ],
+  "wake": [
+    "réveille"
+  ],
+  "up": [
+    "haut",
+    "finalement"
+  ],
+  "boil": [
+    "bouillir"
+  ],
+  "some": [
+    "certains",
+    "certaines",
+    "des",
+    "du",
+    "la"
+  ],
+  "stir": [
+    "remue"
+  ],
+  "pot": [
+    "chaudron"
+  ],
+  "sweep": [
+    "balaye"
+  ],
+  "floor": [
+    "étage",
+    "plancher",
+    "sol"
+  ],
+  "dishes": [
+    "vaisselle",
+    "assiettes"
+  ],
+  "why": [
+    "pourquoi"
+  ],
+  "do": [
+    "faire",
+    "vais",
+    "répondit",
+    "mit"
+  ],
+  "work": [
+    "travaille",
+    "travail",
+    "jouer",
+    "présenté"
+  ],
+  "so": [
+    "ainsi",
+    "si",
+    "donc",
+    "tellement",
+    "alors",
+    "le",
+    "les",
+    "tant",
+    "comme",
+    "tout",
+    "puis"
+  ],
+  "hard": [
+    "fort"
+  ],
+  "playing": [
+    "jouer",
+    "jouait",
+    "travaille"
+  ],
+  "was": [
+    "était",
+    "suis",
+    "soit",
+    "fut",
+    "est",
+    "étaient",
+    "être",
+    "avait",
+    "a",
+    "as",
+    "eut",
+    "avant",
+    "avoir",
+    "ai",
+    "faire",
+    "fit",
+    "faisait",
+    "alla",
+    "allions",
+    "viens",
+    "vivaient"
+  ],
+  "very": [
+    "très"
+  ],
+  "crocodile": [
+    "crocodile"
+  ],
+  "searched": [
+    "cherchait"
+  ],
+  "for": [
+    "pour",
+    "car",
+    "à",
+    "pendant",
+    "par",
+    "depuis",
+    "vers"
+  ],
+  "food": [
+    "nourriture",
+    "manger"
+  ],
+  "slowly": [
+    "lentement",
+    "doucement"
+  ],
+  "then": [
+    "alors",
+    "puis",
+    "ensuite"
+  ],
+  "strikes": [
+    "attaque"
+  ],
+  "that": [
+    "que",
+    "cela",
+    "ce",
+    "si",
+    "qui",
+    "celui-là",
+    "ça",
+    "cette",
+    "celle"
+  ],
+  "no": [
+    "non",
+    "aucune",
+    "pas",
+    "personne",
+    "rien"
+  ],
+  "longer": [
+    "longtemps"
+  ],
+  "gets": [
+    "sont",
+    "est",
+    "rend"
+  ],
+  "again": [
+    "encore"
+  ],
+  "sophie": [
+    "sophie"
+  ],
+  "boards": [
+    "monte"
+  ],
+  "bus": [
+    "bus"
+  ],
+  "seven": [
+    "sept"
+  ],
+  "while": [
+    "temps",
+    "en",
+    "tandis",
+    "parts"
+  ],
+  "city": [
+    "ville"
+  ],
+  "still": [
+    "encore",
+    "toujours"
+  ],
+  "slumbers": [
+    "dort"
+  ],
+  "grey": [
+    "gris",
+    "grise"
+  ],
+  "sky": [
+    "ciel"
+  ],
+  "driver": [
+    "chauffeur",
+    "a",
+    "sont",
+    "est"
+  ],
+  "closes": [
+    "ferme"
+  ],
+  "door": [
+    "porte"
+  ],
+  "quickly": [
+    "rapidement"
+  ],
+  "looks": [
+    "regard",
+    "regards",
+    "regardait",
+    "air",
+    "être",
+    "cherche"
+  ],
+  "three": [
+    "trois"
+  ],
+  "coins": [
+    "pièces"
+  ],
+  "bottom": [
+    "fond",
+    "bas"
+  ],
+  "pocket": [
+    "poche"
+  ],
+  "hello": [
+    "bonjour"
+  ],
+  "woman": [
+    "femme",
+    "fille"
+  ],
+  "large": [
+    "grand",
+    "grande"
+  ],
+  "shopping": [
+    "courses"
+  ],
+  "bag": [
+    "sac"
+  ],
+  "smells": [
+    "sent"
+  ],
+  "bread": [
+    "pain"
+  ],
+  "sits": [
+    "assoit"
+  ],
+  "by": [
+    "par",
+    "à",
+    "en",
+    "de"
+  ],
+  "window": [
+    "fenêtre",
+    "vitre"
+  ],
+  "watches": [
+    "regarde"
+  ],
+  "drizzle": [
+    "bruine"
+  ],
+  "dance": [
+    "danse",
+    "danser"
+  ],
+  "glass": [
+    "verre",
+    "vitre",
+    "bouteille"
+  ],
+  "thinks": [
+    "pense",
+    "voit"
+  ],
+  "about": [
+    "quelque",
+    "sur",
+    "de",
+    "des"
+  ],
+  "fruit": [
+    "fruits"
+  ],
+  "needs": [
+    "besoin"
+  ],
+  "buy": [
+    "acheter"
+  ],
+  "class": [
+    "classe",
+    "cours"
+  ],
+  "market": [
+    "marché"
+  ],
+  "thanks": [
+    "remercie",
+    "merci"
+  ],
+  "runs": [
+    "court",
+    "dit"
+  ],
+  "towards": [
+    "vers"
+  ],
+  "shoes": [
+    "chaussures"
+  ],
+  "wet": [
+    "mouillées",
+    "mouillés"
+  ],
+  "from": [
+    "de",
+    "des",
+    "dès",
+    "à",
+    "sur",
+    "dans"
+  ],
+  "rain": [
+    "pluie"
+  ],
+  "noah": [
+    "noah"
+  ],
+  "into": [
+    "dans",
+    "en",
+    "à"
+  ],
+  "cheese": [
+    "fromage",
+    "fromages",
+    "fromager"
+  ],
+  "shop": [
+    "boutique"
+  ],
+  "as": [
+    "comme",
+    "as",
+    "que",
+    "car",
+    "quand",
+    "même",
+    "pour"
+  ],
+  "scent": [
+    "odeur",
+    "parfum"
+  ],
+  "melted": [
+    "fondu"
+  ],
+  "tickles": [
+    "chatouille"
+  ],
+  "nose": [
+    "nez"
+  ],
+  "cheesemaker": [
+    "fromager",
+    "fromage"
+  ],
+  "wears": [
+    "porte"
+  ],
+  "pristine": [
+    "immaculé"
+  ],
+  "white": [
+    "blanc",
+    "blancs",
+    "blanches"
+  ],
+  "apron": [
+    "tablier"
+  ],
+  "him": [
+    "lui",
+    "le",
+    "les"
+  ],
+  "warm": [
+    "chaud",
+    "chauds",
+    "réchauffer",
+    "chaleureux"
+  ],
+  "smile": [
+    "sourire",
+    "souris"
+  ],
+  "asks": [
+    "demande"
+  ],
+  "slice": [
+    "tranche",
+    "part",
+    "coupe"
+  ],
+  "firm": [
+    "ferme",
+    "fermes"
+  ],
+  "roasted": [
+    "grillées"
+  ],
+  "hazelnuts": [
+    "noisettes"
+  ],
+  "slices": [
+    "tranche",
+    "coupe"
+  ],
+  "wraps": [
+    "enveloppe"
+  ],
+  "paper": [
+    "papier",
+    "journal"
+  ],
+  "pays": [
+    "paie"
+  ],
+  "shiny": [
+    "brillantes"
+  ],
+  "also": [
+    "aussi"
+  ],
+  "takes": [
+    "prend",
+    "a",
+    "est",
+    "emmène"
+  ],
+  "crispy": [
+    "croustillant"
+  ],
+  "leaves": [
+    "feuilles"
+  ],
+  "reminds": [
+    "rappelle"
+  ],
+  "keep": [
+    "garder",
+    "garde",
+    "de"
+  ],
+  "cool": [
+    "frais"
+  ],
+  "dinner": [
+    "dîner"
+  ],
+  "morning": [
+    "matin",
+    "bonjour"
+  ],
+  "wakes": [
+    "réveille"
+  ],
+  "o'clock": [
+    "heures"
+  ],
+  "puts": [
+    "met"
+  ],
+  "blue": [
+    "bleu"
+  ],
+  "coat": [
+    "manteau"
+  ],
+  "walks": [
+    "marche"
+  ],
+  "bakery": [
+    "boulangerie"
+  ],
+  "neighborhood": [
+    "quartier"
+  ],
+  "butter": [
+    "beurre"
+  ],
+  "good": [
+    "bon",
+    "bons",
+    "bonne",
+    "alors"
+  ],
+  "ma'am": [
+    "madame"
+  ],
+  "baker": [
+    "boulangère"
+  ],
+  "yes": [
+    "oui",
+    "si"
+  ],
+  "croissant": [
+    "croissant"
+  ],
+  "baguette": [
+    "baguette"
+  ],
+  "please": [
+    "plaît",
+    "merci"
+  ],
+  "euros": [
+    "euros"
+  ],
+  "fifty": [
+    "cinquante"
+  ],
+  "eats": [
+    "mange"
+  ],
+  "street": [
+    "rue"
+  ],
+  "shines": [
+    "brille"
+  ],
+  "smiles": [
+    "sourit"
+  ],
+  "it's": [
+    "ils",
+    "il",
+    "ça",
+    "le",
+    "la",
+    "ce",
+    "elle",
+    "cela"
+  ],
+  "best": [
+    "meilleur",
+    "meilleure"
+  ],
+  "moment": [
+    "moment",
+    "peu"
+  ],
+  "léa": [
+    "léa"
+  ],
+  "camille": [
+    "camille"
+  ],
+  "prepare": [
+    "préparent",
+    "prépare"
+  ],
+  "picnic": [
+    "pique-nique"
+  ],
+  "their": [
+    "leur",
+    "leurs"
+  ],
+  "sunday": [
+    "dimanche"
+  ],
+  "park": [
+    "parc",
+    "verte"
+  ],
+  "take": [
+    "prennent",
+    "prendre",
+    "prends",
+    "avait",
+    "a",
+    "est",
+    "était",
+    "emmener",
+    "devoir",
+    "demanda"
+  ],
+  "birds": [
+    "oiseaux",
+    "oiseau"
+  ],
+  "sing": [
+    "chantent",
+    "chante",
+    "chanter"
+  ],
+  "put": [
+    "mettent",
+    "mit"
+  ],
+  "tablecloth": [
+    "nappe"
+  ],
+  "green": [
+    "verte",
+    "vert",
+    "verts",
+    "parc"
+  ],
+  "grass": [
+    "herbe"
+  ],
+  "out": [
+    "dehors",
+    "hors",
+    "sort",
+    "sorti",
+    "sortit",
+    "sortira"
+  ],
+  "want": [
+    "veux",
+    "voulez",
+    "voulais",
+    "vouloir"
+  ],
+  "replies": [
+    "répond"
+  ],
+  "small": [
+    "petite",
+    "petites",
+    "petit"
+  ],
+  "delicious": [
+    "délicieux"
+  ],
+  "cuts": [
+    "coupe"
+  ],
+  "cake": [
+    "gâteau"
+  ],
+  "pass": [
+    "passer",
+    "donne"
+  ],
+  "bottle": [
+    "bouteille"
+  ],
+  "meal": [
+    "repas"
+  ],
+  "throw": [
+    "jettent",
+    "jetèrent",
+    "être"
+  ],
+  "trash": [
+    "déchets",
+    "poubelle"
+  ],
+  "we": [
+    "nous",
+    "on"
+  ],
+  "must": [
+    "devra",
+    "doit",
+    "dois",
+    "devant",
+    "faut"
+  ],
+  "clean": [
+    "propre"
+  ],
+  "walk": [
+    "marchent",
+    "marcher"
+  ],
+  "together": [
+    "ensemble"
+  ],
+  "toward": [
+    "vers"
+  ],
+  "exit": [
+    "sortie"
+  ],
+  "name": [
+    "nom",
+    "appelle",
+    "appelait"
+  ],
+  "but": [
+    "mais",
+    "seulement",
+    "que"
+  ],
+  "two": [
+    "deux"
+  ],
+  "days": [
+    "jours"
+  ],
+  "call": [
+    "appeler",
+    "appelle",
+    "appel"
+  ],
+  "joy": [
+    "joie"
+  ],
+  "sweet": [
+    "doux"
+  ],
+  "befall": [
+    "arrive"
+  ],
+  "pretty": [
+    "jolie"
+  ],
+  "thou": [
+    "tu"
+  ],
+  "peaceful": [
+    "paisible"
+  ],
+  "afternoon": [
+    "après-midi"
+  ],
+  "air": [
+    "air",
+    "airs"
+  ],
+  "mild": [
+    "doux"
+  ],
+  "lucas": [
+    "lucas"
+  ],
+  "decides": [
+    "décide"
+  ],
+  "stroll": [
+    "flâner",
+    "promener"
+  ],
+  "along": [
+    "long"
+  ],
+  "seine": [
+    "seine"
+  ],
+  "river": [
+    "rivière"
+  ],
+  "calm": [
+    "calme"
+  ],
+  "deep": [
+    "profond"
+  ],
+  "people": [
+    "personnes",
+    "gens",
+    "hommes"
+  ],
+  "children": [
+    "enfants"
+  ],
+  "laugh": [
+    "rient"
+  ],
+  "past": [
+    "devant",
+    "autrefois"
+  ],
+  "booksellers": [
+    "bouquinistes"
+  ],
+  "boxes": [
+    "boîtes"
+  ],
+  "full": [
+    "pleines",
+    "plein",
+    "rempli"
+  ],
+  "treasures": [
+    "trésors"
+  ],
+  "admires": [
+    "admire"
+  ],
+  "vintage": [
+    "millésime"
+  ],
+  "glides": [
+    "glisse"
+  ],
+  "bridge": [
+    "pont"
+  ],
+  "tourists": [
+    "touristes"
+  ],
+  "capture": [
+    "capturent"
+  ],
+  "memories": [
+    "souvenirs"
+  ],
+  "photos": [
+    "photos"
+  ],
+  "stops": [
+    "arrête"
+  ],
+  "near": [
+    "près"
+  ],
+  "tree": [
+    "arbre",
+    "coin"
+  ],
+  "bench": [
+    "banc"
+  ],
+  "clouds": [
+    "nuages"
+  ],
+  "floating": [
+    "flottent"
+  ],
+  "bird": [
+    "oiseau",
+    "oiseaux"
+  ],
+  "sings": [
+    "chante"
+  ],
+  "softly": [
+    "doucement"
+  ],
+  "branches": [
+    "branches"
+  ],
+  "truly": [
+    "vraiment"
+  ],
+  "beautiful": [
+    "beau",
+    "belle",
+    "belles"
+  ],
+  "wonder": [
+    "émerveillement"
+  ],
+  "stays": [
+    "reste",
+    "est"
+  ],
+  "an": [
+    "une",
+    "un"
+  ],
+  "hour": [
+    "heure"
+  ],
+  "seated": [
+    "assise",
+    "place"
+  ],
+  "bustling": [
+    "animé"
+  ],
+  "terrace": [
+    "terrasse"
+  ],
+  "café": [
+    "café"
+  ],
+  "fragrant": [
+    "odorantes",
+    "parfumé"
+  ],
+  "coffee": [
+    "café"
+  ],
+  "cream": [
+    "crème"
+  ],
+  "reads": [
+    "lit"
+  ],
+  "arrives": [
+    "arrive"
+  ],
+  "seat": [
+    "assise",
+    "place"
+  ],
+  "free": [
+    "libre"
+  ],
+  "down": [
+    "bas",
+    "terre",
+    "descendit"
+  ],
+  "thomas": [
+    "thomas"
+  ],
+  "living": [
+    "vie",
+    "suis"
+  ],
+  "i'm": [
+    "un",
+    "une",
+    "je"
+  ],
+  "music": [
+    "musique"
+  ],
+  "teacher": [
+    "professeur"
+  ],
+  "photographer": [
+    "photographe"
+  ],
+  "that's": [
+    "qui"
+  ],
+  "profession": [
+    "métier"
+  ],
+  "chat": [
+    "parlent"
+  ],
+  "travel": [
+    "voyages"
+  ],
+  "time": [
+    "temps",
+    "heure",
+    "fois",
+    "longtemps"
+  ],
+  "go": [
+    "vas",
+    "aller",
+    "irez",
+    "fit",
+    "partir",
+    "dit"
+  ],
+  "pleasant": [
+    "agréable"
+  ],
+  "exchange": [
+    "échangent"
+  ],
+  "phone": [
+    "téléphone",
+    "son"
+  ],
+  "numbers": [
+    "numéros"
+  ],
+  "let": [
+    "laissé",
+    "que",
+    "eut",
+    "avoir"
+  ],
+  "tell": [
+    "dit",
+    "dire",
+    "raconter",
+    "raconte"
+  ],
+  "story": [
+    "histoire",
+    "récit"
+  ],
+  "start": [
+    "commence",
+    "commencent",
+    "début"
+  ],
+  "spark": [
+    "étincelle"
+  ],
+  "run": [
+    "courir",
+    "courait",
+    "porte",
+    "faire",
+    "dit"
+  ],
+  "wild": [
+    "fou"
+  ],
+  "wind": [
+    "vent",
+    "sentait"
+  ],
+  "carries": [
+    "porte"
+  ],
+  "friends": [
+    "amis",
+    "ami"
+  ],
+  "cook": [
+    "cuisiner",
+    "cuisine"
+  ],
+  "your": [
+    "votre",
+    "vos",
+    "ton",
+    "ta",
+    "tes"
+  ],
+  "night": [
+    "nuit",
+    "soir"
+  ],
+  "many": [
+    "beaucoup",
+    "nombreux"
+  ],
+  "tricks": [
+    "tours",
+    "ai"
+  ],
+  "part": [
+    "partie"
+  ],
+  "family": [
+    "famille",
+    "familiale"
+  ],
+  "invite": [
+    "invites"
+  ],
+  "home": [
+    "maison",
+    "rentrer",
+    "rentrée",
+    "rentrant"
+  ],
+  "don't": [
+    "fais",
+    "faire",
+    "vais",
+    "appliquer"
+  ],
+  "left": [
+    "laisse",
+    "laissé",
+    "laissa",
+    "partant",
+    "parti",
+    "quitté",
+    "quittant",
+    "sortant",
+    "déposa",
+    "reste"
+  ],
+  "alone": [
+    "seul",
+    "mais"
+  ],
+  "uniform": [
+    "uniforme"
+  ],
+  "sees": [
+    "voit"
+  ],
+  "boy": [
+    "garçon"
+  ],
+  "wearing": [
+    "porte"
+  ],
+  "shirt": [
+    "chemise"
+  ],
+  "fine": [
+    "fine",
+    "belle"
+  ],
+  "had": [
+    "avoir",
+    "avait",
+    "a",
+    "eut",
+    "ont",
+    "avaient",
+    "ai",
+    "était",
+    "étaient",
+    "sera",
+    "est",
+    "fut",
+    "prendre",
+    "pris",
+    "prenait",
+    "prends",
+    "prise",
+    "devoir",
+    "tenait",
+    "tinrent",
+    "tenir",
+    "fit",
+    "faire",
+    "faisait",
+    "fait",
+    "devenue",
+    "continuait",
+    "laissé"
+  ],
+  "selling": [
+    "vend"
+  ],
+  "those": [
+    "ces"
+  ],
+  "special": [
+    "spéciales"
+  ],
+  "shirts": [
+    "chemises"
+  ],
+  "one": [
+    "une",
+    "un"
+  ],
+  "enough": [
+    "assez"
+  ],
+  "surprised": [
+    "surpris"
+  ],
+  "change": [
+    "monnaie"
+  ],
+  "over": [
+    "au-dessus",
+    "fini"
+  ],
+  "which": [
+    "quelle",
+    "quel"
+  ],
+  "choose": [
+    "choisir"
+  ],
+  "goes": [
+    "va"
+  ],
+  "town": [
+    "ville"
+  ],
+  "looking": [
+    "regarde",
+    "cherchait"
+  ],
+  "clothes": [
+    "vêtements"
+  ],
+  "shops": [
+    "magasins"
+  ],
+  "bored": [
+    "ennuie"
+  ],
+  "sale": [
+    "solde"
+  ],
+  "tries": [
+    "essaie"
+  ],
+  "them": [
+    "les",
+    "leur",
+    "eux",
+    "lui"
+  ],
+  "all": [
+    "toutes",
+    "tout",
+    "tous",
+    "par",
+    "bien"
+  ],
+  "buys": [
+    "achète"
+  ],
+  "hurry": [
+    "pressés"
+  ],
+  "get": [
+    "eut",
+    "avoir",
+    "a",
+    "obtenir",
+    "sera",
+    "seras",
+    "atteindre",
+    "rendre",
+    "entre",
+    "chercher",
+    "faire",
+    "devraient",
+    "devrais",
+    "devant",
+    "vais"
+  ],
+  "luckily": [
+    "heureusement"
+  ],
+  "got": [
+    "a",
+    "est",
+    "arrivé",
+    "montée"
+  ],
+  "field": [
+    "terrain"
+  ],
+  "mouse": [
+    "souris"
+  ],
+  "come": [
+    "venir",
+    "viens",
+    "venu",
+    "venue",
+    "entre"
+  ],
+  "sleep": [
+    "dormir",
+    "dormi",
+    "dormit"
+  ],
+  "said": [
+    "dit",
+    "dire",
+    "disait",
+    "pense",
+    "pensais"
+  ],
+  "puppy": [
+    "chiot"
+  ],
+  "mouse's": [
+    "souris"
+  ],
+  "dreams": [
+    "rêves"
+  ],
+  "were": [
+    "étaient",
+    "suis",
+    "furent",
+    "étiez",
+    "fut",
+    "étais",
+    "avant",
+    "avoir",
+    "fait",
+    "allions",
+    "trouva",
+    "non"
+  ],
+  "muddy": [
+    "boueux"
+  ],
+  "parrot": [
+    "perroquet"
+  ],
+  "noisy": [
+    "bruyants"
+  ],
+  "fish": [
+    "poisson"
+  ],
+  "needed": [
+    "besoin"
+  ],
+  "found": [
+    "trouva",
+    "trouve",
+    "retrouva",
+    "retrouvé",
+    "avait"
+  ],
+  "bookshelf": [
+    "étagère"
+  ],
+  "nearby": [
+    "près"
+  ],
+  "cosy": [
+    "douillets"
+  ],
+  "already": [
+    "déjà"
+  ],
+  "front": [
+    "devant",
+    "visages"
+  ],
+  "clichy": [
+    "clichy"
+  ],
+  "hall": [
+    "mairie"
+  ],
+  "smelled": [
+    "sentait"
+  ],
+  "coats": [
+    "manteaux"
+  ],
+  "nora": [
+    "nora"
+  ],
+  "held": [
+    "tenait",
+    "soutint",
+    "était",
+    "êtes"
+  ],
+  "close": [
+    "près",
+    "approcha",
+    "tenait"
+  ],
+  "head": [
+    "tête"
+  ],
+  "kept": [
+    "tenait",
+    "tenue",
+    "continuait",
+    "de",
+    "des"
+  ],
+  "repeating": [
+    "répétait"
+  ],
+  "interview": [
+    "entretien"
+  ],
+  "worked": [
+    "travaillais",
+    "travaillait",
+    "travaillaient",
+    "marcha",
+    "faisaient"
+  ],
+  "reception": [
+    "accueil"
+  ],
+  "third": [
+    "troisième"
+  ],
+  "stop": [
+    "arrête",
+    "arrêt"
+  ],
+  "stroller": [
+    "poussette"
+  ],
+  "moved": [
+    "bougeait",
+    "pas"
+  ],
+  "waited": [
+    "attendu",
+    "attendaient",
+    "attendit",
+    "attente"
+  ],
+  "open": [
+    "ouvrit",
+    "ouvertes"
+  ],
+  "if": [
+    "si",
+    "que"
+  ],
+  "stayed": [
+    "restait",
+    "resta"
+  ],
+  "would": [
+    "voudrais",
+    "voulaient",
+    "aller",
+    "irez",
+    "serait",
+    "suis",
+    "était",
+    "est",
+    "serions"
+  ],
+  "arrive": [
+    "arriverait"
+  ],
+  "helped": [
+    "aidait",
+    "aida"
+  ],
+  "maybe": [
+    "peut-être"
+  ],
+  "stood": [
+    "levée",
+    "porte",
+    "restèrent"
+  ],
+  "smiled": [
+    "sourit",
+    "souriait"
+  ],
+  "help": [
+    "aide"
+  ],
+  "folded": [
+    "plié"
+  ],
+  "carefully": [
+    "doucement"
+  ],
+  "between": [
+    "entre"
+  ],
+  "bags": [
+    "sacs"
+  ],
+  "thanked": [
+    "remerciée",
+    "remercié"
+  ],
+  "embarrassed": [
+    "gênée"
+  ],
+  "away": [
+    "dehors"
+  ],
+  "saw": [
+    "vu",
+    "vit",
+    "virent",
+    "voyaient",
+    "voyait",
+    "atteignit",
+    "jeta"
+  ],
+  "message": [
+    "message"
+  ],
+  "recruiter": [
+    "recruteur"
+  ],
+  "five": [
+    "cinq"
+  ],
+  "minutes": [
+    "minutes",
+    "heure"
+  ],
+  "late": [
+    "tard"
+  ],
+  "problem": [
+    "problème"
+  ],
+  "finally": [
+    "enfin",
+    "finalement",
+    "dernier"
+  ],
+  "breathed": [
+    "respiré"
+  ],
+  "shone": [
+    "brillait"
+  ],
+  "ten": [
+    "dix",
+    "dizaine"
+  ],
+  "email": [
+    "courriel"
+  ],
+  "importance": [
+    "importance"
+  ],
+  "punctuality": [
+    "ponctualité"
+  ],
+  "folder": [
+    "dossier",
+    "fermé"
+  ],
+  "neatly": [
+    "soigneusement"
+  ],
+  "closed": [
+    "fermé"
+  ],
+  "manager": [
+    "manager"
+  ],
+  "welcomes": [
+    "accueille"
+  ],
+  "project": [
+    "projet"
+  ],
+  "team": [
+    "équipe"
+  ],
+  "displays": [
+    "affiche",
+    "écran"
+  ],
+  "shared": [
+    "partagé"
+  ],
+  "calendar": [
+    "calendrier"
+  ],
+  "screen": [
+    "écran"
+  ],
+  "how": [
+    "comment",
+    "que"
+  ],
+  "manages": [
+    "gère"
+  ],
+  "multiple": [
+    "plusieurs"
+  ],
+  "deadlines": [
+    "délais"
+  ],
+  "fall": [
+    "tombent",
+    "automne"
+  ],
+  "same": [
+    "même"
+  ],
+  "week": [
+    "semaine"
+  ],
+  "calmly": [
+    "calmement"
+  ],
+  "explains": [
+    "explique"
+  ],
+  "writes": [
+    "écrit"
+  ],
+  "priorities": [
+    "priorités"
+  ],
+  "each": [
+    "chaque",
+    "à"
+  ],
+  "updates": [
+    "met"
+  ],
+  "board": [
+    "tableau"
+  ],
+  "noon": [
+    "midi"
+  ],
+  "twenty": [
+    "vingt"
+  ],
+  "continue": [
+    "continuer",
+    "des",
+    "de"
+  ],
+  "discussing": [
+    "discutent"
+  ],
+  "possible": [
+    "possibles"
+  ],
+  "training": [
+    "formations"
+  ],
+  "stand": [
+    "tenir",
+    "position",
+    "attendait",
+    "lèvent",
+    "lever",
+    "pris"
+  ],
+  "say": [
+    "dire",
+    "dit"
+  ],
+  "descends": [
+    "descend"
+  ],
+  "stairs": [
+    "escaliers",
+    "escalier"
+  ],
+  "thinking": [
+    "pensant",
+    "pensais",
+    "repensait"
+  ],
+  "thank-you": [
+    "remerciement"
+  ],
+  "send": [
+    "enverra"
+  ],
+  "highlighting": [
+    "soulignant"
+  ],
+  "availability": [
+    "disponibilité"
+  ],
+  "second": [
+    "seconde",
+    "second"
+  ],
+  "other": [
+    "autres",
+    "autre",
+    "anciens"
+  ],
+  "gardens": [
+    "jardins"
+  ],
+  "vale": [
+    "vallée"
+  ],
+  "autumn": [
+    "automne"
+  ],
+  "smoke": [
+    "fumée"
+  ],
+  "trail": [
+    "traînée"
+  ],
+  "summer": [
+    "été"
+  ],
+  "flowers": [
+    "fleurs"
+  ],
+  "red": [
+    "rouge",
+    "rouges"
+  ],
+  "blazes": [
+    "flamboie",
+    "feu"
+  ],
+  "song": [
+    "chanson"
+  ],
+  "seasons": [
+    "saisons"
+  ],
+  "bright": [
+    "brillants"
+  ],
+  "fires": [
+    "feux"
+  ],
+  "julie": [
+    "julie"
+  ],
+  "invites": [
+    "invite"
+  ],
+  "paul": [
+    "paul"
+  ],
+  "decide": [
+    "décident"
+  ],
+  "quiche": [
+    "quiche"
+  ],
+  "suggests": [
+    "propose"
+  ],
+  "excellent": [
+    "excellente",
+    "excellent"
+  ],
+  "idea": [
+    "idée"
+  ],
+  "tomatoes": [
+    "tomates"
+  ],
+  "aroma": [
+    "parfum"
+  ],
+  "filling": [
+    "emplit"
+  ],
+  "kitchen": [
+    "cuisine"
+  ],
+  "cracks": [
+    "casse"
+  ],
+  "eggs": [
+    "œufs"
+  ],
+  "bowl": [
+    "bol"
+  ],
+  "adds": [
+    "ajoute"
+  ],
+  "creating": [
+    "créant"
+  ],
+  "smooth": [
+    "onctueux"
+  ],
+  "mixture": [
+    "mélange"
+  ],
+  "need": [
+    "faut"
+  ],
+  "grates": [
+    "râpe"
+  ],
+  "mix": [
+    "mélangent"
+  ],
+  "oven": [
+    "four"
+  ],
+  "wait": [
+    "attendant",
+    "attendez"
+  ],
+  "crisp": [
+    "croquante",
+    "croquants"
+  ],
+  "salad": [
+    "salade"
+  ],
+  "vinaigrette": [
+    "vinaigrette"
+  ],
+  "thirty": [
+    "trente",
+    "trentaine"
+  ],
+  "ready": [
+    "prêts",
+    "prête",
+    "cuisine"
+  ],
+  "whole": [
+    "entiers",
+    "toute",
+    "tout"
+  ],
+  "sit": [
+    "assoient"
+  ],
+  "table": [
+    "table"
+  ],
+  "exclaims": [
+    "exclame"
+  ],
+  "well": [
+    "bien"
+  ],
+  "laughs": [
+    "rit"
+  ],
+  "finish": [
+    "finissent"
+  ],
+  "chocolate": [
+    "chocolat"
+  ],
+  "fondant": [
+    "fondant"
+  ],
+  "tea": [
+    "thé"
+  ],
+  "arrived": [
+    "arrivée",
+    "arriva",
+    "arrivé"
+  ],
+  "station": [
+    "gare"
+  ],
+  "suitcase": [
+    "valise"
+  ],
+  "too": [
+    "aussi",
+    "trop"
+  ],
+  "heavy": [
+    "lourde",
+    "lourd",
+    "son"
+  ],
+  "lukewarm": [
+    "tiède"
+  ],
+  "didn't": [
+    "répondit"
+  ],
+  "understand": [
+    "compris",
+    "comprendre"
+  ],
+  "first": [
+    "première",
+    "premier",
+    "premiers",
+    "début",
+    "abord"
+  ],
+  "announcement": [
+    "annonce"
+  ],
+  "asked": [
+    "demandé",
+    "demandèrent",
+    "demanda"
+  ],
+  "smiling": [
+    "souriante"
+  ],
+  "platform": [
+    "quai"
+  ],
+  "train": [
+    "train"
+  ],
+  "marseille": [
+    "marseille"
+  ],
+  "leave": [
+    "part"
+  ],
+  "showed": [
+    "montra",
+    "montrait",
+    "indiquait"
+  ],
+  "delay": [
+    "retard",
+    "restait"
+  ],
+  "remained": [
+    "restait",
+    "resta"
+  ],
+  "checked": [
+    "vérifié"
+  ],
+  "connection": [
+    "correspondance"
+  ],
+  "noted": [
+    "noté",
+    "noter"
+  ],
+  "number": [
+    "numéro"
+  ],
+  "notebook": [
+    "carnet"
+  ],
+  "during": [
+    "pendant"
+  ],
+  "watched": [
+    "regardait",
+    "regarda",
+    "observa",
+    "observait",
+    "vit"
+  ],
+  "olive": [
+    "oliviers"
+  ],
+  "houses": [
+    "maisons"
+  ],
+  "felt": [
+    "senti",
+    "sentit",
+    "sentait",
+    "semblait",
+    "vu",
+    "chercher"
+  ],
+  "warmer": [
+    "chaud"
+  ],
+  "reflecting": [
+    "refléter"
+  ],
+  "trip": [
+    "voyage"
+  ],
+  "beginning": [
+    "commençait",
+    "entamait"
+  ],
+  "emma": [
+    "emma"
+  ],
+  "lyon": [
+    "lyon"
+  ],
+  "saturday": [
+    "samedi"
+  ],
+  "curiosity": [
+    "curiosité"
+  ],
+  "wanted": [
+    "voulait",
+    "voulaient",
+    "voulais"
+  ],
+  "explore": [
+    "explorer"
+  ],
+  "enjoy": [
+    "savourer"
+  ],
+  "saône": [
+    "saône"
+  ],
+  "leaving": [
+    "sortant",
+    "déposé"
+  ],
+  "hotel": [
+    "hôtel"
+  ],
+  "looked": [
+    "regarda",
+    "regardaient",
+    "cherché",
+    "sentait"
+  ],
+  "brioche": [
+    "brioche"
+  ],
+  "took": [
+    "pris",
+    "prenait",
+    "faisait",
+    "a",
+    "est"
+  ],
+  "wrong": [
+    "mauvais"
+  ],
+  "far": [
+    "loin",
+    "beaucoup"
+  ],
+  "center": [
+    "centre"
+  ],
+  "panicking": [
+    "paniquer"
+  ],
+  "explained": [
+    "expliqué",
+    "expliquait",
+    "expliqua"
+  ],
+  "route": [
+    "itinéraire",
+    "chemin"
+  ],
+  "reached": [
+    "atteignit",
+    "arrivée"
+  ],
+  "just": [
+    "juste",
+    "mais"
+  ],
+  "before": [
+    "avant"
+  ],
+  "tired": [
+    "fatiguée",
+    "fatigué"
+  ],
+  "nadia": [
+    "nadia"
+  ],
+  "thought": [
+    "pensait",
+    "pensa",
+    "réfléchit",
+    "croyais",
+    "cru",
+    "vous",
+    "repensait",
+    "repensa",
+    "entendit"
+  ],
+  "ordinary": [
+    "ordinaire"
+  ],
+  "office": [
+    "bureau",
+    "cabinet"
+  ],
+  "nine": [
+    "neuf"
+  ],
+  "turned": [
+    "tourna"
+  ],
+  "computer": [
+    "ordinateur"
+  ],
+  "began": [
+    "commencé",
+    "commença",
+    "commencèrent",
+    "mit",
+    "mirent"
+  ],
+  "however": [
+    "pourtant"
+  ],
+  "colleagues": [
+    "collègues"
+  ],
+  "seemed": [
+    "semblaient",
+    "semblait"
+  ],
+  "quieter": [
+    "silencieux"
+  ],
+  "than": [
+    "que"
+  ],
+  "meeting": [
+    "rencontre",
+    "réunion",
+    "rempli",
+    "présenté",
+    "vu"
+  ],
+  "room": [
+    "chambre",
+    "pièce",
+    "salle",
+    "salon"
+  ],
+  "opened": [
+    "ouvert",
+    "ouvrit"
+  ],
+  "everyone": [
+    "chacun",
+    "tout",
+    "toutes"
+  ],
+  "shouted": [
+    "crié"
+  ],
+  "surprise": [
+    "surprise"
+  ],
+  "card": [
+    "carte"
+  ],
+  "signed": [
+    "signée"
+  ],
+  "forgotten": [
+    "oublié"
+  ],
+  "anniversary": [
+    "anniversaire"
+  ],
+  "laughed": [
+    "riait"
+  ],
+  "lasted": [
+    "duré",
+    "dura"
+  ],
+  "only": [
+    "seulement",
+    "que",
+    "mais"
+  ],
+  "fifteen": [
+    "quinze"
+  ],
+  "strolls": [
+    "promène"
+  ],
+  "through": [
+    "dans"
+  ],
+  "wicker": [
+    "osier"
+  ],
+  "whirlwind": [
+    "tourbillon"
+  ],
+  "colors": [
+    "couleurs"
+  ],
+  "sounds": [
+    "son",
+    "sons",
+    "voix",
+    "de"
+  ],
+  "fruits": [
+    "fruits"
+  ],
+  "vegetables": [
+    "légumes"
+  ],
+  "yellow": [
+    "jaunes"
+  ],
+  "everywhere": [
+    "partout"
+  ],
+  "kilo": [
+    "kilo"
+  ],
+  "apples": [
+    "pommes"
+  ],
+  "seller": [
+    "vendeur"
+  ],
+  "orange": [
+    "orange"
+  ],
+  "creamy": [
+    "crémeux"
+  ],
+  "six": [
+    "six"
+  ],
+  "drawn": [
+    "attirée"
+  ],
+  "tulips": [
+    "tulipes"
+  ],
+  "bouquet": [
+    "bouquet"
+  ],
+  "chooses": [
+    "choisit"
+  ],
+  "pink": [
+    "roses"
+  ],
+  "now": [
+    "maintenant",
+    "désormais"
+  ],
+  "vase": [
+    "vase"
+  ],
+  "rabbit": [
+    "lapin"
+  ],
+  "snail": [
+    "escargot",
+    "escargots"
+  ],
+  "can't": [
+    "peut",
+    "sais",
+    "sait",
+    "savoir"
+  ],
+  "know": [
+    "sais",
+    "savait",
+    "savoir",
+    "connaissez",
+    "ignorer",
+    "a",
+    "bien"
+  ],
+  "crawl": [
+    "ramper",
+    "faire"
+  ],
+  "ground": [
+    "terre"
+  ],
+  "prepared": [
+    "prépara"
+  ],
+  "hundred": [
+    "cent"
+  ],
+  "wrote": [
+    "écrivit",
+    "écrit"
+  ],
+  "papers": [
+    "papiers"
+  ],
+  "comes": [
+    "viendra"
+  ],
+  "told": [
+    "dit",
+    "racontés",
+    "racontait",
+    "raconta"
+  ],
+  "hide": [
+    "cacher"
+  ],
+  "bushes": [
+    "buissons"
+  ],
+  "race": [
+    "course"
+  ],
+  "win": [
+    "gagner",
+    "arriva"
+  ],
+  "snails": [
+    "escargots",
+    "escargot"
+  ],
+  "lined": [
+    "ligne"
+  ],
+  "track": [
+    "piste"
+  ],
+  "passed": [
+    "passage"
+  ],
+  "shout": [
+    "crie",
+    "crier"
+  ],
+  "called": [
+    "appelait",
+    "lança"
+  ],
+  "hidden": [
+    "cachés",
+    "cachées"
+  ],
+  "answered": [
+    "répondait",
+    "répondit"
+  ],
+  "lay": [
+    "coucha",
+    "était",
+    "suis",
+    "est"
+  ],
+  "saying": [
+    "dit",
+    "dire",
+    "lut"
+  ],
+  "won": [
+    "gagné",
+    "gagna"
+  ],
+  "because": [
+    "car"
+  ],
+  "cleverness": [
+    "intelligence"
+  ],
+  "years": [
+    "années",
+    "ans"
+  ],
+  "group": [
+    "groupe"
+  ],
+  "horned": [
+    "cornes"
+  ],
+  "decided": [
+    "décida"
+  ],
+  "big": [
+    "grande",
+    "grand",
+    "grands"
+  ],
+  "party": [
+    "fête",
+    "groupe"
+  ],
+  "high": [
+    "haut",
+    "hautes"
+  ],
+  "mountains": [
+    "montagnes"
+  ],
+  "invited": [
+    "invitèrent",
+    "invita"
+  ],
+  "horns": [
+    "cornes"
+  ],
+  "else": [
+    "autres",
+    "autre"
+  ],
+  "heard": [
+    "entendit",
+    "entendirent"
+  ],
+  "going": [
+    "vais",
+    "allions",
+    "allons",
+    "faire",
+    "partir",
+    "dit",
+    "marché"
+  ],
+  "he'd": [
+    "il"
+  ],
+  "stick": [
+    "collerait"
+  ],
+  "wax": [
+    "cire"
+  ],
+  "clever": [
+    "intelligent",
+    "malin",
+    "rusé"
+  ],
+  "allowed": [
+    "laissa"
+  ],
+  "taking": [
+    "avait",
+    "était",
+    "problème"
+  ],
+  "place": [
+    "place",
+    "endroit",
+    "lieu",
+    "point"
+  ],
+  "started": [
+    "commença",
+    "mit",
+    "mirent"
+  ],
+  "heating": [
+    "chauffer"
+  ],
+  "melt": [
+    "fondre"
+  ],
+  "fell": [
+    "tombèrent",
+    "tomba",
+    "semblait"
+  ],
+  "shocked": [
+    "choqués"
+  ],
+  "who's": [
+    "qui"
+  ],
+  "did": [
+    "faire",
+    "fit",
+    "fait",
+    "venu",
+    "mit"
+  ],
+  "king": [
+    "roi",
+    "puis",
+    "pourra",
+    "pouvoir"
+  ],
+  "commanded": [
+    "ordonna"
+  ],
+  "grab": [
+    "attrapez",
+    "attrapèrent"
+  ],
+  "earth": [
+    "terre"
+  ],
+  "grabbed": [
+    "attrapez",
+    "attrapèrent",
+    "attrapa"
+  ],
+  "threw": [
+    "jetèrent"
+  ],
+  "poor": [
+    "pauvre"
+  ],
+  "landed": [
+    "atterrit"
+  ],
+  "flattened": [
+    "aplatit"
+  ],
+  "snout": [
+    "groin"
+  ],
+  "pig's": [
+    "cochon"
+  ],
+  "flat": [
+    "plat",
+    "plats"
+  ],
+  "been": [
+    "sois",
+    "est",
+    "était",
+    "faisait"
+  ],
+  "way": [
+    "chemin"
+  ],
+  "ever": [
+    "jamais",
+    "depuis"
+  ],
+  "since": [
+    "depuis",
+    "car",
+    "comme"
+  ],
+  "ball": [
+    "ballon"
+  ],
+  "back": [
+    "derrière",
+    "datait",
+    "ramené",
+    "rentré"
+  ],
+  "fun": [
+    "amusant",
+    "jouer"
+  ],
+  "went": [
+    "alla",
+    "passa",
+    "marché",
+    "monta"
+  ],
+  "wall": [
+    "mur"
+  ],
+  "jumped": [
+    "sauta"
+  ],
+  "played": [
+    "jouèrent"
+  ],
+  "walking": [
+    "marchait"
+  ],
+  "bush": [
+    "brousse"
+  ],
+  "suddenly": [
+    "soudain"
+  ],
+  "met": [
+    "rencontra"
+  ],
+  "lion": [
+    "lion"
+  ],
+  "resting": [
+    "reposait"
+  ],
+  "winter": [
+    "hiver"
+  ],
+  "sudden": [
+    "soudaine"
+  ],
+  "fear": [
+    "peur"
+  ],
+  "rumble": [
+    "grondait"
+  ],
+  "stomach": [
+    "estomac",
+    "ventre"
+  ],
+  "himself": [
+    "se"
+  ],
+  "tall": [
+    "haut",
+    "grand"
+  ],
+  "waiting": [
+    "attendant",
+    "attendaient",
+    "attendait",
+    "tenir"
+  ],
+  "or": [
+    "ou"
+  ],
+  "woke": [
+    "réveilla",
+    "réveillèrent"
+  ],
+  "fast": [
+    "vite",
+    "profondément"
+  ],
+  "crashed": [
+    "écrasa"
+  ],
+  "both": [
+    "deux",
+    "et"
+  ],
+  "confused": [
+    "confus"
+  ],
+  "frightened": [
+    "effrayés"
+  ],
+  "forgot": [
+    "oublia"
+  ],
+  "ran": [
+    "courut",
+    "couraient"
+  ],
+  "life": [
+    "vie"
+  ],
+  "direction": [
+    "direction"
+  ],
+  "realized": [
+    "réalisa",
+    "rendit"
+  ],
+  "running": [
+    "courir",
+    "courait"
+  ],
+  "escaped": [
+    "évita"
+  ],
+  "being": [
+    "être",
+    "était",
+    "fais"
+  ],
+  "eaten": [
+    "mangé"
+  ],
+  "stalls": [
+    "étals"
+  ],
+  "overflowed": [
+    "débordaient"
+  ],
+  "spices": [
+    "épices"
+  ],
+  "stall": [
+    "stand"
+  ],
+  "turn": [
+    "tour"
+  ],
+  "chloé": [
+    "chloé"
+  ],
+  "last": [
+    "dernière",
+    "dernier",
+    "enfin",
+    "dit"
+  ],
+  "portion": [
+    "portion"
+  ],
+  "cheesemonger": [
+    "fromager"
+  ],
+  "announced": [
+    "annonça"
+  ],
+  "came": [
+    "venue",
+    "venir",
+    "arriva"
+  ],
+  "young": [
+    "jeune"
+  ],
+  "hugo": [
+    "hugo"
+  ],
+  "exchanged": [
+    "échangèrent"
+  ],
+  "madam": [
+    "madame"
+  ],
+  "offered": [
+    "proposa"
+  ],
+  "politely": [
+    "poliment"
+  ],
+  "hesitated": [
+    "hésita"
+  ],
+  "really": [
+    "vraiment"
+  ],
+  "think": [
+    "pense",
+    "crois",
+    "vous"
+  ],
+  "made": [
+    "fit",
+    "fait",
+    "ont",
+    "avait",
+    "as",
+    "alla",
+    "pris",
+    "prit",
+    "est"
+  ],
+  "elegant": [
+    "élégant"
+  ],
+  "gesture": [
+    "geste"
+  ],
+  "i'll": [
+    "un",
+    "je"
+  ],
+  "perhaps": [
+    "peut-être"
+  ],
+  "could": [
+    "pouvaient",
+    "pouvoir",
+    "pouvait",
+    "puisse",
+    "su",
+    "arrivait",
+    "arrivée"
+  ],
+  "share": [
+    "partager",
+    "portion"
+  ],
+  "amused": [
+    "amusé"
+  ],
+  "wrapped": [
+    "emballait",
+    "mirent"
+  ],
+  "portions": [
+    "parts"
+  ],
+  "chatting": [
+    "discuter"
+  ],
+  "architect": [
+    "architecte"
+  ],
+  "bookshop": [
+    "librairie"
+  ],
+  "taste": [
+    "goût"
+  ],
+  "wine": [
+    "vin"
+  ],
+  "bistro": [
+    "bistro"
+  ],
+  "show": [
+    "montrerai",
+    "montrer",
+    "rendre"
+  ],
+  "competition": [
+    "compétition"
+  ],
+  "date": [
+    "date",
+    "rendez-vous",
+    "vous"
+  ],
+  "former": [
+    "anciens",
+    "ancienne",
+    "étaient"
+  ],
+  "students": [
+    "étudiants",
+    "élèves"
+  ],
+  "reunion": [
+    "réunion"
+  ],
+  "garlands": [
+    "guirlandes"
+  ],
+  "brought": [
+    "apporta",
+    "ramené",
+    "avait"
+  ],
+  "local": [
+    "local"
+  ],
+  "cider": [
+    "cidre"
+  ],
+  "classmates": [
+    "camarades"
+  ],
+  "hadn't": [
+    "avait",
+    "étaient",
+    "fait"
+  ],
+  "seen": [
+    "vus",
+    "vue"
+  ],
+  "rummaging": [
+    "fouillant"
+  ],
+  "box": [
+    "boîte"
+  ],
+  "pierre": [
+    "pierre"
+  ],
+  "pulled": [
+    "sortit"
+  ],
+  "yellowed": [
+    "jauni",
+    "jaunie"
+  ],
+  "remember": [
+    "souvenez"
+  ],
+  "faces": [
+    "visages"
+  ],
+  "lit": [
+    "allumé",
+    "feu",
+    "illuminèrent",
+    "jour"
+  ],
+  "photo": [
+    "photo"
+  ],
+  "general": [
+    "générale"
+  ],
+  "strike": [
+    "grève"
+  ],
+  "figure": [
+    "silhouette"
+  ],
+  "person": [
+    "personne"
+  ],
+  "i've": [
+    "un",
+    "je"
+  ],
+  "never": [
+    "jamais"
+  ],
+  "silence": [
+    "silence",
+    "secret"
+  ],
+  "settled": [
+    "installa"
+  ],
+  "around": [
+    "autour",
+    "vers",
+    "quelques",
+    "dans"
+  ],
+  "hides": [
+    "cache"
+  ],
+  "secret": [
+    "secret"
+  ],
+  "murmured": [
+    "murmura"
+  ],
+  "gaze": [
+    "regard",
+    "regards",
+    "fixé"
+  ],
+  "fixed": [
+    "fixé"
+  ],
+  "image": [
+    "image"
+  ],
+  "froze": [
+    "figèrent"
+  ],
+  "stared": [
+    "fixé"
+  ],
+  "buzzing": [
+    "bourdonner"
+  ],
+  "become": [
+    "devenue"
+  ],
+  "island": [
+    "île"
+  ],
+  "knew": [
+    "savait",
+    "connaissait",
+    "ignorer",
+    "bien"
+  ],
+  "guessed": [
+    "devinait"
+  ],
+  "our": [
+    "notre"
+  ],
+  "substitute": [
+    "remplaçante"
+  ],
+  "joined": [
+    "rejoints"
+  ],
+  "support": [
+    "soutenir"
+  ],
+  "administration": [
+    "direction"
+  ],
+  "dismissed": [
+    "renvoyée"
+  ],
+  "nothing": [
+    "rien"
+  ],
+  "defend": [
+    "défendre"
+  ],
+  "contradicted": [
+    "contredit"
+  ],
+  "owner": [
+    "patron"
+  ],
+  "round": [
+    "tournée"
+  ],
+  "kouign-amann": [
+    "kouign-amann"
+  ],
+  "conversation": [
+    "conversation"
+  ],
+  "resumed": [
+    "reprit"
+  ],
+  "lower": [
+    "basse"
+  ],
+  "weight": [
+    "poids"
+  ],
+  "pressed": [
+    "pesait"
+  ],
+  "shoulders": [
+    "épaules"
+  ],
+  "slipped": [
+    "glissa"
+  ],
+  "understood": [
+    "comprit"
+  ],
+  "should": [
+    "devait",
+    "devrais",
+    "devant",
+    "dû",
+    "si"
+  ],
+  "stay": [
+    "rester",
+    "restez",
+    "resteraient",
+    "reste",
+    "être"
+  ],
+  "buried": [
+    "enfouis"
+  ],
+  "booked": [
+    "réservé"
+  ],
+  "visit": [
+    "visite",
+    "visiter"
+  ],
+  "rainy": [
+    "pluvieux"
+  ],
+  "tuesday": [
+    "mardi"
+  ],
+  "hated": [
+    "détestait"
+  ],
+  "queuing": [
+    "queue"
+  ],
+  "drew": [
+    "attirait",
+    "faire",
+    "avait"
+  ],
+  "glued": [
+    "collait"
+  ],
+  "fallen": [
+    "mortes"
+  ],
+  "museum": [
+    "musée"
+  ],
+  "clutched": [
+    "serrait",
+    "serra"
+  ],
+  "umbrella": [
+    "parapluie"
+  ],
+  "marble": [
+    "marbre"
+  ],
+  "almost": [
+    "comme"
+  ],
+  "fingers": [
+    "doigts",
+    "touchant"
+  ],
+  "brushing": [
+    "effleurant"
+  ],
+  "sculpted": [
+    "sculptée"
+  ],
+  "hand": [
+    "main"
+  ],
+  "ancient": [
+    "anciens"
+  ],
+  "gestures": [
+    "gestes"
+  ],
+  "november": [
+    "novembre"
+  ],
+  "even": [
+    "même",
+    "encore"
+  ],
+  "bilingual": [
+    "bilingues"
+  ],
+  "phrase": [
+    "phrase",
+    "mots"
+  ],
+  "patience": [
+    "patience"
+  ],
+  "material": [
+    "matériau"
+  ],
+  "modest": [
+    "modestes"
+  ],
+  "words": [
+    "paroles",
+    "mots"
+  ],
+  "rush": [
+    "pressées"
+  ],
+  "hurried": [
+    "pressées"
+  ],
+  "visits": [
+    "visites"
+  ],
+  "damp": [
+    "humide",
+    "son"
+  ],
+  "garden": [
+    "jardin"
+  ],
+  "few": [
+    "quelques"
+  ],
+  "thinker": [
+    "penseur"
+  ],
+  "simply": [
+    "simplement",
+    "mais"
+  ],
+  "closing": [
+    "fermer"
+  ],
+  "bought": [
+    "acheté",
+    "acheta",
+    "achetées"
+  ],
+  "preferred": [
+    "préférait"
+  ],
+  "blurry": [
+    "floues"
+  ],
+  "images": [
+    "images"
+  ],
+  "mind": [
+    "mémoire",
+    "dérangeait"
+  ],
+  "rather": [
+    "plutôt"
+  ],
+  "perfect": [
+    "parfait"
+  ],
+  "file": [
+    "fichier"
+  ],
+  "returned": [
+    "rendit",
+    "revinrent",
+    "revenait",
+    "rentrée"
+  ],
+  "feet": [
+    "pieds"
+  ],
+  "monuments": [
+    "monuments"
+  ],
+  "demand": [
+    "demandent"
+  ],
+  "final": [
+    "finale"
+  ],
+  "reread": [
+    "relu"
+  ],
+  "sentence": [
+    "phrase"
+  ],
+  "repeated": [
+    "répétée"
+  ],
+  "aloud": [
+    "haute"
+  ],
+  "continued": [
+    "continuait",
+    "de"
+  ],
+  "quiet": [
+    "silence"
+  ],
+  "weeks": [
+    "semaines"
+  ],
+  "regular": [
+    "régulier"
+  ],
+  "sound": [
+    "bruit",
+    "de"
+  ],
+  "footsteps": [
+    "pas"
+  ],
+  "disturbing": [
+    "perturbait"
+  ],
+  "building's": [
+    "immeuble"
+  ],
+  "marc": [
+    "marc"
+  ],
+  "without": [
+    "sans"
+  ],
+  "hearing": [
+    "entendre"
+  ],
+  "goings": [
+    "allées"
+  ],
+  "loud": [
+    "bruyants"
+  ],
+  "twice": [
+    "deux"
+  ],
+  "offended": [
+    "vexée"
+  ],
+  "sighed": [
+    "soupira"
+  ],
+  "right": [
+    "droit",
+    "bon"
+  ],
+  "often": [
+    "souvent"
+  ],
+  "danced": [
+    "dansait",
+    "dansa"
+  ],
+  "gathered": [
+    "réunissait"
+  ],
+  "courage": [
+    "courage"
+  ],
+  "apologize": [
+    "excuser"
+  ],
+  "noise": [
+    "bruit"
+  ],
+  "rehearse": [
+    "répète"
+  ],
+  "expected": [
+    "attendait",
+    "porte"
+  ],
+  "aggressive": [
+    "agressive"
+  ],
+  "response": [
+    "réponse"
+  ],
+  "oh": [
+    "ah"
+  ],
+  "uh": [
+    "euh"
+  ],
+  "unpleasant": [
+    "désagréable"
+  ],
+  "landing": [
+    "palier"
+  ],
+  "noticed": [
+    "remarqua"
+  ],
+  "stacked": [
+    "empilés",
+    "empilaient"
+  ],
+  "novel": [
+    "roman"
+  ],
+  "finishing": [
+    "finir"
+  ],
+  "recognized": [
+    "reconnut"
+  ],
+  "cover": [
+    "couverture"
+  ],
+  "month": [
+    "mois"
+  ],
+  "lend": [
+    "prête"
+  ],
+  "later": [
+    "tard"
+  ],
+  "better": [
+    "bonne",
+    "mieux"
+  ],
+  "loan": [
+    "prêt"
+  ],
+  "invitation": [
+    "invitation"
+  ],
+  "discuss": [
+    "discuter"
+  ],
+  "completely": [
+    "complètement"
+  ],
+  "friendly": [
+    "amical"
+  ],
+  "text": [
+    "sms"
+  ],
+  "accompanied": [
+    "accompagnait"
+  ],
+  "nights": [
+    "soirs"
+  ],
+  "guest": [
+    "hôtes"
+  ],
+  "provence": [
+    "provence"
+  ],
+  "plan": [
+    "plan"
+  ],
+  "simple": [
+    "simple"
+  ],
+  "rent": [
+    "louer"
+  ],
+  "bike": [
+    "vélo"
+  ],
+  "lavender": [
+    "lavande"
+  ],
+  "fields": [
+    "champs"
+  ],
+  "crowds": [
+    "foule"
+  ],
+  "village": [
+    "village"
+  ],
+  "stretched": [
+    "étendaient"
+  ],
+  "eye": [
+    "vue"
+  ],
+  "purple": [
+    "violets"
+  ],
+  "innkeeper": [
+    "aubergiste"
+  ],
+  "sixties": [
+    "soixantaine"
+  ],
+  "welcomed": [
+    "accueillit"
+  ],
+  "i'd": [
+    "je"
+  ],
+  "against": [
+    "contre"
+  ],
+  "road": [
+    "route"
+  ],
+  "today": [
+    "aujourd'hui"
+  ],
+  "hands": [
+    "mains"
+  ],
+  "there's": [
+    "y"
+  ],
+  "festival": [
+    "fête"
+  ],
+  "guidebook": [
+    "guide"
+  ],
+  "indicated": [
+    "indiquait"
+  ],
+  "precise": [
+    "précis"
+  ],
+  "heat": [
+    "chaleur",
+    "feu"
+  ],
+  "becoming": [
+    "devenait"
+  ],
+  "intense": [
+    "intense"
+  ],
+  "lunch": [
+    "déjeuner"
+  ],
+  "placed": [
+    "posa",
+    "fit"
+  ],
+  "platter": [
+    "plateau"
+  ],
+  "cheeses": [
+    "fromages"
+  ],
+  "tapenade": [
+    "tapenade"
+  ],
+  "accepted": [
+    "accepta"
+  ],
+  "shaded": [
+    "ombragée"
+  ],
+  "rosé": [
+    "rosé"
+  ],
+  "talked": [
+    "parlait"
+  ],
+  "planted": [
+    "planté"
+  ],
+  "war": [
+    "guerre"
+  ],
+  "listened": [
+    "écoutait"
+  ],
+  "fascinated": [
+    "fasciné"
+  ],
+  "you'll": [
+    "vous"
+  ],
+  "tomorrow": [
+    "demain"
+  ],
+  "real": [
+    "vrai"
+  ],
+  "provençal": [
+    "provençal"
+  ],
+  "knows": [
+    "connaît"
+  ],
+  "recipes": [
+    "recettes"
+  ],
+  "find": [
+    "trouve",
+    "trouver",
+    "retrouver"
+  ],
+  "guidebooks": [
+    "guides"
+  ],
+  "clear": [
+    "clair",
+    "débarrasser"
+  ],
+  "washing": [
+    "lavant"
+  ],
+  "impromptu": [
+    "impromptue"
+  ],
+  "worth": [
+    "valait"
+  ],
+  "more": [
+    "plus",
+    "mieux",
+    "peu"
+  ],
+  "any": [
+    "tous",
+    "de"
+  ],
+  "planned": [
+    "planifié"
+  ],
+  "itinerary": [
+    "itinéraire"
+  ],
+  "memory": [
+    "mémoire",
+    "souvenir"
+  ],
+  "eagle": [
+    "aigle"
+  ],
+  "strong": [
+    "fort",
+    "forts"
+  ],
+  "kingly": [
+    "royal"
+  ],
+  "crown": [
+    "couronne"
+  ],
+  "calls": [
+    "appelle",
+    "dit"
+  ],
+  "sad": [
+    "triste"
+  ],
+  "another": [
+    "autre",
+    "autres"
+  ],
+  "ostrich": [
+    "autruche"
+  ],
+  "largest": [
+    "grande",
+    "grands"
+  ],
+  "roars": [
+    "rugit"
+  ],
+  "fly": [
+    "voler",
+    "vola"
+  ],
+  "peacock": [
+    "paon"
+  ],
+  "tail": [
+    "queue"
+  ],
+  "proud": [
+    "orgueilleux"
+  ],
+  "owl": [
+    "hibou"
+  ],
+  "eyes": [
+    "trou"
+  ],
+  "rises": [
+    "lève"
+  ],
+  "highest": [
+    "haut",
+    "hautes",
+    "haute"
+  ],
+  "flew": [
+    "vola",
+    "voler"
+  ],
+  "goose": [
+    "oie"
+  ],
+  "straight": [
+    "droit"
+  ],
+  "world": [
+    "monde",
+    "univers"
+  ],
+  "above": [
+    "au-dessus"
+  ],
+  "vulture": [
+    "vautour"
+  ],
+  "stopping": [
+    "arrêter"
+  ],
+  "tiny": [
+    "minuscule"
+  ],
+  "voice": [
+    "voix",
+    "son"
+  ],
+  "smallest": [
+    "petit",
+    "minuscule"
+  ],
+  "great": [
+    "grandes"
+  ],
+  "wing": [
+    "aile"
+  ],
+  "feathers": [
+    "plumes"
+  ],
+  "beat": [
+    "battras"
+  ],
+  "higher": [
+    "haut"
+  ],
+  "exhausted": [
+    "épuisé"
+  ],
+  "further": [
+    "loin"
+  ],
+  "sailed": [
+    "aile"
+  ],
+  "furious": [
+    "furieux"
+  ],
+  "quick": [
+    "rapide"
+  ],
+  "angry": [
+    "colère"
+  ],
+  "empty": [
+    "vide"
+  ],
+  "snake": [
+    "serpent"
+  ],
+  "hole": [
+    "trou"
+  ],
+  "guard": [
+    "garde"
+  ],
+  "catch": [
+    "attraper"
+  ],
+  "sat": [
+    "assit"
+  ],
+  "escape": [
+    "échapper"
+  ],
+  "hunts": [
+    "chasse"
+  ],
+  "sleeps": [
+    "dort"
+  ],
+  "serious": [
+    "sérieux",
+    "grave"
+  ],
+  "wound": [
+    "blessure"
+  ],
+  "leg": [
+    "jambe"
+  ],
+  "wife": [
+    "femme"
+  ],
+  "couple": [
+    "couple"
+  ],
+  "sons": [
+    "fils"
+  ],
+  "daughter": [
+    "fille"
+  ],
+  "daughter's": [
+    "fille"
+  ],
+  "duty": [
+    "devoir"
+  ],
+  "care": [
+    "soin"
+  ],
+  "land": [
+    "terre",
+    "pays"
+  ],
+  "grazed": [
+    "paître"
+  ],
+  "girl": [
+    "fille"
+  ],
+  "villagers": [
+    "villageois"
+  ],
+  "liked": [
+    "aimaient",
+    "voulaient"
+  ],
+  "respected": [
+    "respectaient",
+    "respectait"
+  ],
+  "parents": [
+    "parents"
+  ],
+  "husband": [
+    "mari"
+  ],
+  "set": [
+    "fixèrent",
+    "disposa"
+  ],
+  "difficult": [
+    "difficile"
+  ],
+  "task": [
+    "tâche"
+  ],
+  "order": [
+    "ordre"
+  ],
+  "anyone": [
+    "personne"
+  ],
+  "marry": [
+    "épouser"
+  ],
+  "herb": [
+    "herbe"
+  ],
+  "lake": [
+    "lac"
+  ],
+  "heal": [
+    "guérirait",
+    "guérir"
+  ],
+  "father's": [
+    "père",
+    "était"
+  ],
+  "filled": [
+    "rempli"
+  ],
+  "dangerous": [
+    "dangereux"
+  ],
+  "spirits": [
+    "esprits"
+  ],
+  "men": [
+    "hommes"
+  ],
+  "tried": [
+    "essayèrent",
+    "cherché"
+  ],
+  "return": [
+    "retour",
+    "revinrent",
+    "revenir",
+    "rentré"
+  ],
+  "worried": [
+    "inquiète"
+  ],
+  "brothers": [
+    "frères"
+  ],
+  "fetch": [
+    "chercher"
+  ],
+  "herself": [
+    "elle-même",
+    "se",
+    "ses"
+  ],
+  "failed": [
+    "échoué",
+    "réussir",
+    "dit"
+  ],
+  "succeed": [
+    "réussir"
+  ],
+  "carrying": [
+    "portait",
+    "porter"
+  ],
+  "wood": [
+    "bois"
+  ],
+  "carry": [
+    "portait",
+    "porter"
+  ],
+  "grateful": [
+    "reconnaissante"
+  ],
+  "reach": [
+    "atteindre",
+    "faire"
+  ],
+  "spirit": [
+    "esprits"
+  ],
+  "shore": [
+    "rive"
+  ],
+  "drinking": [
+    "buvait"
+  ],
+  "dancing": [
+    "dansait"
+  ],
+  "dived": [
+    "plongea"
+  ],
+  "swam": [
+    "nage"
+  ],
+  "waves": [
+    "vagues"
+  ],
+  "awake": [
+    "réveillés"
+  ],
+  "sang": [
+    "chanta"
+  ],
+  "taught": [
+    "apprise",
+    "appris"
+  ],
+  "scared": [
+    "peur"
+  ],
+  "treating": [
+    "soignée"
+  ],
+  "praised": [
+    "éloge"
+  ],
+  "hare": [
+    "lièvre"
+  ],
+  "elephant": [
+    "éléphant"
+  ],
+  "cunning": [
+    "rusé"
+  ],
+  "slow": [
+    "lent"
+  ],
+  "vain": [
+    "vaniteux"
+  ],
+  "pair": [
+    "paire"
+  ],
+  "iron": [
+    "fer"
+  ],
+  "hare's": [
+    "lièvre"
+  ],
+  "mine": [
+    "mienne"
+  ],
+  "others": [
+    "autres"
+  ],
+  "jealous": [
+    "jaloux"
+  ],
+  "excited": [
+    "excité"
+  ],
+  "agreed": [
+    "convinrent"
+  ],
+  "following": [
+    "suivant",
+    "suivante",
+    "après"
+  ],
+  "welcome": [
+    "bienvenue"
+  ],
+  "calmed": [
+    "calma"
+  ],
+  "led": [
+    "conduisit"
+  ],
+  "huge": [
+    "énorme"
+  ],
+  "forming": [
+    "former"
+  ],
+  "elephant's": [
+    "éléphant"
+  ],
+  "hooves": [
+    "sabots"
+  ],
+  "burn": [
+    "brûler"
+  ],
+  "pain": [
+    "douleur",
+    "mal"
+  ],
+  "move": [
+    "bougea",
+    "pas"
+  ],
+  "increased": [
+    "augmenta",
+    "augmentait"
+  ],
+  "crying": [
+    "pleurer",
+    "larmes"
+  ],
+  "otherwise": [
+    "sinon"
+  ],
+  "ugly": [
+    "laides"
+  ],
+  "tears": [
+    "larmes"
+  ],
+  "rolled": [
+    "roulaient"
+  ],
+  "face": [
+    "visage"
+  ],
+  "unfortunately": [
+    "malheureusement"
+  ],
+  "burned": [
+    "brûlé",
+    "avaient"
+  ],
+  "roaring": [
+    "rugissant"
+  ],
+  "ear": [
+    "oreille"
+  ],
+  "whispered": [
+    "chuchota"
+  ],
+  "having": [
+    "avoir",
+    "étais"
+  ],
+  "most": [
+    "plus",
+    "maintenant",
+    "près"
+  ],
+  "months": [
+    "mois"
+  ],
+  "badly": [
+    "tant",
+    "gravement"
+  ],
+  "burnt": [
+    "brûlés",
+    "avant"
+  ],
+  "managed": [
+    "réussit"
+  ],
+  "limping": [
+    "boitait"
+  ],
+  "limped": [
+    "boita"
+  ],
+  "limps": [
+    "boite"
+  ],
+  "sorting": [
+    "triant"
+  ],
+  "mail": [
+    "courrier"
+  ],
+  "addressed": [
+    "adresse",
+    "adressée"
+  ],
+  "address": [
+    "adresse",
+    "adressée"
+  ],
+  "existed": [
+    "existait"
+  ],
+  "rue": [
+    "rue"
+  ],
+  "fourteen": [
+    "quatorze"
+  ],
+  "norman": [
+    "normand"
+  ],
+  "meant": [
+    "disait"
+  ],
+  "stamp": [
+    "timbre"
+  ],
+  "dated": [
+    "datait"
+  ],
+  "ink": [
+    "encre"
+  ],
+  "legible": [
+    "lisible"
+  ],
+  "bore": [
+    "portait"
+  ],
+  "brief": [
+    "bref"
+  ],
+  "love": [
+    "aime"
+  ],
+  "signature": [
+    "signature"
+  ],
+  "initials": [
+    "initiales"
+  ],
+  "throwing": [
+    "jeter"
+  ],
+  "jacket": [
+    "veste"
+  ],
+  "urgency": [
+    "urgence"
+  ],
+  "vulnerability": [
+    "vulnérabilité"
+  ],
+  "touched": [
+    "touchait",
+    "touchant"
+  ],
+  "explain": [
+    "expliquer"
+  ],
+  "tobacco": [
+    "tabac"
+  ],
+  "lighthouse": [
+    "phare"
+  ],
+  "discouraged": [
+    "découragea"
+  ],
+  "sender": [
+    "expéditeur"
+  ],
+  "recipient": [
+    "destinataire"
+  ],
+  "knocked": [
+    "frappa"
+  ],
+  "retirement": [
+    "retraite"
+  ],
+  "oldest": [
+    "ancienne"
+  ],
+  "elderly": [
+    "vieille"
+  ],
+  "lady": [
+    "dame"
+  ],
+  "handwriting": [
+    "écriture"
+  ],
+  "immediately": [
+    "immédiatement"
+  ],
+  "trembled": [
+    "tremblèrent",
+    "tremblait",
+    "tremblé"
+  ],
+  "sea": [
+    "mer"
+  ],
+  "promised": [
+    "promis"
+  ],
+  "fishing": [
+    "pêche"
+  ],
+  "season": [
+    "saison"
+  ],
+  "ship": [
+    "bateau"
+  ],
+  "trace": [
+    "trace"
+  ],
+  "wiping": [
+    "essuyant"
+  ],
+  "word": [
+    "mot",
+    "dit"
+  ],
+  "chest": [
+    "poitrine"
+  ],
+  "silent": [
+    "silencieuse"
+  ],
+  "done": [
+    "fait"
+  ],
+  "anything": [
+    "rien"
+  ],
+  "extraordinary": [
+    "extraordinaire"
+  ],
+  "job": [
+    "travail",
+    "métier"
+  ],
+  "bit": [
+    "peu",
+    "moment"
+  ],
+  "soothed": [
+    "apaisé"
+  ],
+  "forty": [
+    "quarante"
+  ],
+  "gray": [
+    "gris"
+  ],
+  "salt": [
+    "sel"
+  ],
+  "iodine": [
+    "iode"
+  ],
+  "sailor's": [
+    "marin"
+  ],
+  "grandmother's": [
+    "grand-mère"
+  ],
+  "studio": [
+    "atelier"
+  ],
+  "montmartre": [
+    "montmartre"
+  ],
+  "discovered": [
+    "découvrit",
+    "comprendre"
+  ],
+  "canvases": [
+    "toiles"
+  ],
+  "walls": [
+    "murs"
+  ],
+  "finished": [
+    "achevées"
+  ],
+  "begun": [
+    "commencées"
+  ],
+  "marguerite": [
+    "marguerite"
+  ],
+  "painter": [
+    "peintre"
+  ],
+  "sixty": [
+    "soixante"
+  ],
+  "works": [
+    "œuvres",
+    "étudiées"
+  ],
+  "adorned": [
+    "ornaient"
+  ],
+  "galleries": [
+    "galeries"
+  ],
+  "studied": [
+    "étudiées"
+  ],
+  "tidying": [
+    "rangeant"
+  ],
+  "marguerite's": [
+    "marguerite"
+  ],
+  "passing": [
+    "décès"
+  ],
+  "strange": [
+    "étrange"
+  ],
+  "detail": [
+    "détail"
+  ],
+  "canvas": [
+    "toile"
+  ],
+  "carried": [
+    "portait"
+  ],
+  "clues": [
+    "indices"
+  ],
+  "carved": [
+    "gravé"
+  ],
+  "frame": [
+    "cadre"
+  ],
+  "initial": [
+    "initiale"
+  ],
+  "corner": [
+    "coin"
+  ],
+  "decipher": [
+    "décrypter"
+  ],
+  "arranged": [
+    "disposa",
+    "disposait"
+  ],
+  "chronological": [
+    "chronologique"
+  ],
+  "dates": [
+    "dates"
+  ],
+  "narrative": [
+    "récit",
+    "histoire"
+  ],
+  "emerged": [
+    "émergea"
+  ],
+  "exile": [
+    "exil"
+  ],
+  "child": [
+    "enfant"
+  ],
+  "promise": [
+    "promesse"
+  ],
+  "stopped": [
+    "cessé",
+    "cessa"
+  ],
+  "painting": [
+    "peindre"
+  ],
+  "twin": [
+    "jumeau"
+  ],
+  "lost": [
+    "perdu"
+  ],
+  "whose": [
+    "dont"
+  ],
+  "encode": [
+    "coder"
+  ],
+  "paintings": [
+    "tableaux"
+  ],
+  "telling": [
+    "raconter"
+  ],
+  "spent": [
+    "passa"
+  ],
+  "hours": [
+    "heures"
+  ],
+  "searching": [
+    "chercher"
+  ],
+  "answer": [
+    "répondit",
+    "réponse"
+  ],
+  "letter": [
+    "lettre",
+    "prends",
+    "avait"
+  ],
+  "easel": [
+    "chevalet"
+  ],
+  "drawer": [
+    "tiroir"
+  ],
+  "written": [
+    "écrite",
+    "rédigé"
+  ],
+  "testimony": [
+    "témoignage"
+  ],
+  "eighty": [
+    "quatre-vingts"
+  ],
+  "spoken": [
+    "parlé"
+  ],
+  "painted": [
+    "peinte"
+  ],
+  "organized": [
+    "organisa"
+  ],
+  "exhibition": [
+    "exposition"
+  ],
+  "factory": [
+    "fabrique"
+  ],
+  "shown": [
+    "montrées"
+  ],
+  "code": [
+    "code"
+  ],
+  "visitors": [
+    "visiteurs"
+  ],
+  "landscapes": [
+    "paysages"
+  ],
+  "known": [
+    "su",
+    "avait"
+  ],
+  "sometimes": [
+    "parfois"
+  ],
+  "form": [
+    "forme",
+    "former",
+    "est",
+    "fait"
+  ],
+  "week's": [
+    "semaine"
+  ],
+  "debate": [
+    "débat"
+  ],
+  "secularism": [
+    "laïcité"
+  ],
+  "public": [
+    "public",
+    "publics"
+  ],
+  "sensitive": [
+    "sensible"
+  ],
+  "topic": [
+    "sujet"
+  ],
+  "university": [
+    "université"
+  ],
+  "suburbs": [
+    "banlieue"
+  ],
+  "semester": [
+    "semestre"
+  ],
+  "notes": [
+    "notes"
+  ],
+  "spoke": [
+    "parla"
+  ],
+  "yet": [
+    "pourtant"
+  ],
+  "professor": [
+    "professeur"
+  ],
+  "state": [
+    "état"
+  ],
+  "neutrality": [
+    "neutralité"
+  ],
+  "period": [
+    "point"
+  ],
+  "religious": [
+    "religieux"
+  ],
+  "services": [
+    "services",
+    "publics"
+  ],
+  "several": [
+    "plusieurs"
+  ],
+  "heads": [
+    "têtes"
+  ],
+  "nodded": [
+    "hocha"
+  ],
+  "tighten": [
+    "serrer"
+  ],
+  "raised": [
+    "leva"
+  ],
+  "lowered": [
+    "baissa"
+  ],
+  "encouraged": [
+    "encouragea",
+    "encourager"
+  ],
+  "seem": [
+    "semblez"
+  ],
+  "speech": [
+    "parole"
+  ],
+  "seminar": [
+    "séminaire"
+  ],
+  "genuine": [
+    "réelle"
+  ],
+  "rhetorical": [
+    "rhétorique"
+  ],
+  "pressure": [
+    "pression"
+  ],
+  "year": [
+    "année"
+  ],
+  "isn't": [
+    "est"
+  ],
+  "absence": [
+    "absence"
+  ],
+  "religion": [
+    "religion"
+  ],
+  "guarantee": [
+    "garantie"
+  ],
+  "none": [
+    "aucune"
+  ],
+  "imposes": [
+    "impose"
+  ],
+  "its": [
+    "la",
+    "ce",
+    "sa"
+  ],
+  "truth": [
+    "vérité"
+  ],
+  "you're": [
+    "vous",
+    "tu",
+    "se"
+  ],
+  "protects": [
+    "protège"
+  ],
+  "excludes": [
+    "exclut"
+  ],
+  "different": [
+    "différent"
+  ],
+  "intervened": [
+    "intervint"
+  ],
+  "times": [
+    "heure",
+    "fois"
+  ],
+  "gaining": [
+    "gagnant",
+    "prise"
+  ],
+  "confidence": [
+    "fois",
+    "assurance"
+  ],
+  "differently": [
+    "autrement"
+  ],
+  "speak": [
+    "parler"
+  ],
+  "ideas": [
+    "idées"
+  ],
+  "refined": [
+    "affinent"
+  ],
+  "confrontation": [
+    "confrontation"
+  ],
+  "taken": [
+    "pris",
+    "prise",
+    "avait"
+  ],
+  "least": [
+    "moins"
+  ],
+  "bedroom": [
+    "chambre"
+  ],
+  "montforts": [
+    "montfort"
+  ],
+  "institution": [
+    "institution"
+  ],
+  "mahogany": [
+    "acajou"
+  ],
+  "sixteenth": [
+    "seizième"
+  ],
+  "arrondissement": [
+    "arrondissement"
+  ],
+  "clara": [
+    "clara"
+  ],
+  "always": [
+    "toujours"
+  ],
+  "silverware": [
+    "couverts"
+  ],
+  "surgical": [
+    "chirurgicale"
+  ],
+  "precision": [
+    "précision"
+  ],
+  "armchair": [
+    "fauteuil"
+  ],
+  "arm": [
+    "bras"
+  ],
+  "chosen": [
+    "choisi"
+  ],
+  "saint-émilion": [
+    "saint-émilion"
+  ],
+  "grand": [
+    "grand"
+  ],
+  "particularly": [
+    "particulièrement"
+  ],
+  "label": [
+    "étiquette"
+  ],
+  "estate": [
+    "domaine"
+  ],
+  "arranging": [
+    "disposer"
+  ],
+  "beneath": [
+    "sous"
+  ],
+  "question": [
+    "question"
+  ],
+  "belonged": [
+    "appartenait"
+  ],
+  "hélène": [
+    "hélène"
+  ],
+  "business": [
+    "entreprise"
+  ],
+  "conditions": [
+    "conditions"
+  ],
+  "openly": [
+    "ouvertement"
+  ],
+  "uttered": [
+    "prononcé"
+  ],
+  "surface": [
+    "surface"
+  ],
+  "broke": [
+    "brisa"
+  ],
+  "falsely": [
+    "faussement"
+  ],
+  "tone": [
+    "ton"
+  ],
+  "replied": [
+    "répondit"
+  ],
+  "trembling": [
+    "tremblante"
+  ],
+  "contained": [
+    "contenue"
+  ],
+  "anger": [
+    "colère"
+  ],
+  "coincidence": [
+    "hasard"
+  ],
+  "we're": [
+    "nous",
+    "on"
+  ],
+  "ruin": [
+    "gâcher"
+  ],
+  "tension": [
+    "tension"
+  ],
+  "betrayed": [
+    "trahissait"
+  ],
+  "unfolded": [
+    "déroula"
+  ],
+  "electric": [
+    "électrique"
+  ],
+  "atmosphere": [
+    "atmosphère",
+    "ambiance"
+  ],
+  "bite": [
+    "bouchée"
+  ],
+  "weigh": [
+    "peser"
+  ],
+  "subject": [
+    "sujet"
+  ],
+  "success": [
+    "succès"
+  ],
+  "glasses": [
+    "verres"
+  ],
+  "dinners": [
+    "dîners"
+  ],
+  "pretended": [
+    "feignait"
+  ],
+  "twenty-two": [
+    "vingt-deux"
+  ],
+  "internship": [
+    "stage"
+  ],
+  "parisian": [
+    "parisienne"
+  ],
+  "startup": [
+    "start-up"
+  ],
+  "specializing": [
+    "spécialisée"
+  ],
+  "data": [
+    "données"
+  ],
+  "analysis": [
+    "analyse"
+  ],
+  "grew": [
+    "croître",
+    "était"
+  ],
+  "evaluation": [
+    "évaluation"
+  ],
+  "formality": [
+    "formalité"
+  ],
+  "director": [
+    "directrice"
+  ],
+  "mentor": [
+    "conseillé"
+  ],
+  "advised": [
+    "conseillé"
+  ],
+  "discreet": [
+    "discret"
+  ],
+  "initiatives": [
+    "initiatives"
+  ],
+  "assignment": [
+    "mission"
+  ],
+  "advice": [
+    "conseil"
+  ],
+  "waste": [
+    "perdit"
+  ],
+  "measured": [
+    "mesuré"
+  ],
+  "report": [
+    "rapport"
+  ],
+  "management": [
+    "direction"
+  ],
+  "questioning": [
+    "interroge",
+    "a"
+  ],
+  "ability": [
+    "capacité"
+  ],
+  "responsibilities": [
+    "responsabilités"
+  ],
+  "knot": [
+    "nœud"
+  ],
+  "exactly": [
+    "exactement"
+  ],
+  "blaming": [
+    "reprochait"
+  ],
+  "may": [
+    "puis"
+  ],
+  "forcing": [
+    "puis"
+  ],
+  "printed": [
+    "imprimée"
+  ],
+  "presented": [
+    "présenté"
+  ],
+  "solid": [
+    "solides",
+    "solide"
+  ],
+  "figures": [
+    "chiffres"
+  ],
+  "autonomy": [
+    "autonomie"
+  ],
+  "remains": [
+    "reste"
+  ],
+  "proven": [
+    "prouver"
+  ],
+  "executes": [
+    "exécute"
+  ],
+  "proposing": [
+    "proposer"
+  ],
+  "ceo": [
+    "pdg"
+  ],
+  "client": [
+    "client"
+  ],
+  "dashboard": [
+    "tableau"
+  ],
+  "present": [
+    "présenté"
+  ],
+  "caution": [
+    "prudence"
+  ],
+  "company": [
+    "entreprise"
+  ],
+  "boldness": [
+    "audace"
+  ],
+  "strategies": [
+    "stratégies"
+  ],
+  "opposed": [
+    "opposaient"
+  ],
+  "clearly": [
+    "clairement"
+  ],
+  "protect": [
+    "protéger"
+  ],
+  "latter": [
+    "dernier"
+  ],
+  "capable": [
+    "capable"
+  ],
+  "presentation": [
+    "présentation"
+  ],
+  "proposed": [
+    "proposa"
+  ],
+  "concrete": [
+    "concrètes"
+  ],
+  "optimizations": [
+    "optimisations"
+  ],
+  "positive": [
+    "positif",
+    "plus"
+  ],
+  "imagined": [
+    "imaginé"
+  ],
+  "recommendation": [
+    "recommandation"
+  ],
+  "delighted": [
+    "ravis"
+  ],
+  "studies": [
+    "études"
+  ],
+  "initiative": [
+    "initiative"
+  ],
+  "desk": [
+    "bureau"
+  ],
+  "loyalty": [
+    "loyauté"
+  ],
+  "ambition": [
+    "ambition"
+  ],
+  "oppose": [
+    "opposent"
+  ],
+  "apply": [
+    "appliquer"
+  ],
+  "regional": [
+    "régional"
+  ],
+  "dauphiné": [
+    "dauphiné"
+  ],
+  "preparing": [
+    "préparait"
+  ],
+  "investigation": [
+    "enquête",
+    "investigation"
+  ],
+  "documents": [
+    "documents"
+  ],
+  "contract": [
+    "public"
+  ],
+  "awarded": [
+    "attribué"
+  ],
+  "questionable": [
+    "douteuses"
+  ],
+  "circumstances": [
+    "conditions"
+  ],
+  "demanding": [
+    "exigeant"
+  ],
+  "fair": [
+    "juste"
+  ],
+  "judgment": [
+    "jugement"
+  ],
+  "contracts": [
+    "a",
+    "publics",
+    "est"
+  ],
+  "pages": [
+    "pages",
+    "feuilletant"
+  ],
+  "paused": [
+    "pause"
+  ],
+  "main": [
+    "principal"
+  ],
+  "personal": [
+    "personnel"
+  ],
+  "wasn't": [
+    "était"
+  ],
+  "explicitly": [
+    "explicitement"
+  ],
+  "asking": [
+    "demandait"
+  ],
+  "bury": [
+    "enterrer"
+  ],
+  "article": [
+    "article"
+  ],
+  "implication": [
+    "sous-entendu"
+  ],
+  "sources": [
+    "sources"
+  ],
+  "authentic": [
+    "authentiques"
+  ],
+  "publish": [
+    "publie",
+    "publier"
+  ],
+  "betraying": [
+    "trahit"
+  ],
+  "ethics": [
+    "déontologie"
+  ],
+  "rubbed": [
+    "frotta"
+  ],
+  "temples": [
+    "tempes"
+  ],
+  "added": [
+    "ajouta"
+  ],
+  "became": [
+    "devint"
+  ],
+  "charged": [
+    "chargé"
+  ],
+  "couldn't": [
+    "pouvait"
+  ],
+  "cited": [
+    "citées"
+  ],
+  "public's": [
+    "public"
+  ],
+  "paul's": [
+    "paul"
+  ],
+  "career": [
+    "carrière"
+  ],
+  "decision": [
+    "décision"
+  ],
+  "entrusting": [
+    "confier"
+  ],
+  "independent": [
+    "indépendante"
+  ],
+  "editor": [
+    "rédactrice"
+  ],
+  "formally": [
+    "officiellement"
+  ],
+  "conflict": [
+    "conflit"
+  ],
+  "interest": [
+    "intérêts"
+  ],
+  "proposal": [
+    "proposition"
+  ],
+  "procedure": [
+    "procédure"
+  ],
+  "verification": [
+    "vérification"
+  ],
+  "appeared": [
+    "parut"
+  ],
+  "thursday": [
+    "jeudi"
+  ],
+  "necessary": [
+    "nécessaires"
+  ],
+  "names": [
+    "noms",
+    "faits"
+  ],
+  "received": [
+    "reçut"
+  ],
+  "mayor's": [
+    "maire"
+  ],
+  "congratulated": [
+    "félicita"
+  ],
+  "keyboard": [
+    "clavier"
+  ],
+  "choice": [
+    "choix"
+  ],
+  "knowing": [
+    "savoir",
+    "as"
+  ]
+}
